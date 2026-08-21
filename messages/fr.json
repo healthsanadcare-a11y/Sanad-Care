@@ -79,7 +79,7 @@
       },
       "programs": {
         "badge": "Programmes de soins",
-        "title": "Nos Programmes de soins Spécialisés",
+        "title": "Nos Programmes de Soins Spécialisés",
         "description": "Des solutions de suivi clinique et d'accompagnement à domicile conçues pour la convalescence et le confort à Marrakech.",
         "button": "Découvrir le programme"
       },
@@ -506,7 +506,7 @@
         "subtitle": "Parce que votre réputation dépend des soins que reçoivent vos patients.",
         "list": [
           "Infirmiers Marocains Agréés",
-          "Protocoles de soins Dirigés par le Médecin",
+          "Protocoles de Soins Dirigés par le Médecin",
           "Standards de Rapportage Clinique",
           "Communication Multilingue",
           "Sensibilité Culturelle et Religieuse",
@@ -558,7 +558,7 @@
         "Soutien aux familles Marrakech",
         "Soins Alzheimer Maroc"
       ],
-      "og_title": "Soutien aux Familles : soins Professionnels à Domicile pour Vos Proches"
+      "og_title": "Soutien aux Familles : Soins Professionnels à Domicile pour Vos Proches"
     },
     "heading": "Soutien pour les Familles",
     "description": "Nous offrons la tranquillité d'esprit aux familles, proches ou éloignées. Sachez que vos proches reçoivent les meilleurs soins avec nos mises à jour régulières et nos canaux de communication ouverts.",
@@ -605,7 +605,7 @@
         ]
       },
       "section4": {
-        "title": "Des soins Qui Ressemblent à la Famille",
+        "title": "Des Soins Qui Ressemblent à la Famille",
         "subtitle": "Professionnels dans les compétences. Personnels dans le cœur.",
         "categories": {
           "medical": {
@@ -650,7 +650,7 @@
             "description": "Parlez-nous de votre proche — sa condition, ses besoins et vos préoccupations. Nous écoutons d'abord."
           },
           {
-            "title": "Plan de soins Personnalisé",
+            "title": "Plan de Soins Personnalisé",
             "description": "Nous concevons les soins autour de leur vie, pas l'inverse."
           },
           {
@@ -709,7 +709,7 @@
         "title": "Ils Ont Pris Soin de Vous Une Fois",
         "subtitle": "Maintenant c'est votre tour — et nous sommes là pour aider.",
         "description": "Donnez-leur la dignité, le confort et les soins de qualité qu'ils méritent. Sans sacrifier votre propre vie, santé ou santé mentale.",
-        "cta": "Commencez Leur Parcours de soins Aujourd'hui"
+        "cta": "Commencez Leur Parcours de Soins Aujourd'hui"
       }
     },
 
@@ -791,7 +791,7 @@
         ]
       },
       "services": {
-        "title": "Les soins Médicaux Dont Vous Avez Besoin",
+        "title": "Les Soins Médicaux Dont Vous Avez Besoin",
         "subtitle": "Excellence Clinique avec une Touche Humaine",
         "categories": {
           "comfort": {
@@ -897,7 +897,7 @@
         "cta": "La médecine est notre compétence. Prendre soin est notre but."
       },
       "cta": {
-        "title": "Vous Méritez des soins Qui Honorent Qui Vous Êtes",
+        "title": "Vous Méritez des Soins Qui Honorent Qui Vous Êtes",
         "description": "Vous n'êtes pas juste votre maladie. Vous n'êtes pas un fardeau. Laissez-nous vous aider à guérir — corps, cœur et esprit.",
         "button": "Parlez à Quelqu'un Qui Écoute"
       }
@@ -908,7 +908,7 @@
         "description": "Nous appliquons des normes rigoureuses de désinfection médicale pour maintenir votre environnement domestique totalement stérile et sûr."
       },
       "personalizedCare": {
-        "title": "Plans de soins Personnalisés",
+        "title": "Plans de Soins Personnalisés",
         "description": "Chaque intervention est adaptée exclusivement à votre profil de santé unique, garantissant une exécution médicale précise et sécurisée."
       },
       "maximumComfort": {
