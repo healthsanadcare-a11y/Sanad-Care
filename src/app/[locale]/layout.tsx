@@ -65,7 +65,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
   setRequestLocale(locale);
 
   return (
-    <html suppressHydrationWarning lang="en" dir={dir}>
+    <html suppressHydrationWarning lang={locale} dir={dir}>
       <body suppressHydrationWarning>
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
