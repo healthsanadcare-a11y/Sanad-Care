@@ -1,5 +1,5 @@
 import { Chips, Flex, Grid, Heading, Paper, Text } from "@pillar-ui/core";
-import { Google, Happy, Star } from "@pillar-ui/icons";
+import { Happy } from "@pillar-ui/icons";
 import { useTranslations } from "next-intl";
 import type { Testimonial as TestimonialProps } from "./testimonials.type";
 
@@ -15,19 +15,7 @@ const Testimonial = ({ testimonial }: { testimonial: TestimonialProps }) => {
       className="testimonials__card"
     >
       <Text size="4">{testimonial.quote}</Text>
-      <Grid gap="4" cols={{ default: "1fr auto" }} items="center" className="testimonials__author">
-        <div>
-          <Text weight="5">{testimonial.name}</Text>
-          <Flex gap="1">
-            <Text size="3" weight="5">
-              4.9
-            </Text>
-            <Star fill="var(--W11)" stroke="var(--W11)" width="16" />
-          </Flex>
-        </div>
-
-        <Google width="24" strokeWidth="3" />
-      </Grid>
+      <Text weight="5">{testimonial.name}</Text>
     </Flex>
   );
 };
@@ -41,7 +29,6 @@ const Testimonials = ({ showAll }: { showAll: boolean }) => {
       id,
       quote: t(`${id}.quote`),
       name: t(`${id}.name`),
-      avatar: `https://i.pravatar.cc/60?img=${id}`,
     };
   });
 
