@@ -400,13 +400,13 @@ section {
   }
 
   .pricing-card {
-    background-color: #ecfdf5; // emerald-50
+    background-color: var(--P2);
     border-radius: 1rem;
     padding: 2rem;
     text-align: center;
     max-width: 56rem; // max-w-4xl
     margin: 0 auto;
-    border: 1px solid #d1fae5; // emerald-100
+    border: 1px solid var(--P4);
 
     @media (min-width: 1024px) {
       padding: 3rem;
@@ -420,7 +420,7 @@ section {
 
   .pricing-title {
     margin-bottom: 1.5rem;
-    color: #064e3b; // emerald-900
+    color: var(--P12);
 
     .dark & {
       color: #d1fae5; // emerald-100
@@ -429,7 +429,7 @@ section {
 
   .pricing-desc {
     margin-bottom: 2rem;
-    color: #065f46; // emerald-800
+    color: var(--P11);
     line-height: 1.625;
     max-width: 42rem; // max-w-2xl
     margin-left: auto;
