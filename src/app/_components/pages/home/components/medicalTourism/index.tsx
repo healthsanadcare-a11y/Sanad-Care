@@ -34,7 +34,7 @@ const MedicalTourism = () => {
         >
           <img
             src="/tourism.jpg"
-            alt=""
+            alt="Chambre d'hôtel à Marrakech, illustration du service pour touristes"
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
         </Paper>

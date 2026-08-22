@@ -50,7 +50,11 @@ const FamilySection = () => {
           </Grid>
         </Flex>
         <Paper className="medical-tourism-image" corner="4" border style={{ overflow: "hidden" }}>
-          <img src="/family-2.png" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          <img
+            src="/family-2.png"
+            alt="Illustration d'une famille marocaine accompagnant un proche âgé"
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
         </Paper>
       </Grid>
     </Paper>

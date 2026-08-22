@@ -45,6 +45,7 @@ const PatientSection = () => {
         <Paper className="medical-tourism-image" corner="4" style={{ overflow: "hidden" }}>
           <img
             src="/patient-safty.png"
+            alt="Illustration de la sécurité et du confort du patient à domicile"
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
         </Paper>

@@ -40,7 +40,11 @@ const PatientPage = () => {
         title={t("philosophy.title")}
         description={t("philosophy.description")}
       >
-        <img src="/sick.png" alt="" width="240" />
+        <img
+          src="/sick.png"
+          alt="Illustration d'un patient recevant des soins à domicile"
+          width="240"
+        />
       </AnimatedSection>
 
       <HolisticDifference />

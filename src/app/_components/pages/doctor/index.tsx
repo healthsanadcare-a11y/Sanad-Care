@@ -16,7 +16,11 @@ const Doctor = () => {
         subtitle={t("section1.subtitle")}
         description={t("section1.description")}
       >
-        <img src="/sad-doctor.png" alt="" width="260" />
+        <img
+          src="/sad-doctor.png"
+          alt="Illustration d'un médecin surchargé par sa charge de travail"
+          width="260"
+        />
       </AnimatedSection>
       <AnimatedSection
         title={t("section2.title")}
@@ -25,7 +29,12 @@ const Doctor = () => {
         cta={t("section2.cta")}
         direction="row"
       >
-        <img src="/comminication.png" alt="" width="300" style={{ objectFit: "contain" }} />
+        <img
+          src="/comminication.png"
+          alt="Illustration d'une communication entre médecin et infirmier"
+          width="300"
+          style={{ objectFit: "contain" }}
+        />
       </AnimatedSection>
       <BurdenRemoval />
       <FamilyServices />
@@ -39,7 +48,12 @@ const Doctor = () => {
         cta={t("section8.cta")}
         direction="row"
       >
-        <img src="/doctor-comminication.png" alt="" width="300" style={{ objectFit: "contain" }} />
+        <img
+          src="/doctor-comminication.png"
+          alt="Illustration d'une collaboration entre médecin et équipe infirmière à domicile"
+          width="300"
+          style={{ objectFit: "contain" }}
+        />
       </AnimatedSection>
       <AnimatedSection
         title={t("section9.title")}
@@ -48,7 +62,12 @@ const Doctor = () => {
         cta={t("section9.cta")}
         direction="row"
       >
-        <img src="/doctor-finale.png" alt="" width="300" style={{ objectFit: "contain" }} />
+        <img
+          src="/doctor-finale.png"
+          alt="Illustration d'un médecin serein grâce au soutien infirmier à domicile"
+          width="300"
+          style={{ objectFit: "contain" }}
+        />
       </AnimatedSection>
     </div>
   );

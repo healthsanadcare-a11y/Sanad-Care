@@ -39,7 +39,11 @@ const DoctorSection = () => {
     <Paper as="section" flow="6" className="section doctor-section" p="6" corner="3" border>
       <Grid cols={{ default: "1fr", md: "1fr 1.5fr" }} gap="6" items="center">
         <Paper className="medical-tourism-image" corner="4" style={{ overflow: "hidden" }}>
-          <img src="/doctor.png" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          <img
+            src="/doctor.png"
+            alt="Illustration d'un médecin lors d'une visite à domicile"
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
         </Paper>
         <Flex direction="col" items="center" gap="8">
           <Heading as="h2" size="8">

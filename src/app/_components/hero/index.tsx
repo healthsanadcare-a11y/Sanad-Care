@@ -64,7 +64,12 @@ const HeroSection = () => {
           </Chips>
         </Flex>
       </Paper>
-      <img src="/nurse.png" alt="" className="hero-bg" width="300" />
+      <img
+        src="/nurse.png"
+        alt="Illustration d'une infirmière Sanad Care en tenue professionnelle"
+        className="hero-bg"
+        width="300"
+      />
     </Flex>
   );
 };
