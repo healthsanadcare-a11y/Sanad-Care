@@ -555,7 +555,7 @@ export const prestationsInfirmieres = [
         "Medication is not included",
       ],
     },
-    price: "170",
+    price: "200",
   },
   {
     title: {
@@ -583,7 +583,7 @@ export const prestationsInfirmieres = [
         "Medication is not included",
       ],
     },
-    price: "160",
+    price: "190",
   },
   {
     title: {
@@ -636,7 +636,7 @@ export const prestationsInfirmieres = [
         "WhatsApp report to the family",
       ],
     },
-    price: "180",
+    price: "199",
   },
   {
     title: {
@@ -692,7 +692,7 @@ export const prestationsInfirmieres = [
         "Vaccine is not included",
       ],
     },
-    price: "180",
+    price: "199",
   },
   {
     title: {
@@ -720,6 +720,6 @@ export const prestationsInfirmieres = [
         "Immediate alert in case of Red Flag",
       ],
     },
-    price: "169",
+    price: "200",
   },
 ];
