@@ -115,7 +115,7 @@
     "sendUsMessage": "Demander des Soins",
     "callUsToday": "Appelez pour Assistance",
     "usersCount": "La confiance de nombreuses familles à Marrakech",
-    "ranking": "Service de soins infirmiers à domicile N°1",
+    "ranking": "Infirmiers diplômés à domicile à Marrakech",
     "timing": "Support de soins 24h/24 et 7j/7",
     "careBased": "Soins basés sur vos besoins",
     "safe": "Sûr et sécurisé"
@@ -222,7 +222,7 @@
       },
       "trust": {
         "title": "Vérifié et Sécurisé",
-        "description": "Vérifications rigoureuses des antécédents pour votre sécurité et votre tranquillité d'esprit."
+        "description": "Infirmiers diplômés, autorisés par le Ministère de la Santé (Loi 43-13), dans le strict respect du secret médical."
       },
       "multilingual": {
         "title": "Personnel Anglophone",
@@ -1157,7 +1157,7 @@
     "servicesQuestion6": "Vos infirmiers peuvent-ils effectuer des prises de sang ?",
     "servicesAnswer6": "Nos infirmiers peuvent réaliser des prélèvements sanguins pour analyses de laboratoire sur prescription médicale. Nous coordonnons avec des laboratoires locaux à Marrakech pour la collecte des échantillons et la remise des résultats. C'est particulièrement pratique pour les patients à mobilité réduite ou les personnes âgées ne pouvant pas se déplacer facilement.",
     "servicesQuestion7": "Proposez-vous des soins infirmiers pédiatriques ?",
-    "servicesAnswer7": "Nous offrons des soins infirmiers à domicile pour les enfants nécessitant un suivi post-hospitalisation, une administration de médicaments ou une surveillance. Chaque situation est évaluée au cas par cas, et nous travaillons toujours sous la direction du pédiatre de l'enfant.",
+    "servicesAnswer7": "Non. Sanad Care prend actuellement en charge uniquement les patients adultes. Pour un enfant, nous vous recommandons de vous adresser à son pédiatre.",
     "servicesQuestion8": "Pouvez-vous installer du matériel médical à domicile ?",
     "servicesAnswer8": "Nos infirmiers maîtrisent l'utilisation du matériel médical à domicile : concentrateurs d'oxygène, lits médicalisés, aspirateurs de mucosités, nébuliseurs et dispositifs de surveillance. Nous pouvons vous conseiller sur la location de matériel à Marrakech et assurer une installation correcte ainsi que la formation du patient.",
 
@@ -1193,7 +1193,7 @@
     "nursesQuestion2": "Quelle formation vos infirmiers reçoivent-ils ?",
     "nursesAnswer2": "Au-delà de leur formation initiale en soins infirmiers, nos infirmiers bénéficient de formations complémentaires en protocoles de soins à domicile, contrôle des infections, communication avec le patient, bonnes pratiques gériatriques, gestion des urgences et soins palliatifs. Nous procédons à des évaluations et mises à jour régulières des compétences.",
     "nursesQuestion3": "Vos infirmiers ont-ils de l'expérience avec des pathologies spécifiques ?",
-    "nursesAnswer3": "Oui. Nous assignons les infirmiers aux patients en fonction de leur expérience. Nous disposons d'infirmiers ayant une solide expérience en soins postopératoires, accompagnement oncologique, gestion du diabète, prise en charge de la maladie d'Alzheimer et des démences, surveillance cardiaque, soins respiratoires et soins pédiatriques.",
+    "nursesAnswer3": "Oui. Nous assignons les infirmiers aux patients en fonction de leur expérience. Nous disposons d'infirmiers ayant une solide expérience en soins postopératoires, accompagnement oncologique, gestion du diabète, prise en charge de la maladie d'Alzheimer et des démences, surveillance cardiaque et soins respiratoires.",
     "nursesQuestion4": "Aurai-je toujours le même infirmier ?",
     "nursesAnswer4": "Nous privilégions la continuité et essayons d'assigner le même infirmier pour les soins réguliers. Toutefois, en raison du planning, des jours de repos ou d'une maladie, un remplaçant peut être nécessaire. Dans ce cas, l'infirmier remplaçant sera pleinement informé du plan de soins et de l'historique du patient.",
     "nursesQuestion5": "Comment garantissez-vous la qualité des soins ?",

@@ -287,62 +287,6 @@ export default async function HomePage() {
             },
           ],
         },
-        // Reviews & Ratings
-        aggregateRating: {
-          "@type": "AggregateRating",
-          "@id": "https://www.sanadcare.ma/en/#rating",
-          ratingValue: "4.8",
-          bestRating: "5",
-          worstRating: "1",
-          reviewCount: "3000",
-        },
-        review: [
-          {
-            "@type": "Review",
-            author: {
-              "@type": "Person",
-              name: "Michael Ross",
-            },
-            reviewRating: {
-              "@type": "Rating",
-              ratingValue: "5",
-              bestRating: "5",
-            },
-            reviewBody:
-              "Fast and efficient service to our hotel. The nurse spoke perfect English and really helped me recover quickly.",
-            datePublished: "2026-05-15",
-          },
-          {
-            "@type": "Review",
-            author: {
-              "@type": "Person",
-              name: "Laura Dubois",
-            },
-            reviewRating: {
-              "@type": "Rating",
-              ratingValue: "5",
-              bestRating: "5",
-            },
-            reviewBody:
-              "I needed daily injections and they were punctual and gentle every time. Great service.",
-            datePublished: "2026-04-20",
-          },
-          {
-            "@type": "Review",
-            author: {
-              "@type": "Person",
-              name: "Ahmed Benali",
-            },
-            reviewRating: {
-              "@type": "Rating",
-              ratingValue: "5",
-              bestRating: "5",
-            },
-            reviewBody:
-              "Professional team. They took excellent care of my father post-surgery. Highly recommended.",
-            datePublished: "2026-03-10",
-          },
-        ],
         // WhatsApp Booking Action (can trigger action buttons in SERP)
         potentialAction: {
           "@type": "ReserveAction",
@@ -388,7 +332,7 @@ export default async function HomePage() {
             name: "Are your nurses licensed and verified in Morocco?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Absolutely. All Sanad Care nurses are state-registered professionals with extensive experience in critical and home care. We conduct strict background checks and vetting for your safety and peace of mind.",
+              text: "Absolutely. All Sanad Care nurses are state-registered professionals with extensive experience in critical and home care. They are licensed nurses authorised by the Moroccan Ministry of Health (Law 43-13).",
             },
           },
           {

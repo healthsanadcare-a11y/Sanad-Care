@@ -1,5 +1,5 @@
-import { Avatar, AvatarGroup, Button, Chips, Flex, Heading, Paper, Text } from "@pillar-ui/core";
-import { PhoneCall, Star, Whatsapp } from "@pillar-ui/icons";
+import { Button, Chips, Flex, Heading, Paper, Text } from "@pillar-ui/core";
+import { PhoneCall, Whatsapp } from "@pillar-ui/icons";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
@@ -14,7 +14,7 @@ const HeroSection = () => {
       items="center"
       justify="center"
       className="hero"
-      aria-label="Hero Car Carousel"
+      aria-label="Sanad Care"
     >
       <div className="luxury-hero__noise" />
       <div className="luxury-hero__glow luxury-hero__glow--left" />
@@ -48,25 +48,6 @@ const HeroSection = () => {
           </Button>
         </Flex>
         <Paper flow="2">
-          <Flex gap="4" className="hero-likes hero-animation">
-            <AvatarGroup size="2">
-              {Array.from({ length: 4 }, (_, i) => (
-                <Avatar
-                  key={`hero-avatar-${5 + i}`}
-                  src={`https://picsum.photos/id/${5 + i}/200/200`}
-                />
-              ))}
-            </AvatarGroup>
-            <Flex gap="1" items="center">
-              <Star width={16} fill="var(--W8)" stroke="var(--W8)" />
-              <Text size="3" color="b" low>
-                4.8
-              </Text>
-              <Text size="3" color="b" low>
-                (3K+)
-              </Text>
-            </Flex>
-          </Flex>
           <Text className="hero-numbers hero-animation" size="1" color="b" low>
             {t("hero.usersCount")}
           </Text>

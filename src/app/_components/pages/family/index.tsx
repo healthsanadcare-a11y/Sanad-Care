@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 import Changes from "./components/sections/changes";
 import FamilyServices from "./components/sections/family-service";
 import HowItWorks from "./components/sections/how-it-work";
-import Testimonials from "./components/sections/Testimonials";
+// import Testimonials from "./components/sections/Testimonials";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
 import AnimatedSection from "../../AnimatedSection";
 
@@ -27,7 +27,8 @@ const Family = () => {
       <Changes />
       <FamilyServices />
       <HowItWorks />
-      <Testimonials />
+      {/* Hidden until real, consented testimonials are available */}
+      {/* <Testimonials /> */}
       <WhyChooseUs />
       <AnimatedSection
         title={t("section8.title")}

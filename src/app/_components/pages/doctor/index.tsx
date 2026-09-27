@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 import BurdenRemoval from "./components/sections/BurdenRemoval";
 import FamilyServices from "./components/sections/FamilyServices";
 import HowItWorks from "./components/sections/HowItWorks";
-import Testimonials from "./components/sections/Testimonials";
+// import Testimonials from "./components/sections/Testimonials";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
 import AnimatedSection from "../../AnimatedSection";
 
@@ -30,7 +30,8 @@ const Doctor = () => {
       <BurdenRemoval />
       <FamilyServices />
       <HowItWorks />
-      <Testimonials />
+      {/* Hidden until real, consented testimonials are available */}
+      {/* <Testimonials /> */}
       <WhyChooseUs />
       <AnimatedSection
         title={t("section8.title")}

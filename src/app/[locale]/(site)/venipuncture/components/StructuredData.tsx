@@ -21,7 +21,6 @@ export default function VenipunctureStructuredData({ locale, baseUrl }: Structur
   const gymOfferId = `${pageUrl}#gymOffer`;
   const touristOfferId = `${pageUrl}#touristOffer`;
   const faqId = `${pageUrl}#faq`;
-  const ratingId = `${pageUrl}#aggregateRating`;
 
   // --- FAQ builder (reuses your existing faq.q1..q8 / faq.a1..a8 keys) ---
   const faqMainEntity = Array.from({ length: 8 }, (_, i) => {
@@ -121,9 +120,6 @@ export default function VenipunctureStructuredData({ locale, baseUrl }: Structur
           },
         ],
       },
-      aggregateRating: {
-        "@id": ratingId,
-      },
     },
 
     // 2. SERVICE
@@ -221,21 +217,6 @@ export default function VenipunctureStructuredData({ locale, baseUrl }: Structur
         "@type": "Place",
         name: t("schema.availableAtHotels"),
       },
-    },
-
-    // 6. AGGREGATE RATING
-    {
-      "@context": "https://schema.org",
-      "@type": "AggregateRating",
-      "@id": ratingId,
-      itemReviewed: {
-        "@id": businessId,
-      },
-      ratingValue: "4.9",
-      bestRating: "5",
-      worstRating: "1",
-      reviewCount: "500",
-      ratingCount: "500",
     },
 
     // 7. FAQ PAGE

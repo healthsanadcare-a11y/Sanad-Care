@@ -83,7 +83,7 @@
   },
   "footer": {
     "sections": {
-      "rentersTitle": "For Renters",
+      "rentersTitle": "Navigation",
       "contactTitle": "Contact Us",
       "hotline": "Hotline",
       "email": "Email"
@@ -202,7 +202,7 @@
     "sendUsMessage": "Request Care",
     "callUsToday": "Call for Assistance",
     "usersCount": "Trusted by many families in Marrakech",
-    "ranking": "#1 Home Nursing Service",
+    "ranking": "Licensed Home Nurses in Marrakech",
     "timing": "24/7 Care Support",
     "careBased": "Care Based on Your Needs",
     "safe": "Safe & Secure"
@@ -305,7 +305,7 @@
       },
       "trust": {
         "title": "Verified & Secure",
-        "description": "Strict background checks and vetting for your safety and peace of mind."
+        "description": "Licensed nurses authorised by the Moroccan Ministry of Health (Law 43-13), with strict patient confidentiality."
       },
       "multilingual": {
         "title": "English Speaking Staff",
@@ -1111,7 +1111,7 @@
     "servicesQuestion6": "Can your nurses do blood draws or lab work?",
     "servicesAnswer6": "Our nurses can perform blood draws for lab analysis when prescribed by a doctor. We coordinate with local laboratories in Marrakech for sample pickup and result delivery. This is especially convenient for homebound patients or elderly individuals who cannot easily travel to a lab.",
     "servicesQuestion7": "Do you provide pediatric (children's) nursing care?",
-    "servicesAnswer7": "We offer pediatric home nursing for children who need post-hospital care, medication administration, or monitoring. Specific services are assessed on a case-by-case basis, and we always work under the direction of the child's pediatrician.",
+    "servicesAnswer7": "No. Sanad Care currently provides home nursing for adults only. For a child, we recommend contacting your pediatrician.",
     "servicesQuestion8": "Can you set up home medical equipment?",
     "servicesAnswer8": "Our nurses are experienced with home medical equipment including oxygen concentrators, hospital beds, suction machines, nebulizers, and monitoring devices. We can advise on equipment rental in Marrakech and ensure proper setup and patient training.",
 
@@ -1147,7 +1147,7 @@
     "nursesQuestion2": "What training do your nurses receive?",
     "nursesAnswer2": "Beyond their formal nursing education, our nurses receive additional training in home care protocols, infection control, patient communication, elder care best practices, emergency response, and palliative care. We conduct ongoing evaluations and skills updates.",
     "nursesQuestion3": "Do your nurses have experience with specific conditions?",
-    "nursesAnswer3": "Yes. We match nurses to patients based on experience. We have nurses with extensive backgrounds in post-operative care, oncology support, diabetes management, Alzheimer's and dementia care, cardiac monitoring, respiratory care, and pediatric nursing.",
+    "nursesAnswer3": "Yes. We match nurses to patients based on experience. We have nurses with extensive backgrounds in post-operative care, oncology support, diabetes management, Alzheimer's and dementia care, cardiac monitoring, and respiratory care.",
     "nursesQuestion4": "Will I always get the same nurse?",
     "nursesAnswer4": "We prioritize continuity and try to assign the same nurse for ongoing care. However, due to scheduling, days off, or illness, a substitute may occasionally be needed. In that case, the replacement nurse will be fully briefed on the patient's care plan and history.",
     "nursesQuestion5": "How do you ensure the quality of care?",
