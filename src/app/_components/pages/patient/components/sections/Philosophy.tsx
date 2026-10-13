@@ -1,40 +1,33 @@
-import { Heading, Text } from "@pillar-ui/core";
+import { Chips, Paper, Text } from "@pillar-ui/core";
 import { useTranslations } from "next-intl";
-import Reveal from "@/app/_components/reveal";
+import { Reveal } from "@/app/_components/reveal";
 import { RevealImage } from "@/app/_components/reveal/image";
+import PatientSection from "../section";
 
 const Philosophy = () => {
   const t = useTranslations("patient.page.philosophy");
 
   return (
-    <section className="pat-block pat-philosophy">
-      <Reveal className="pat-philosophy__art">
-        <RevealImage src="/sick.png" alt="" width={240} height={240} />
-      </Reveal>
-
-      <header className="pat-head">
-        <Reveal>
-          <Heading as="h2" size="7" weight="5" className="pat-title">
-            {t("title")}
-          </Heading>
-        </Reveal>
-        <Reveal index={1}>
-          <Text size="5" color="p" low weight="5">
+    <PatientSection id="patient-philosophy" title={t("title")}>
+      <Reveal variant="item" className="patient-philosophy">
+        <div className="patient-media">
+          <Paper className="patient-media__frame" corner="5" border>
+            <RevealImage src="/sick.png" alt="" width={240} height={240} />
+          </Paper>
+        </div>
+        <div className="patient-philosophy__copy">
+          <Chips color="p" size="4">
             {t("subtitle")}
-          </Text>
-        </Reveal>
-        <Reveal index={2}>
-          <Text size="5" color="b" low className="pat-lead">
+          </Chips>
+          <Text size="5" color="b" low>
             {t("description")}
           </Text>
-        </Reveal>
-        <Reveal index={3}>
-          <Text size="4" weight="6" color="p">
+          <Text as="p" size="5" weight="6" color="p">
             {t("cta")}
           </Text>
-        </Reveal>
-      </header>
-    </section>
+        </div>
+      </Reveal>
+    </PatientSection>
   );
 };
 

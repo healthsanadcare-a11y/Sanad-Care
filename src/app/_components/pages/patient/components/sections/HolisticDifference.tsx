@@ -1,36 +1,35 @@
-import { Heading, Text } from "@pillar-ui/core";
+import { Paper, Separator, Text } from "@pillar-ui/core";
 import { useTranslations } from "next-intl";
-import Reveal from "@/app/_components/reveal";
+import { Reveal } from "@/app/_components/reveal";
+import PatientSection from "../section";
 
 const HolisticDifference = () => {
   const t = useTranslations("patient.page.difference");
   const list = t.raw("list") as Array<{ not: string; but: string }>;
 
   return (
-    <section className="pat-block pat-diff">
-      <header className="pat-head">
-        <Reveal>
-          <Heading as="h2" size="7" weight="5" className="pat-title">
-            {t("title")}
-          </Heading>
-        </Reveal>
-      </header>
-
-      <ul className="pat-diff__list">
-        {list.map((item, i) => (
-          <li key={i} className="pat-diff__item">
-            <Reveal variant="item" index={i} className="pat-diff__row">
-              <Text as="p" size="4" className="pat-diff__not">
+    <PatientSection
+      id="patient-difference"
+      title={t("title")}
+      gridAs="ul"
+      cols={{ default: "1fr", md: "1fr 1fr", lg: "1fr 1fr 1fr" }}
+    >
+      {list.map((item, index) => (
+        <li key={item.not}>
+          <Reveal variant="item" index={index}>
+            <Paper flow="4" border p="5" corner="3" background="B1" className="patient-card">
+              <Text size="4" color="d" weight="5" low>
                 {item.not}
               </Text>
-              <Text as="p" size="5" className="pat-diff__but">
+              <Separator />
+              <Text size="4" color="su" weight="5">
                 {item.but}
               </Text>
-            </Reveal>
-          </li>
-        ))}
-      </ul>
-    </section>
+            </Paper>
+          </Reveal>
+        </li>
+      ))}
+    </PatientSection>
   );
 };
 

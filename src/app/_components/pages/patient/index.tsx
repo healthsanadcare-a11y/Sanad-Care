@@ -1,4 +1,4 @@
-import { Heading } from "@pillar-ui/core";
+import { Heading, Paper } from "@pillar-ui/core";
 import { useTranslations } from "next-intl";
 import ClosingCta from "./components/sections/ClosingCta";
 import DayInLife from "./components/sections/DayInLife";
@@ -13,26 +13,19 @@ const PatientPage = () => {
   const tSeo = useTranslations("patient.seo");
 
   return (
-    <div className="section patient-page">
+    <Paper flow="8" className="section patient-page">
       <Heading as="h1" className="H-sr">
         {tSeo("title")}
       </Heading>
       <Struggle />
-
       <Philosophy />
-
       <HolisticDifference />
-
       <PatientServices />
-
       <DayInLife />
-
       <Values />
-
       <TrustSignals />
-
       <ClosingCta />
-    </div>
+    </Paper>
   );
 };
 

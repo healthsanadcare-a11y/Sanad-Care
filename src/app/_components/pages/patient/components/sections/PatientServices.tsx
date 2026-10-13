@@ -1,61 +1,61 @@
-import { Chips, Heading, Text } from "@pillar-ui/core";
-import { HeartBeat, HeartMonitor, Shield, Stethoscope } from "@pillar-ui/icons";
+import { Flex, Heading, Paper, Separator, Text } from "@pillar-ui/core";
+import { CircleCheck, HeartBeat, HeartMonitor, Shield, Stethoscope } from "@pillar-ui/icons";
 import { useTranslations } from "next-intl";
-import type { ReactNode } from "react";
-import Reveal from "@/app/_components/reveal";
+import { Reveal } from "@/app/_components/reveal";
+import PatientSection from "../section";
 
-const CATEGORIES: Array<{ key: string; icon: ReactNode }> = [
-  { key: "comfort", icon: <HeartBeat width={22} stroke="currentColor" strokeWidth={1.6} /> },
-  { key: "medical", icon: <Stethoscope width={22} stroke="currentColor" strokeWidth={1.6} /> },
-  { key: "recovery", icon: <HeartMonitor width={22} stroke="currentColor" strokeWidth={1.6} /> },
-  { key: "peace", icon: <Shield width={22} stroke="currentColor" strokeWidth={1.6} /> },
-];
+const CATEGORY_ICONS = {
+  comfort: HeartBeat,
+  medical: Stethoscope,
+  recovery: HeartMonitor,
+  peace: Shield,
+} as const;
 
 const PatientServices = () => {
   const t = useTranslations("patient.page.services");
+  const categories = ["comfort", "medical", "recovery", "peace"] as const;
 
   return (
-    <section className="pat-block pat-services">
-      <header className="pat-head">
-        <Reveal>
-          <Heading as="h2" size="7" weight="5" className="pat-title">
-            {t("title")}
-          </Heading>
-        </Reveal>
-        <Reveal index={1}>
-          <Text size="5" color="b" low className="pat-lead">
-            {t("subtitle")}
-          </Text>
-        </Reveal>
-      </header>
-
-      <div className="pat-services__grid">
-        {CATEGORIES.map(({ key, icon }, i) => {
-          const items = t.raw(`categories.${key}.items`) as string[];
-          return (
-            <Reveal key={key} variant="item" index={i}>
-              <div className="pat-service-card">
-                <div className="pat-service-card__head">
-                  <span className="pat-service-card__icon" aria-hidden="true">
-                    {icon}
+    <PatientSection
+      id="patient-services"
+      title={t("title")}
+      lead={t("subtitle")}
+      gridAs="ul"
+      cols={{ default: "1fr", md: "1fr 1fr" }}
+    >
+      {categories.map((key, index) => {
+        const Icon = CATEGORY_ICONS[key];
+        return (
+          <li key={key}>
+            <Reveal variant="item" index={index}>
+              <Paper flow="4" border p="5" corner="3" background="B1" className="patient-card">
+                <Flex items="center" gap="3">
+                  <span className="patient-icon-chip" aria-hidden="true">
+                    <Icon width={22} stroke="currentColor" strokeWidth={1.6} />
                   </span>
                   <Heading as="h3" size="4" weight="5">
                     {t(`categories.${key}.title`)}
                   </Heading>
-                </div>
-                <div className="pat-service-card__chips">
-                  {items.map((item, idx) => (
-                    <Chips key={idx} variant="soft" color="p" size="3">
-                      {item}
-                    </Chips>
+                </Flex>
+                <Separator />
+                <Paper as="ul" flow="3">
+                  {(t.raw(`categories.${key}.items`) as string[]).map((item) => (
+                    <Flex as="li" gap="3" items="start" key={item}>
+                      <span className="patient-check" aria-hidden="true">
+                        <CircleCheck width={18} stroke="currentColor" strokeWidth={1.8} />
+                      </span>
+                      <Text size="4" color="b" low>
+                        {item}
+                      </Text>
+                    </Flex>
                   ))}
-                </div>
-              </div>
+                </Paper>
+              </Paper>
             </Reveal>
-          );
-        })}
-      </div>
-    </section>
+          </li>
+        );
+      })}
+    </PatientSection>
   );
 };
 

@@ -1,55 +1,47 @@
-import { Heading, Text } from "@pillar-ui/core";
+import { Heading, Paper, Text } from "@pillar-ui/core";
 import { MoonStar, Star, SunHigh, Sunrise } from "@pillar-ui/icons";
 import { useTranslations } from "next-intl";
-import type { CSSProperties, ReactNode } from "react";
-import Reveal from "@/app/_components/reveal";
+import { Reveal } from "@/app/_components/reveal";
+import PatientSection from "../section";
 
-const PERIODS: Array<{ key: string; icon: ReactNode }> = [
-  { key: "morning", icon: <Sunrise width={22} stroke="currentColor" strokeWidth={1.6} /> },
-  { key: "afternoon", icon: <SunHigh width={22} stroke="currentColor" strokeWidth={1.6} /> },
-  { key: "evening", icon: <MoonStar width={22} stroke="currentColor" strokeWidth={1.6} /> },
-  { key: "night", icon: <Star width={22} stroke="currentColor" strokeWidth={1.6} /> },
-];
+const PERIODS = [
+  { key: "morning", Icon: Sunrise },
+  { key: "afternoon", Icon: SunHigh },
+  { key: "evening", Icon: MoonStar },
+  { key: "night", Icon: Star },
+] as const;
 
 const DayInLife = () => {
   const t = useTranslations("patient.page.dayInLife");
 
   return (
-    <section className="pat-block pat-day">
-      <Reveal className="pat-day__wrap">
-        <header className="pat-head">
-          <Heading as="h2" size="7" weight="5" className="pat-title">
-            {t("title")}
-          </Heading>
-        </header>
-
-        <div className="pat-timeline">
-          <span className="pat-timeline__thread" aria-hidden="true">
-            <svg viewBox="0 0 44 400" preserveAspectRatio="none">
-              <path d="M22 4 C 8 70 36 120 22 190 S 8 320 22 396" pathLength={1} />
-            </svg>
-          </span>
-
-          <ol className="pat-timeline__list">
-            {PERIODS.map(({ key, icon }, i) => (
-              <li key={key} className="pat-timeline__item" style={{ "--i": i } as CSSProperties}>
-                <span className="pat-timeline__node" aria-hidden="true">
-                  {icon}
-                </span>
-                <div className="pat-timeline__body">
-                  <Text as="h3" weight="6" className="pat-timeline__time">
-                    {t(`periods.${key}.title`)}
-                  </Text>
-                  <Text size="4" color="b" low>
-                    {t(`periods.${key}.description`)}
-                  </Text>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </Reveal>
-    </section>
+    <PatientSection
+      id="patient-day"
+      title={t("title")}
+      gridAs="ol"
+      cols={{ default: "1fr", lg: "repeat(4, minmax(0, 1fr))" }}
+    >
+      {PERIODS.map(({ key, Icon }, index) => (
+        <li key={key}>
+          <Reveal variant="item" index={index} className="patient-step">
+            <span className="patient-step__num" aria-hidden="true">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <Paper flow="4" border p="5" corner="3" background="B1" className="patient-card">
+              <span className="patient-icon-chip" aria-hidden="true">
+                <Icon width={22} stroke="currentColor" strokeWidth={1.6} />
+              </span>
+              <Heading as="h3" size="4" weight="5">
+                {t(`periods.${key}.title`)}
+              </Heading>
+              <Text size="4" color="b" low>
+                {t(`periods.${key}.description`)}
+              </Text>
+            </Paper>
+          </Reveal>
+        </li>
+      ))}
+    </PatientSection>
   );
 };
 

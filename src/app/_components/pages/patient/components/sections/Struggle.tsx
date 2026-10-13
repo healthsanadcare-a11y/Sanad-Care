@@ -1,45 +1,52 @@
-import { Heading, Text } from "@pillar-ui/core";
+import { Paper, Text } from "@pillar-ui/core";
+import { Quotes } from "@pillar-ui/icons";
 import { useTranslations } from "next-intl";
-import Reveal from "@/app/_components/reveal";
+import { Reveal } from "@/app/_components/reveal";
+import PatientSection from "../section";
 
 const Struggle = () => {
   const t = useTranslations("patient.page.struggle");
   const points = t.raw("points") as string[];
 
   return (
-    <section className="pat-block pat-struggle">
-      <div className="pat-struggle__intro">
-        <Reveal>
-          <Heading as="h2" weight="5" className="pat-title">
-            {t("title")}
-          </Heading>
-        </Reveal>
-        <Reveal index={1}>
-          <Text size="5" color="b" low className="pat-lead">
-            {t("description")}
-          </Text>
-        </Reveal>
-      </div>
-
-      <ul className="pat-voice">
-        {points.map((point, i) => (
-          <li key={i}>
-            <Reveal variant="item" index={i} className="pat-voice__item">
-              <span className="pat-voice__mark" aria-hidden="true" />
-              <Text size="5" fontStyle="italic" className="pat-voice__text">
+    <PatientSection
+      id="patient-struggle"
+      title={t("title")}
+      lead={t("description")}
+      gridAs="ul"
+      cols={{ default: "1fr", md: "1fr 1fr" }}
+    >
+      {points.map((point, index) => (
+        <li key={point}>
+          <Reveal variant="item" index={index}>
+            <Paper
+              flow="4"
+              border
+              p="5"
+              corner="3"
+              background="B1"
+              className="patient-card patient-quote"
+            >
+              <span className="patient-quote__mark" aria-hidden="true">
+                <Quotes width={24} stroke="currentColor" strokeWidth={1.5} />
+              </span>
+              <Text as="blockquote" size="5" fontStyle="italic">
                 {point}
               </Text>
-            </Reveal>
-          </li>
-        ))}
-      </ul>
-
-      <Reveal className="pat-affirm">
-        <Text as="p" weight="5" className="pat-affirm__text">
-          {t("affirmation")}
-        </Text>
-      </Reveal>
-    </section>
+            </Paper>
+          </Reveal>
+        </li>
+      ))}
+      <li className="patient-affirm">
+        <Reveal variant="item" index={points.length}>
+          <Paper flow="3" border p="5" corner="3" className="patient-affirm__card">
+            <Text as="p" size="5" weight="5" className="patient-affirm__text">
+              {t("affirmation")}
+            </Text>
+          </Paper>
+        </Reveal>
+      </li>
+    </PatientSection>
   );
 };
 
