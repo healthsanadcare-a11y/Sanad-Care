@@ -1,34 +1,44 @@
-import { Button, Chips, Flex, Grid, Heading, IconButton, Paper, Text } from "@pillar-ui/core";
+import {
+  Button,
+  Chips,
+  Flex,
+  Grid,
+  Heading,
+  IconButton,
+  Paper,
+  Rating,
+  Text,
+} from "@pillar-ui/core";
 import { Google, Star } from "@pillar-ui/icons";
 import { useLocale, useTranslations } from "next-intl";
 import { GOOGLE_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_URL, REVIEWS } from "@/constants/reviews";
 import type { LocaleKey } from "@/types/localeProps.interface";
 
 /** Google shows relative dates, which rot; show the month instead. */
-const formatReviewDate = (iso: string, locale: LocaleKey) => {
-  const date = new Date(`${iso}T12:00:00Z`);
-  if (Number.isNaN(date.getTime())) return iso;
-  return new Intl.DateTimeFormat(locale, {
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  }).format(date);
-};
+// const formatReviewDate = (iso: string, locale: LocaleKey) => {
+//   const date = new Date(`${iso}T12:00:00Z`);
+//   if (Number.isNaN(date.getTime())) return iso;
+//   return new Intl.DateTimeFormat(locale, {
+//     month: "long",
+//     year: "numeric",
+//     timeZone: "UTC",
+//   }).format(date);
+// };
 
-const Stars = ({ rating, label }: { rating: number; label: string }) => (
-  <span className="reviews__stars" role="img" aria-label={label}>
-    {[1, 2, 3, 4, 5].map((step) => (
-      <Star
-        key={step}
-        width={15}
-        strokeWidth={0}
-        fill="currentColor"
-        aria-hidden="true"
-        className={step <= Math.round(rating) ? "reviews__star is-on" : "reviews__star"}
-      />
-    ))}
-  </span>
-);
+// const Stars = ({ rating, label }: { rating: number; label: string }) => (
+//   <span className="reviews__stars" role="img" aria-label={label}>
+//     {[1, 2, 3, 4, 5].map((step) => (
+//       <Star
+//         key={step}
+//         width={15}
+//         strokeWidth={0}
+//         fill="currentColor"
+//         aria-hidden="true"
+//         className={step <= Math.round(rating) ? "reviews__star is-on" : "reviews__star"}
+//       />
+//     ))}
+//   </span>
+// );
 
 /**
  * Reviews published on the Sanad Care Google Business Profile.
@@ -38,6 +48,12 @@ const Stars = ({ rating, label }: { rating: number; label: string }) => (
  * are unedited. No rating is shown unless the real profile figure is set — the
  * average of the few reviews displayed here is not the profile's rating.
  */
+// const formatRating = (value: number, locale: LocaleKey) =>
+//   new Intl.NumberFormat(locale, {
+//     minimumFractionDigits: 1,
+//     maximumFractionDigits: 1,
+//   }).format(value);
+
 const Reviews = () => {
   const t = useTranslations("reviews");
   const locale = useLocale() as LocaleKey;
@@ -48,29 +64,25 @@ const Reviews = () => {
 
   return (
     <section className="reviews section" aria-labelledby="reviews-heading">
-      <Flex direction="col" gap="2" items="center" className="reviews__head">
-        <Chips color="b" variant="outline" corner="full">
+      <Paper flow="2">
+        <Chips color="p" size="4">
           {t("badge")}
         </Chips>
-        <Heading as="h2" size="6" weight="5" align="center" id="reviews-heading">
+        <Heading as="h2" size="6" weight="5" id="reviews-heading">
           {t("heading")}
         </Heading>
-        <Text align="center" color="b" low size="4" className="reviews__lead">
+        <Text color="b" low size="4" className="reviews__lead">
           {t("lead")}
         </Text>
-      </Flex>
-
-      {GOOGLE_RATING ? (
-        <Flex items="center" justify="center" gap="2" className="reviews__rating">
-          <Stars rating={GOOGLE_RATING.value} label={`${GOOGLE_RATING.value} / 5`} />
-          <Text as="span" weight="6" className="reviews__rating-value">
-            <bdi dir="ltr">{GOOGLE_RATING.value.toFixed(1)}</bdi>
-          </Text>
-          <Text as="span" size="3" color="b" low>
-            {t("reviewsCount", { count: GOOGLE_RATING.count })}
-          </Text>
-        </Flex>
-      ) : null}
+        {GOOGLE_RATING ? (
+          <Flex items="center" gap="2">
+            <Rating size="4" title={`(${GOOGLE_RATING.value})`} rating={GOOGLE_RATING.value} />
+            <Text as="span" size="3" color="b" low>
+              {t("reviewsCount", { count: GOOGLE_RATING.count })}
+            </Text>
+          </Flex>
+        ) : null}
+      </Paper>
 
       {REVIEWS.length > 0 ? (
         <Grid cols={{ default: "1fr", sm: "1fr 1fr" }} gap="5">
@@ -92,10 +104,11 @@ const Reviews = () => {
                   <Text as="span" weight="5" size="3">
                     {review.author}
                   </Text>
-                  <Stars rating={review.rating} label={`${review.rating} / 5`} />
+                  {/* <Stars rating={review.rating} label={`${review.rating} / 5`} />
                   <Text as="span" size="2" color="b" low>
                     {formatReviewDate(review.date, locale)}
-                  </Text>
+                  </Text> */}
+                  <Rating size="1" title={`(${review.rating})`} rating={review.rating} />
                 </Flex>
 
                 <IconButton

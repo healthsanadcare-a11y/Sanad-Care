@@ -131,10 +131,10 @@
 }
 
 @media (min-width: 900px) {
-  /* Fixed tracks rather than fractions: keeps the copy and the narrow arch
-     close together instead of stranding the image in a wide empty column. */
+  /* Fixed tracks rather than fractions: keeps the copy and the wide dissolve
+     photo close together instead of stranding the image in a wide empty column. */
   .hero__inner {
-    grid-template-columns: minmax(0, 40rem) minmax(0, 20rem);
+    grid-template-columns: minmax(0, 40rem) minmax(0, 32rem);
     justify-content: center;
   }
 }
@@ -335,7 +335,6 @@
 }
 
 .hero__actions-note {
-  margin-top: -0.35rem;
   color: var(--B10);
 }
 
@@ -382,8 +381,8 @@
 }
 
 .hero__stat-value {
-  font-size: clamp(1.35rem, 2vw, 1.75rem);
-  font-weight: 700;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 500;
   line-height: 1.1;
   color: var(--B12);
 }
@@ -401,15 +400,12 @@
   position: relative;
   justify-self: center;
   width: 100%;
-  /* Sized so the whole hero (copy, arch and ticker) fits above the fold on a
+  /* Sized so the whole hero (copy, photo and ticker) fits above the fold on a
      1280x720 laptop once the header is accounted for. */
-  max-width: min(100%, 17rem);
-  aspect-ratio: 9 / 16;
-  /* Vertical radius of the arch dome: 9/16 of the height is half the width, so
-     28.125% gives a true semicircular top. Kept as a variable so the mobile
-     ratio can override it. */
-  --hero-arch-v: 28.125%;
-  --hero-arch-corner: 1.25rem;
+  max-width: min(100%, 32rem);
+  /* Landscape team-arrival photograph; 3:2 crops a sliver off each side while
+     keeping the caregivers and the doorway in frame. */
+  aspect-ratio: 3 / 2;
 }
 
 /* The frame fills the media box exactly, so the floating cards anchor to the
@@ -418,25 +414,28 @@
   position: absolute;
   inset: 0;
   overflow: hidden;
-  /* Arched top — echoes the Marrakech doorways in the photograph. */
-  border-radius: 50% 50% var(--hero-arch-corner) var(--hero-arch-corner) / var(--hero-arch-v)
-    var(--hero-arch-v) var(--hero-arch-corner) var(--hero-arch-corner);
-  border: 1px solid var(--B6);
-  box-shadow: var(--B4);
+  /* Softly rounded panel. No border, no shadow: the dissolve layer feathers
+     the photograph into the hero background, and a drawn outline would fight
+     that fade and re-introduce the hard edge it exists to remove. */
+  border-radius: 1.5rem;
 
   img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
+    /* Biased toward the soft wall greenery on the left so the feathered edge
+       lands on quiet content, not on the door's vertical lines. */
+    object-position: 35% center;
   }
 }
 
-/* Soft accent bloom sitting behind the arch. */
+/* Soft accent bloom sitting behind the photograph. Barely extends below the
+   frame: an opaque dissolve edge over a glow-tinted background reads as a
+   faint seam, so the bloom stays wide and high instead. */
 .hero__media::before {
   content: "";
   position: absolute;
-  inset: 12% -14% -8%;
+  inset: -10% -16% -6%;
   z-index: -1;
   border-radius: 50%;
   background: radial-gradient(
@@ -448,27 +447,37 @@
   pointer-events: none;
 }
 
+/* The photograph dissolves into the hero background on every edge: fully
+   background-colored at the borders, pure image at the center. The bottom
+   stays opaque over a longer stretch so no seam survives where the hero
+   meets the sections below it. */
 .hero__frame-fade {
   position: absolute;
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(180deg, transparent 52%, color-mix(in srgb, var(--B2) 85%, transparent) 100%),
-    radial-gradient(
-      120% 90% at 50% 100%,
-      color-mix(in srgb, var(--B2) 60%, transparent),
+    linear-gradient(
+      0deg,
+      var(--B2),
+      color-mix(in srgb, var(--B2) 96%, transparent) 16%,
       transparent 60%
-    );
+    ),
+    linear-gradient(180deg, var(--B2), transparent 12%),
+    linear-gradient(90deg, var(--B2), transparent 20%),
+    linear-gradient(270deg, var(--B2), transparent 20%);
 }
 
 .dark .hero__frame-fade {
   background:
-    linear-gradient(180deg, transparent 52%, color-mix(in srgb, var(--B1) 85%, transparent) 100%),
-    radial-gradient(
-      120% 90% at 50% 100%,
-      color-mix(in srgb, var(--B1) 60%, transparent),
+    linear-gradient(
+      0deg,
+      var(--B1),
+      color-mix(in srgb, var(--B1) 96%, transparent) 16%,
       transparent 60%
-    );
+    ),
+    linear-gradient(180deg, var(--B1), transparent 12%),
+    linear-gradient(90deg, var(--B1), transparent 20%),
+    linear-gradient(270deg, var(--B1), transparent 20%);
 }
 
 /* --- Floating glass cards ----------------------------------------------- */
@@ -539,26 +548,30 @@
 }
 
 .hero__card--response {
-  inset-block-start: 6%;
+  inset-block-start: -9%;
   inset-inline-start: -5%;
 }
 
 .hero__card--nurse {
-  inset-block-end: 25%;
-  inset-inline-end: -6%;
+  /* Stays on the upper end edge — the wall and doorway — clear of the
+     patient, who stands in the lower right of the photograph. */
+  inset-block-start: 12%;
+  inset-inline-end: 10%;
 }
 
 .hero__card--report {
-  inset-block-end: 3%;
-  inset-inline-start: -3%;
+  /* Sits at the photo's foot, on the zone the dissolve layer has already
+     faded to background, so it never covers the door interaction. */
+  inset-block-end: -7%;
+  inset-inline-start: -2%;
 }
 
 @media (max-width: 899px) {
   .hero__media {
     /* Cards stack underneath, so the box is content-sized; the frame carries
-       the ratio itself. Keeping 9:16 here avoids cropping the subject. */
+       the ratio itself. */
     aspect-ratio: auto;
-    max-width: min(100%, 18.7rem);
+    max-width: min(100%, 26rem);
     display: grid;
     gap: 0.6rem;
   }
@@ -566,7 +579,7 @@
   .hero__frame {
     position: relative;
     inset: auto;
-    aspect-ratio: 9 / 16;
+    aspect-ratio: 3 / 2;
   }
 
   .hero__card {

@@ -1,7 +1,13 @@
 /* Service cards (services page and home highlights). */
 
+.service-card {
+  display: flex;
+  flex-direction: column;
+}
+
 .service-card__media {
   position: relative;
+  flex: none;
   margin: 0.75rem;
   border-radius: var(--R3, 0.5em);
   overflow: hidden;
@@ -45,7 +51,14 @@
 }
 
 .service-card__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
   padding: 0 0.75rem 0.75rem;
+}
+
+.service-card__actions {
+  margin-block-start: auto;
 }
 
 @media (prefers-reduced-motion: reduce) {

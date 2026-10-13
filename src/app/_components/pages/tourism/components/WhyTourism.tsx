@@ -18,7 +18,7 @@ const WhyTourism = () => {
       <div className="tourism-container tourism-band">
         <header className="tour-head tour-head--center">
           <Reveal index={0}>
-            <Chips corner="full" color="p" variant="soft" size="3">
+            <Chips color="p" size="4">
               {t("subtitle")}
             </Chips>
           </Reveal>

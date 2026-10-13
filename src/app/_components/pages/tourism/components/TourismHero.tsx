@@ -14,7 +14,7 @@ const TourismHero = () => {
       <div className="tourism-container tourism-hero__grid">
         <div className="tourism-hero__content">
           <Reveal index={0}>
-            <Chips corner="full" color="p" variant="soft" size="3">
+            <Chips color="p" size="4">
               {t("nav.tourism")}
             </Chips>
           </Reveal>

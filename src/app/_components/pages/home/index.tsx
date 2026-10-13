@@ -1,5 +1,6 @@
 import HeroSection from "../../hero";
 import Reviews from "../../reviews";
+import ClosingCta from "./components/closingCta";
 import FamilySection from "./components/family";
 import { HomeNursingSeoSections } from "./components/homeNursing";
 import MedicalTourism from "./components/medicalTourism";
@@ -16,6 +17,7 @@ export default function Home() {
       <PatientSection />
       <HomeNursingSeoSections />
       <Reviews />
+      <ClosingCta />
     </div>
   );
 }

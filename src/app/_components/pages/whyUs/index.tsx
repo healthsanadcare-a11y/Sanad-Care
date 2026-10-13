@@ -63,10 +63,9 @@ const WhyUs = () => {
           <div className="sc-container">
             <header className="sc-intro">
               <Reveal index={0}>
-                <p className="sc-kicker">
-                  <span className="sc-kicker__rule" aria-hidden="true" />
+                <Chips color="p" size="4">
                   {t("whyUs.badge")}
-                </p>
+                </Chips>
               </Reveal>
 
               <Reveal index={1}>
@@ -172,7 +171,7 @@ const WhyUs = () => {
         <Reveal>
           <Paper flow="4" className="wu-statement">
             <div>
-              <Chips corner="full" color="p" variant="soft" size="3">
+              <Chips color="p" size="4">
                 {t("whyUs.page.question.subtitle")}
               </Chips>
               <Heading as="h2" size="9" weight="9" className="big-question">
@@ -190,7 +189,7 @@ const WhyUs = () => {
         <Reveal>
           <Paper flow="4">
             <div>
-              <Chips corner="full" color="p" variant="soft" size="3">
+              <Chips color="p" size="4">
                 {t("whyUs.page.details.subtitle")}
               </Chips>
               <Heading as="h2" size="8" weight="8" className="section-title">
@@ -225,7 +224,7 @@ const WhyUs = () => {
           <Paper flow="4">
             <div className="wu-statement">
               <div>
-                <Chips corner="full" color="p" variant="soft" size="3">
+                <Chips color="p" size="4">
                   {t("whyUs.page.measurement.subtitle")}
                 </Chips>
                 <Heading as="h2" size="8" weight="8" className="section-title">
@@ -258,9 +257,7 @@ const WhyUs = () => {
                     <ul className="wu-check-list" role="list">
                       {indices.map((itemIndex) => (
                         <li key={itemIndex}>
-                          <span className="wu-check__icon" aria-hidden="true">
-                            <CircleCheck width={16} strokeWidth={2} />
-                          </span>
+                          <CircleCheck width={16} strokeWidth={2} />
                           <Text size="4" color="b" low>
                             {t(`whyUs.page.measurement.list.${itemIndex}`)}
                           </Text>
@@ -279,7 +276,7 @@ const WhyUs = () => {
         <Reveal>
           <Paper flow="4" className="wu-statement">
             <div>
-              <Chips corner="full" color="p" variant="soft" size="3">
+              <Chips color="p" size="4">
                 {t("whyUs.page.visible.subtitle")}
               </Chips>
               <Heading as="h2" size="8" weight="8" className="section-title">
@@ -306,7 +303,7 @@ const WhyUs = () => {
           <Grid gap="6" cols={{ default: "1fr", md: "1fr 1fr" }} items="center">
             <Paper flow="4">
               <div>
-                <Chips corner="full" color="p" variant="soft" size="3">
+                <Chips color="p" size="4">
                   {t("whyUs.page.grow.subtitle")}
                 </Chips>
                 <Heading as="h2" size="8" weight="8" className="section-title">
@@ -328,7 +325,7 @@ const WhyUs = () => {
         <Reveal>
           <Paper flow="4" className="wu-statement">
             <div>
-              <Chips corner="full" color="p" variant="soft" size="3">
+              <Chips color="p" size="4">
                 {t("whyUs.page.promise.subtitle")}
               </Chips>
               <Heading as="h2" size="8" weight="8" className="section-title">
@@ -342,9 +339,7 @@ const WhyUs = () => {
               {[0, 1, 2].map((i) => (
                 <li key={i}>
                   <Reveal variant="item" index={i} className="wu-promise">
-                    <span className="wu-promise__icon" aria-hidden="true">
-                      <CircleCheck width={22} strokeWidth={2} />
-                    </span>
+                    <CircleCheck stroke="var(--P9)" width={22} strokeWidth={2} />
                     <Text size="4" weight="5">
                       {t(`whyUs.page.promise.list.${i}`)}
                     </Text>

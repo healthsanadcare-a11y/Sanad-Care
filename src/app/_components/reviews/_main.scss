@@ -5,22 +5,11 @@
 .reviews {
   display: grid;
   gap: clamp(1.5rem, 3vw, 2.25rem);
-  max-width: 1180px;
-  margin: 0 auto;
   padding-inline: clamp(1rem, 4vw, 2rem);
-}
-
-.reviews__head {
-  max-width: 44rem;
-  margin: 0 auto;
 }
 
 .reviews__lead {
   text-wrap: pretty;
-}
-
-.reviews__rating {
-  flex-wrap: wrap;
 }
 
 .reviews__rating-value {

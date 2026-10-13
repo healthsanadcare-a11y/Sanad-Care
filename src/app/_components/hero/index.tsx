@@ -4,9 +4,9 @@ import { useTranslations } from "next-intl";
 import type { CSSProperties, ReactNode } from "react";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
 
-const HERO_IMAGE = "/images/hero/hero-care-portrait-9x16.avif";
-const HERO_IMAGE_WIDTH = 375;
-const HERO_IMAGE_HEIGHT = 667;
+const HERO_IMAGE = "/images/elder-care/home-care-team-arrival-marrakech-sanadcare.avif";
+const HERO_IMAGE_WIDTH = 1000;
+const HERO_IMAGE_HEIGHT = 562;
 
 type CardKey = "response" | "nurse" | "report";
 

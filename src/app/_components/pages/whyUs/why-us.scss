@@ -339,24 +339,6 @@
   gap: 1.1rem;
 }
 
-.sc-kicker {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  margin: 0;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--P11);
-}
-
-.sc-kicker__rule {
-  width: 2.2rem;
-  height: 1px;
-  background: var(--P11);
-}
-
 .sc-title {
   margin: 0;
   font-size: clamp(2.2rem, 4.4vw, 3.6rem);
@@ -539,7 +521,6 @@
 
 /* --- RTL: no tracking, more leading, mirrored arrow --------------------- */
 
-[dir="rtl"] .sc-kicker,
 [dir="rtl"] .sc-quote-src {
   letter-spacing: 0;
 }

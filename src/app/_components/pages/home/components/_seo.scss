@@ -11,132 +11,101 @@
   width: 100%;
 }
 
-.home-seo__final-cta {
-  position: relative;
-  width: 100%;
-  padding: clamp(1.5rem, 4vw, 3.5rem);
-  border-radius: var(--R5);
-  overflow: hidden;
+// --- Closing CTA (end of homepage, before the footer) -----------------------
+.home-closing {
+  padding-block-end: clamp(2.5rem, 6vw, 4.5rem);
 }
 
-.home-seo__final-cta-grid {
+.home-closing__grid {
   display: grid;
-  gap: clamp(1.75rem, 4vw, 3rem);
+  gap: clamp(1.25rem, 3vw, 2.25rem);
   align-items: center;
 }
 
-.home-seo__final-cta-content {
+.home-closing__content {
   display: grid;
-  gap: clamp(1rem, 2.2vw, 1.5rem);
+  align-content: center;
   justify-items: start;
+  gap: var(--S4);
   min-width: 0;
 }
 
-.home-seo__final-cta-head {
-  display: flex;
-  flex-direction: column;
-  gap: var(--S2);
-  width: 100%;
+.home-closing__eyebrow {
+  margin: 0;
+  font-size: var(--F2);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--P11);
 }
 
-.home-seo__final-cta-title {
-  font-size: clamp(2.05rem, 1.35rem + 2.5vw, 3.9rem);
-  line-height: 1.06;
-  letter-spacing: -0.02em;
+.home-closing__title {
+  margin: 0;
+  font-size: clamp(1.45rem, 1.1rem + 1.4vw, 2.15rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
   text-wrap: balance;
 }
 
-.home-seo__final-cta-lead {
+.home-closing__accent {
+  color: var(--P11);
+}
+
+.home-closing__lead {
+  margin: 0;
   max-width: 54ch;
-  color: var(--cta-muted);
   text-wrap: pretty;
 }
 
-// --- proof stats ------------------------------------------------------------
-.home-seo__final-cta-stats {
-  display: grid;
-  gap: var(--S3);
-  grid-template-columns: 1fr;
+.home-closing__trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.1rem;
   margin: 0;
-  width: 100%;
+  padding: 0;
+  list-style: none;
 }
 
-.home-seo__stat {
-  display: grid;
-  gap: 0.1rem;
-  padding: var(--S4);
-  border-radius: 0.9rem;
-  background: color-mix(in srgb, var(--cta-ink) 6%, transparent);
-}
-
-.home-seo__stat .av- {
-  margin-block-end: 0.5rem;
-}
-
-.home-seo__stat-value {
-  font-size: var(--F6);
-  font-weight: 700;
-  color: var(--cta-ink);
-  font-variant-numeric: tabular-nums;
-}
-
-.home-seo__stat-label {
-  margin: 0;
+.home-closing__trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   font-size: var(--F3);
-  color: var(--cta-muted);
+  color: var(--B10);
 }
 
-// --- live availability card over the photo ----------------------------------
-.home-seo__final-cta-visual {
+.home-closing__trust-item svg {
+  flex: none;
+  color: var(--P11);
+}
+
+.home-closing__media {
   position: relative;
   min-width: 0;
 }
 
-.home-seo__final-cta-photo {
+.home-closing__photo {
   display: block;
   inline-size: 100%;
-  aspect-ratio: 4 / 5;
-  max-block-size: 34rem;
+  block-size: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  border-radius: 1.15rem;
-  border: 1px solid var(--cta-line);
-  box-shadow: 0 24px 50px -30px color-mix(in srgb, var(--B12) 70%, transparent);
+  border-radius: 0.9rem;
+  border: 1px solid var(--B5);
 }
 
-.home-seo__final-cta-live {
-  --live-shadow-ink: var(--B12);
-
-  position: absolute;
-  inset-inline-start: clamp(0.75rem, 2vw, 1.25rem);
-  inset-block-end: clamp(0.75rem, 2vw, 1.25rem);
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.55rem 0.85rem;
-  border: 1px solid color-mix(in srgb, var(--B1) 24%, transparent);
-  border-radius: 0.85rem;
-  background: color-mix(in srgb, var(--B1) 82%, transparent);
-  backdrop-filter: blur(14px) saturate(140%);
-  color: var(--B12);
-  // Layered modern shadow: hairline contact, soft ambient, faint green bloom
-  // (live status) and an inner top highlight for the glass edge.
-  box-shadow:
-    0 1px 2px color-mix(in srgb, var(--live-shadow-ink) 12%, transparent),
-    0 10px 24px -12px color-mix(in srgb, var(--live-shadow-ink) 38%, transparent),
-    0 30px 60px -30px color-mix(in srgb, var(--Su9) 40%, transparent),
-    inset 0 1px 0 color-mix(in srgb, var(--B1) 65%, transparent);
+[dir="rtl"] .home-closing__title {
+  letter-spacing: 0;
+  line-height: 1.4;
 }
 
-.dark .home-seo__final-cta-live {
-  --live-shadow-ink: var(--B1);
-
-  box-shadow:
-    0 1px 2px color-mix(in srgb, var(--live-shadow-ink) 30%, transparent),
-    0 10px 24px -12px color-mix(in srgb, var(--live-shadow-ink) 48%, transparent),
-    0 30px 60px -30px color-mix(in srgb, var(--Su9) 30%, transparent),
-    inset 0 1px 0 color-mix(in srgb, var(--B12) 12%, transparent);
+@media (min-width: 900px) {
+  .home-closing__grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  }
 }
 
+// --- live availability badge over the closing photo --------------------------
 .home-seo__live-body {
   display: grid;
   gap: 0.05rem;
@@ -183,53 +152,10 @@
   }
 }
 
-[dir="rtl"] .home-seo__final-cta-title {
-  letter-spacing: 0;
-  line-height: 1.35;
-}
-
-@media (min-width: 560px) {
-  .home-seo__final-cta-stats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 900px) {
-  .home-seo__final-cta-grid {
-    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  }
-}
-
-@media (max-width: 767px) {
-  .home-seo__final-cta {
-    padding: var(--S6);
-  }
-
-  .home-seo__final-cta-actions {
-    flex-direction: column;
-  }
-
-  .home-seo__final-cta-actions > * {
-    width: 100%;
-  }
-
-  .home-seo__final-cta-photo {
-    max-block-size: 24rem;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .home-seo__status-dot::after {
     animation: none;
     opacity: 0;
-  }
-
-  .home-seo__final-cta-actions .bu- {
-    transition: none;
-  }
-
-  .home-seo__final-cta-actions .bu-:hover {
-    transform: none;
   }
 }
 
@@ -253,10 +179,6 @@
   display: flex;
   flex-direction: column;
   gap: var(--S3);
-}
-
-.booking-journey__trust {
-  margin-top: var(--S1);
 }
 
 .booking-journey__steps {
@@ -294,15 +216,17 @@
   top: 0;
   display: grid;
   place-items: center;
-  height: var(--booking-node);
-  min-width: var(--booking-node);
+  width: var(--booking-node);
+  aspect-ratio: 1/1;
+  background: var(--B1);
+  border: 3px solid var(--P9);
+  border-radius: 50%;
   padding-inline: 0.25rem;
   font-family: var(--mono-font);
   font-size: var(--F6);
   font-weight: 700;
   line-height: 1;
   color: var(--P11);
-  background: var(--B1);
   z-index: 1;
 }
 

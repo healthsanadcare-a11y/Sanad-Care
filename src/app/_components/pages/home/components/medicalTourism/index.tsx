@@ -1,29 +1,16 @@
 import { Button, Chips, Grid, Heading, Paper, Text } from "@pillar-ui/core";
-import {
-  Ambulance,
-  ArrowRight,
-  Discount,
-  Globe,
-  Location,
-  Plane,
-  Verified,
-} from "@pillar-ui/icons";
-import { useLocale, useTranslations } from "next-intl";
+import { Ambulance, ArrowRight, Globe, Location, Plane, Receipt, Verified } from "@pillar-ui/icons";
+import { useTranslations } from "next-intl";
 import { Reveal } from "@/app/_components/reveal";
 import { RevealImage } from "@/app/_components/reveal/image";
 import { Box } from "@/app/_components/box";
 import { Link } from "@/i18n/navigation";
-import { LocaleKey } from "@/types/localeProps.interface";
 
-const TOURISM_IMAGES: Record<LocaleKey, string> = {
-  en: "/home-nursing-service-marrakech-sanadcare.avif",
-  fr: "/infirmiere-soins-domicile-marrakech-sanadcare.avif",
-  ar: "/%D8%AA%D9%85%D8%B1%D9%8A%D8%B6-%D9%85%D9%86%D8%B2%D9%84%D9%8A-%D9%85%D8%B1%D8%A7%D9%83%D8%B4-%D8%B3%D9%86%D8%AF-%D9%83%D9%8A%D8%B1.avif",
-};
+const TOURISM_IMAGE =
+  "/images/medical-assistance-tourists/medical-assistance-tourists-marrakech-sanadcare.avif";
 
 const MedicalTourism = () => {
   const t = useTranslations("tourism");
-  const locale = useLocale() as LocaleKey;
 
   const FEATURES = [
     {
@@ -45,8 +32,8 @@ const MedicalTourism = () => {
       description: t("features.multilingual.description"),
     },
     {
-      slug: "exceptional-value",
-      icon: <Discount width={32} stroke="var(--P9)" strokeWidth={1.5} />,
+      slug: "clear-pricing",
+      icon: <Receipt width={32} stroke="var(--P9)" strokeWidth={1.5} />,
       title: t("features.value.title"),
       description: t("features.value.description"),
     },
@@ -94,7 +81,7 @@ const MedicalTourism = () => {
           <div className="home-care-media">
             <Paper className="home-care-media__frame" corner="5" border>
               <RevealImage
-                src={TOURISM_IMAGES[locale]}
+                src={TOURISM_IMAGE}
                 alt={t("imageAlt")}
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
               />
