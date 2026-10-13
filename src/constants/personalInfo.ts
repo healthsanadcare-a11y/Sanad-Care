@@ -20,9 +20,9 @@ export const PERSONAL_INFO = {
     whatsapp: "https://wa.me/212704524625",
   },
   information: {
-    address: "Domicilié au N° 3 Immeuble Palmier 104 Lotissement IGUIDER 2 ROUIDATE MARRAKECH",
+    address: "N° 3, Immeuble Palmier 104, Lotissement Iguider 2, Rouidate, Marrakech",
     name: "Sanad Care",
-    workingDays: "Everyday",
-    workingHours: "7/7 - 24/24",
+    workingDays: "Every day",
+    workingHours: "Reachable day and night",
   },
 };

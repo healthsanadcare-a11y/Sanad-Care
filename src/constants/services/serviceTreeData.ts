@@ -35,106 +35,250 @@ export interface ServiceTreeItem {
   metaTitle: LocalizedText;
   metaDescription: LocalizedText;
   keywords: LocalizedArray;
+  /** Marrakech areas where this service is most requested. */
+  areas: LocalizedArray;
   description: LocalizedText;
   highlights: LocalizedArray;
   faqs: LocalizedFAQs;
 }
 
 export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
-  "iv-therapy-marrakech": {
-    slug: "iv-therapy-marrakech",
+  "vitamin-therapy-marrakech": {
+    slug: "vitamin-therapy-marrakech",
+    areas: {
+      en: [
+        "Gueliz",
+        "Hivernage",
+        "Medina",
+        "Kasbah",
+        "Palmeraie",
+        "Agdal",
+        "Prestigia",
+        "Amelkis",
+        "Al Maaden",
+        "Route de l'Ourika",
+      ],
+      fr: [
+        "Guéliz",
+        "Hivernage",
+        "Médina",
+        "Kasbah",
+        "Palmeraie",
+        "Agdal",
+        "Prestigia",
+        "Amelkis",
+        "Al Maaden",
+        "Route de l'Ourika",
+      ],
+      ar: [
+        "جليز",
+        "الهيفرناج",
+        "المدينة العتيقة",
+        "القصبة",
+        "النخيل",
+        "أكدال",
+        "برستيجيا",
+        "أملاكيس",
+        "المعادن",
+        "طريق أوريكا",
+      ],
+    },
     packs: [],
-    shortTitle: { en: "IV therapy", fr: "Perfusion à domicile", ar: "المحاليل الوريدية" },
+    shortTitle: { en: "Sanad Care IV", fr: "Sanad Care IV", ar: "Sanad Care IV" },
     procedures: ["iv-infusion"],
     category: "service",
     title: {
-      en: "IV Therapy & Perfusion at Home in Marrakech",
-      fr: "Perfusion à Domicile à Marrakech",
-      ar: "تركيب المحاليل الوريدية بالمنزل في مراكش",
+      en: "Sanad Care IV: vitamin infusions at home or hotel in Marrakech, on prescription",
+      fr: "Sanad Care IV : la vitaminothérapie encadrée par un médecin",
+      ar: "محاليل الفيتامينات في بيتك أو فندقك بمراكش، بوصفة طبية",
     },
     subtitle: {
-      en: "Professional Hydration, Vitamin Drips, and Intravenous Treatments",
-      fr: "Mise en place de perfusions de réhydratation ou de traitements IV",
-      ar: "تركيب محاليل التغذية والترطيب والعلاجات الوريدية باحترافية",
+      en: "The doctor prescribes the right infusion; a qualified nurse stays with you from start to finish — at home, at your hotel or riad.",
+      fr: "Le médecin prescrit la perfusion adaptée et un infirmier qualifié reste auprès de vous du début à la fin — à domicile, à l'hôtel ou au riad.",
+      ar: "الطبيب يصف لك المحلول المناسب، ويركّبه ممرض مؤهل يبقى بجانبك من البداية إلى النهاية، في المنزل أو الفندق أو الرياض.",
     },
     metaTitle: {
-      en: "IV Therapy Marrakech | Perfusion at Home",
-      fr: "Perfusion à Domicile Marrakech | Perfusion IV",
-      ar: "محلول وريدي منزلي مراكش | تركيب محاليل في المنزل",
+      en: "IV Vitamin Therapy in Marrakech, on Prescription | Sanad Care IV",
+      fr: "Vitaminothérapie à Marrakech sur prescription | Sanad Care IV",
+      ar: "العلاج بالفيتامينات في مراكش بوصفة طبية | Sanad Care IV",
     },
     metaDescription: {
-      en: "Get professional perfusion and IV therapy at home in Marrakech. Hydration drips, post-surgery IV treatments, and medical infusions managed by experienced nurses.",
-      fr: "Bénéficiez de perfusions et d'antibiothérapies IV à domicile à Marrakech. Réhydratation, suivi post-opératoire gérés par des infirmiers qualifiés.",
-      ar: "احصل على تركيب محاليل وريدية وعلاجات وريدية في منزلك بمراكش. محاليل الجفاف، محاليل ما بعد الجراحة تحت إشراف ممرضين ذوي خبرة.",
+      en: "IV vitamin and hydration infusions in Marrakech: prescribed by a doctor, given by a qualified nurse who stays with you until the end. At home, hotel or riad.",
+      fr: "Perfusions de vitamines et de réhydratation à Marrakech, prescrites par un médecin et réalisées par un infirmier qualifié, à domicile, à l'hôtel ou au riad.",
+      ar: "محاليل الفيتامينات والترطيب بالتسريب الوريدي في مراكش، يصفها الطبيب ويركّبها ممرض مؤهل ويبقى معك حتى نهاية الجلسة، في المنزل أو الفندق أو الرياض.",
     },
     keywords: {
       en: [
+        "vitamin IV Marrakech",
         "IV therapy Marrakech",
+        "vitamin infusion at home Marrakech",
         "hydration drip Marrakech",
-        "hydration IV at home Marrakech",
-        "post surgery IV therapy Marrakech",
+        "Sanad Care IV",
       ],
       fr: [
-        "perfusion à domicile Marrakech",
+        "vitaminothérapie Marrakech",
+        "perfusion de vitamines à domicile Marrakech",
         "perfusion IV Marrakech",
-        "perfusion de réhydratation à domicile",
-        "traitement intraveineux à domicile",
+        "réhydratation à domicile Marrakech",
+        "Sanad Care IV",
       ],
       ar: [
-        "تركيب محاليل وريدية بالمنزل مراكش",
-        "محلول فيتامينات منزلي مراكش",
-        "تغذية وريدية في المنزل بمراكش",
-        "محلول ترطيب في المنزل",
+        "العلاج بالفيتامينات مراكش",
+        "محاليل الفيتامينات في المنزل مراكش",
+        "محلول وريدي بوصفة طبية",
+        "تركيب محاليل في الفندق مراكش",
+        "Sanad Care IV",
       ],
     },
     description: {
-      en: "Our registered nurses specialize in installing and monitoring intravenous infusions at home. From physician-prescribed antibiotic perfusions to hydration and post-surgical support, we stay on-site during the treatment to ensure safety and comfort.",
-      fr: "Nos infirmiers diplômés d'État sont formés à la pose et au suivi de cathéters veineux et perfusions. Qu'il s'agisse d'antibiotiques ou de solutés de réhydratation, l'infirmier assure une surveillance clinique tout au long de la perfusion.",
-      ar: "يتخصص ممرضونا في تركيب ومراقبة المحاليل والأدوية الوريدية بالمنزل. بدءاً من المضادات الحيوية الوريدية الموصوفة إلى محاليل الجفاف، نضمن مراقبة مستمرة للمريض لسلامته.",
+      en: "A Sanad Care service for vitamin and hydration infusions in Marrakech. Every session starts with the doctor's assessment: he decides whether an infusion is right for you and which one; the nurse follows the prescription and monitors you throughout.",
+      fr: "Une prestation Sanad Care pour les perfusions de vitamines et de réhydratation à Marrakech. Chaque séance commence par l'avis du médecin : il décide si la perfusion vous convient et laquelle ; l'infirmier exécute la prescription et vous surveille pendant toute la séance.",
+      ar: "خدمة من سند كير لتركيب محاليل الفيتامينات والترطيب بالتسريب الوريدي في مراكش. كل جلسة تبدأ برأي الطبيب: هو من يقرر إن كان المحلول مناسباً لك وأيّ محلول يُستعمل، والممرض ينفّذ الوصفة ويراقبك طوال الجلسة.",
     },
     highlights: {
       en: [
-        "Peripheral venous catheter placement",
-        "Continuous monitoring of drip rate and vital signs",
-        "Catheter care and complication prevention",
-        "Post-therapy clean-up and reporting",
+        "You write to us on WhatsApp and we reply in under 30 minutes.",
+        "Once the appointment is confirmed, the partner doctor calls you and decides whether the session is right for you. No session without his approval.",
+        "The nurse arrives with the prescribed infusion and single-use equipment.",
+        "The nurse places the infusion and stays with you until it ends, monitoring you throughout. Duration: 45 minutes to 1 hour.",
+        "The doctor decides: the infusion is chosen based on his assessment.",
+        "A qualified nurse stays by your side, from placing the line to removing it.",
       ],
       fr: [
-        "Pose sécurisée de cathéters veineux périphériques",
-        "Surveillance en continu du débit et des constantes vitales",
-        "Prévention du risque infectieux et contrôle du site de perfusion",
-        "Retrait du matériel et rapport d'intervention",
+        "Vous nous écrivez sur WhatsApp et nous répondons en moins de 30 minutes.",
+        "Une fois le rendez-vous confirmé, le médecin partenaire vous appelle et décide si la séance vous convient. Pas de séance sans son accord.",
+        "L'infirmier arrive avec le produit prescrit et du matériel à usage unique.",
+        "L'infirmier pose la perfusion et reste avec vous jusqu'à la fin, en suivant votre état tout au long de la séance. Durée : de 45 minutes à 1 heure.",
+        "C'est le médecin qui décide : la perfusion est choisie selon son évaluation.",
+        "Un infirmier qualifié à vos côtés, de la pose de la perfusion à son retrait.",
       ],
       ar: [
-        "تركيب القسطرة الوريدية الطرفية بأمان",
-        "مراقبة مستمرة لمعدل تدفق المحلول والعلامات الحيوية",
-        "العناية بالقسطرة والوقاية من الالتهابات الوريدية",
-        "إزالة المحلول وتوثيق التحديثات الطبية",
+        "تراسلنا على واتساب، ونرد في أقل من 30 دقيقة.",
+        "بعد تأكيد الموعد، يتصل بك الطبيب الشريك ويقرر إن كانت الجلسة مناسبة لك. لا توجد جلسة دون موافقته.",
+        "الممرض يصل ومعه المحلول الموصوف ومعدات للاستعمال الواحد.",
+        "الممرض يركّب المحلول ويبقى معك حتى نهايته، ويتابع حالتك طوال الجلسة. المدة: من 45 دقيقة إلى ساعة.",
+        "القرار للطبيب: المحلول يُختار لك بعد تقييمه.",
+        "ممرض مؤهل بجانبك، من تركيب القسطرة إلى نزعها.",
       ],
     },
     faqs: {
       en: [
         {
-          q: "How long does a nurse stay for a perfusion?",
-          a: "The nurse remains present for the entire duration of the infusion (typically 45 minutes to 2 hours) to monitor the patient's reaction.",
+          q: "Do I need a prescription?",
+          a: "Yes. After the appointment is confirmed, the partner doctor calls you and decides whether the infusion is right for you. If you have a prescription from your own doctor, send it to us.",
+        },
+        {
+          q: "Is the session suitable for everyone?",
+          a: "No. Some medical conditions don't allow it, which is why the doctor assesses each situation individually.",
+        },
+        {
+          q: "How long does a session last?",
+          a: "From 45 minutes to 1 hour, and the nurse stays present the whole time.",
+        },
+        {
+          q: "How much does it cost?",
+          a: "It depends on the prescribed infusion and the place of the session; we confirm it in writing before the session.",
+        },
+        {
+          q: "Do you come to hotels?",
+          a: "Yes, to hotels and riads in Marrakech.",
+        },
+        {
+          q: "When can you come?",
+          a: "We set the appointment with you after the doctor's assessment, often the same day or the next day.",
         },
       ],
       fr: [
         {
-          q: "L'infirmier reste-t-il pendant toute la durée de la perfusion ?",
-          a: "Oui, l'infirmier reste sur place pour surveiller le déroulement (généralement de 45 minutes à 2 heures) et intervenir en cas de besoin.",
+          q: "Faut-il une ordonnance ?",
+          a: "Oui. Une fois le rendez-vous confirmé, le médecin partenaire vous appelle et décide si la perfusion vous convient. Si vous avez une ordonnance de votre médecin, envoyez-la nous.",
+        },
+        {
+          q: "La séance convient-elle à tout le monde ?",
+          a: "Non. Certaines situations médicales ne le permettent pas ; c'est pourquoi le médecin évalue chaque cas individuellement.",
+        },
+        {
+          q: "Combien de temps dure une séance ?",
+          a: "De 45 minutes à 1 heure, et l'infirmier reste présent tout au long.",
+        },
+        {
+          q: "Quel est le tarif ?",
+          a: "Il dépend de la perfusion prescrite et du lieu de la séance ; il vous est confirmé par écrit avant la séance.",
+        },
+        {
+          q: "Venez-vous à l'hôtel ?",
+          a: "Oui, dans les hôtels et riads de Marrakech.",
+        },
+        {
+          q: "Quand venez-vous ?",
+          a: "Nous fixons le rendez-vous avec vous après l'avis du médecin, souvent le jour même ou le lendemain.",
         },
       ],
       ar: [
         {
-          q: "كم من الوقت يبقى الممرض أثناء تركيب المحلول؟",
-          a: "يبقى الممرض متواجدًا طوال فترة تدفق المحلول (عادة من 45 دقيقة إلى ساعتين) لمراقبة استجابة المريض وضمان سلامته.",
+          q: "هل أحتاج وصفة طبية؟",
+          a: "نعم. بعد تأكيد الموعد، يتصل بك الطبيب الشريك ويقرر إن كان المحلول مناسباً لك. وإن كانت لديك وصفة من طبيبك، أرسلها لنا.",
+        },
+        {
+          q: "هل تصلح الجلسة للجميع؟",
+          a: "لا. بعض الحالات الصحية لا تسمح بها، ولهذا الطبيب يقيّم كل حالة على حدة.",
+        },
+        {
+          q: "كم تدوم الجلسة؟",
+          a: "من 45 دقيقة إلى ساعة، والممرض حاضر طوال الوقت.",
+        },
+        {
+          q: "كم التعرفة؟",
+          a: "حسب المحلول الموصوف ومكان الجلسة، نؤكدها لك كتابياً قبل الجلسة.",
+        },
+        {
+          q: "هل تأتون إلى الفندق؟",
+          a: "نعم، إلى الفنادق والرياضات في مراكش.",
+        },
+        {
+          q: "متى تأتون؟",
+          a: "نحدد معك الموعد بعد رأي الطبيب، وغالباً في نفس اليوم أو اليوم الموالي.",
         },
       ],
     },
   },
   "elderly-care-marrakech": {
     slug: "elderly-care-marrakech",
+    areas: {
+      en: [
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Targa",
+        "Route de l'Ourika",
+        "Amelkis",
+        "Prestigia",
+        "Gueliz",
+        "Semlalia",
+      ],
+      fr: [
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Targa",
+        "Route de l'Ourika",
+        "Amelkis",
+        "Prestigia",
+        "Guéliz",
+        "Semlalia",
+      ],
+      ar: [
+        "الهيفرناج",
+        "النخيل",
+        "أكدال",
+        "تاركة",
+        "طريق أوريكا",
+        "أملاكيس",
+        "برستيجيا",
+        "جليز",
+        "السملالية",
+      ],
+    },
     packs: ["essential", "suivi", "intensif", "vip"],
     shortTitle: { en: "Elderly care", fr: "Soins aux aînés", ar: "رعاية كبار السن" },
     procedures: [],
@@ -145,9 +289,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية كبار السن في المنزل بمراكش",
     },
     subtitle: {
-      en: "Compassionate Caregiving, Medication Supervision, and Mobility Assistance",
-      fr: "Accompagnement bienveillant, suivi médical et aide à la mobilité pour seniors",
-      ar: "رعاية عطوفة، إشراف على الأدوية، ومساعدة في الحركة للمسنين",
+      en: "Caregiving, Medication Supervision, and Mobility Assistance",
+      fr: "Accompagnement, suivi médical et aide à la mobilité pour seniors",
+      ar: "إشراف على الأدوية، مساعدة في الحركة والنظافة، ومتابعة منتظمة للمسنين",
     },
     metaTitle: {
       en: "Elderly Care Marrakech | Senior Home Care Support",
@@ -155,9 +299,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية مسنين مراكش | خدمة رعاية كبار السن بالمنزل",
     },
     metaDescription: {
-      en: "Compassionate home care for seniors in Marrakech. Registered nurses and caregivers for medication management, hygiene, mobility support, and daily monitoring.",
-      fr: "Accompagnement des seniors à domicile à Marrakech. Garde-malade qualifié pour aide à l'hygiène, prise de médicaments, sécurité et mobilité.",
-      ar: "رعاية منزلية عطوفة لكبار السن في مراكش. ممرضون ومقدمو رعاية للإشراف على الأدوية، النظافة الشخصية، المساعدة الحركية، والمتابعة الصحية اليومية.",
+      en: "Home care for seniors in Marrakech. Qualified nurses and caregivers for medication management, hygiene, mobility support, and regular monitoring.",
+      fr: "Accompagnement des seniors à domicile à Marrakech. Infirmiers qualifiés pour l'aide à l'hygiène, la prise des médicaments, la sécurité et la mobilité.",
+      ar: "رعاية منزلية لكبار السن في مراكش. ممرضون مؤهلون ومقدمو رعاية للإشراف على الأدوية، النظافة الشخصية، المساعدة الحركية، والمتابعة المنتظمة.",
     },
     keywords: {
       en: [
@@ -180,40 +324,40 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Enable your elderly loved ones to maintain their independence in the comfort of their home. Sanad Care offers structured senior support including vitals tracking, medication organization, fall prevention, personal hygiene assistance, and warm companionship.",
-      fr: "Permettez à vos parents âgés de vieillir sereinement chez eux. Sanad Care propose un soutien structuré : gestion du pilulier, aide à la toilette, prévention des chutes, surveillance de l'alimentation et présence rassurante.",
-      ar: "ساعد والديك وكبار السن في عائلتك على العيش بسلام وراحة في منزلهم. يقدم سند كير رعاية كبار سن منظمة تشمل: تنظيم الأدوية، الوقاية من السقوط، المساعدة في النظافة الشخصية والمرافقة اليومية.",
+      en: "Enable your elderly loved ones to maintain their independence in the comfort of their home. Sanad Care offers structured senior support including vitals tracking, medication organization, reducing the risk of falls, personal hygiene assistance, and warm companionship.",
+      fr: "Permettez à vos parents âgés de vieillir sereinement chez eux. Sanad Care propose un soutien structuré : gestion du pilulier, aide à la toilette, réduction du risque de chute, surveillance de l'alimentation et présence rassurante.",
+      ar: "ساعد والديك وكبار السن في عائلتك على العيش بسلام وراحة في منزلهم. يقدم سند كير رعاية كبار سن منظمة تشمل: تنظيم الأدوية، تقليل خطر السقوط، المساعدة في النظافة الشخصية والمرافقة اليومية.",
     },
     highlights: {
       en: [
         "Medication preparation and adherence verification",
         "Gentle assistance with bathing, dressing, and hygiene",
-        "Safe transfer and mobility support to prevent falls",
-        "Daily reports sent directly to families and children",
+        "Safe transfer and mobility support to reduce the risk of falls",
+        "Written summary every week for the family and the doctor",
       ],
       fr: [
         "Préparation du pilulier et vérification de la prise des médicaments",
         "Aide douce à la toilette quotidienne et à l'habillage",
-        "Aide aux transferts et déplacements pour prévenir les chutes",
-        "Rapports réguliers envoyés aux enfants et à la famille",
+        "Aide aux transferts et déplacements pour réduire le risque de chute",
+        "Synthèse écrite chaque semaine pour la famille et le médecin",
       ],
       ar: [
         "تحضير الأدوية والتأكد من تناولها في مواعيدها",
         "مساعدة لطيفة ومحترمة في الاستحمام، النظافة والملابس",
-        "مساعدة في الحركة والتنقل لتفادي السقوط والإصابات",
-        "تقارير وتحديثات يومية ترسل مباشرة للأبناء والعائلة",
+        "مساعدة في الحركة والتنقل لتقليل خطر السقوط",
+        "ملخص مكتوب كل أسبوع للعائلة وللطبيب",
       ],
     },
     faqs: {
       en: [
         {
-          q: "Do you offer 24/7 care for elderly patients?",
-          a: "Yes, we can arrange continuous 24/7 nurse-led supervision for seniors who cannot be left alone.",
+          q: "Do you offer continuous care for elderly patients?",
+          a: "Yes, we can arrange continuous supervision, day and night, for seniors who cannot be left alone.",
         },
       ],
       fr: [
         {
-          q: "Proposez-vous une garde 24h/24 pour les personnes âgées ?",
+          q: "Proposez-vous une garde continue pour les personnes âgées ?",
           a: "Oui, nous pouvons organiser une présence continue en relais (jour et nuit) pour les aînés en perte d'autonomie.",
         },
       ],
@@ -228,6 +372,29 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "alzheimers-care-marrakech": {
     slug: "alzheimers-care-marrakech",
+    areas: {
+      en: [
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Route de l'Ourika",
+        "Amelkis",
+        "Targa",
+        "Bab Atlas",
+        "Gueliz",
+      ],
+      fr: [
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Route de l'Ourika",
+        "Amelkis",
+        "Targa",
+        "Bab Atlas",
+        "Guéliz",
+      ],
+      ar: ["الهيفرناج", "النخيل", "أكدال", "طريق أوريكا", "أملاكيس", "تاركة", "باب أطلس", "جليز"],
+    },
     packs: ["essential", "suivi", "intensif", "vip"],
     shortTitle: { en: "Alzheimer's care", fr: "Alzheimer", ar: "رعاية الزهايمر" },
     procedures: [],
@@ -238,9 +405,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية مرضى الزهايمر والخرف في المنزل بمراكش",
     },
     subtitle: {
-      en: "Specialized Memory Care, Behavioral Support, and Safety Supervision",
+      en: "Memory Care, Safety Supervision, and Gentle Daily Routines",
       fr: "Prise en charge spécialisée, repères et sécurité à domicile pour patients Alzheimer",
-      ar: "رعاية ذاكرة متخصصة، دعم سلوكي، وإشراف أمني كامل للمرضى",
+      ar: "رعاية ذاكرة، إشراف على سلامة المريض، وروتين يومي هادئ",
     },
     metaTitle: {
       en: "Alzheimer's Care Marrakech | Home Dementia Caregiver",
@@ -248,9 +415,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية زهايمر منزلية مراكش | مرافق مرضى الخرف",
     },
     metaDescription: {
-      en: "Specialized home care for Alzheimer's and dementia patients in Marrakech. Patient, experienced caregivers ensuring safety, memory stimulation, and family respite.",
-      fr: "Soins spécialisés Alzheimer à domicile à Marrakech. Infirmiers formés pour assurer la sécurité, la stimulation cognitive et le répit des proches.",
-      ar: "رعاية منزلية متخصصة لمرضى الزهايمر والخرف في مراكش. ممرضون ومقدمو رعاية يتمتعون بالصبر والخبرة لضمان السلامة وتنشيط الذاكرة.",
+      en: "Home care for Alzheimer's and dementia patients in Marrakech. Patient caregivers ensuring safety, memory stimulation, and family respite.",
+      fr: "Soins Alzheimer à domicile à Marrakech. Infirmiers formés pour assurer la sécurité, la stimulation cognitive et le répit des proches.",
+      ar: "رعاية منزلية لمرضى الزهايمر والخرف في مراكش. ممرضون مؤهلون ومقدمو رعاية للحفاظ على سلامة المريض وتنشيط الذاكرة.",
     },
     keywords: {
       en: [
@@ -275,7 +442,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     description: {
       en: "Caring for a family member with Alzheimer's is emotionally and physically exhausting. Our specialized caregivers and nurses provide a safe environment to prevent wandering, maintain structured daily routines, offer gentle cognitive stimulation, and give families essential respite.",
       fr: "Accompagner un proche atteint d'Alzheimer requiert patience et expertise. Nos intervenants forment un cadre rassurant pour éviter la désorientation, stimuler les fonctions cognitives et alléger la charge mentale des aidants familiaux.",
-      ar: "تتطلب رعاية مريض الزهايمر أو الخرف صبراً وخبرة خاصة. يقدم مقدمو الرعاية لدينا بيئة آمنة تمنع ضياع المريض، وتتبع روتينًا يوميًا مريحًا يساعد في إبطاء التدهور المعرفي.",
+      ar: "تتطلب رعاية مريض الزهايمر أو الخرف صبراً وخبرة خاصة. يقدم مقدمو الرعاية لدينا بيئة آمنة تحدّ من خطر ضياع المريض، مع روتين يومي واضح ونشاطات محفزة للذاكرة حسب توصيات الطبيب.",
     },
     highlights: {
       en: [
@@ -320,6 +487,29 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
   },
   "cancer-care-marrakech": {
     slug: "cancer-care-marrakech",
+    areas: {
+      en: [
+        "Agdal",
+        "Hivernage",
+        "Gueliz",
+        "Targa",
+        "Massira",
+        "Palmeraie",
+        "Amerchich",
+        "Semlalia",
+      ],
+      fr: [
+        "Agdal",
+        "Hivernage",
+        "Guéliz",
+        "Targa",
+        "Massira",
+        "Palmeraie",
+        "Amerchich",
+        "Semlalia",
+      ],
+      ar: ["أكدال", "الهيفرناج", "جليز", "تاركة", "المسيرة", "النخيل", "أمرشيش", "السملالية"],
+    },
     packs: [],
     shortTitle: { en: "Cancer support", fr: "Soins oncologiques", ar: "دعم مرضى السرطان" },
     procedures: ["iv-infusion", "standard-nursing-visit"],
@@ -332,7 +522,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     subtitle: {
       en: "Post-Chemotherapy Monitoring, Pain Relief, and Supportive Care",
       fr: "Suivi post-chimiothérapie, soulagement des effets secondaires et soutien",
-      ar: "متابعة ما بعد العلاج الكيماوي، تخفيف الآلام، والدعم الصحي الشامل",
+      ar: "متابعة ما بعد العلاج الكيميائي، تخفيف الآلام، والدعم الصحي الشامل",
     },
     metaTitle: {
       en: "Cancer Home Care Marrakech | Oncology Nursing Support",
@@ -340,9 +530,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية مرضى السرطان مراكش | تمريض منزلي لمرضى الأورام",
     },
     metaDescription: {
-      en: "Specialized cancer support care at home in Marrakech. Oncology nursing, chemotherapy side effects management, pain relief, and emotional support.",
-      fr: "Soins d'accompagnement du cancer à domicile à Marrakech. Suivi post-chimio, gestion de la douleur et écoute par des infirmiers spécialisés.",
-      ar: "رعاية منزلية متخصصة لدعم مرضى السرطان في مراكش. تمريض الأورام، إدارة الأعراض الجانبية للعلاج الكيماوي، وتخفيف الآلام بالمنزل.",
+      en: "Cancer support care at home in Marrakech. Oncology nursing, chemotherapy side effects management, pain relief, and emotional support.",
+      fr: "Soins d'accompagnement du cancer à domicile à Marrakech. Suivi post-chimio, gestion de la douleur et écoute par des infirmiers qualifiés.",
+      ar: "رعاية منزلية لدعم مرضى السرطان في مراكش. تمريض الأورام، إدارة الأعراض الجانبية للعلاج الكيميائي، وتخفيف الآلام بالمنزل.",
     },
     keywords: {
       en: [
@@ -360,33 +550,33 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: [
         "رعاية مرضى السرطان مراكش",
         "تمريض الأورام بالمنزل بمراكش",
-        "متابعة ما بعد الكيماوي في المنزل",
+        "متابعة ما بعد العلاج الكيميائي في المنزل",
         "تخفيف آلام السرطان بالمنزل",
       ],
     },
     description: {
-      en: "Undergoing cancer treatment is a challenging journey. Our oncology-trained home nurses assist patients with post-chemotherapy side effects, hydration drips, medication management, pain control, and psychological support.",
+      en: "Undergoing cancer treatment is a challenging journey. Our home nurses assist patients with post-chemotherapy side effects, hydration drips, medication management, pain control, and psychological support.",
       fr: "Faire face au cancer demande un accompagnement attentionné. Nos infirmiers prennent en charge la gestion des effets secondaires des traitements, le soulagement de la douleur et le suivi des constantes.",
-      ar: "يتطلب علاج السرطان رعاية متخصصة. يقدم ممرضونا المؤهلون المتابعة الطبية بعد جلسات الكيماوي، تركيب محاليل الترطيب، وتخفيف الآلام، ومتابعة العلامات الحيوية.",
+      ar: "يتطلب علاج السرطان رعاية متخصصة. يقدم ممرضونا المؤهلون المتابعة الطبية بعد جلسات العلاج الكيميائي، تركيب محاليل الترطيب بوصفة طبية، وتخفيف الآلام، ومتابعة العلامات الحيوية.",
     },
     highlights: {
       en: [
         "Medication management as prescribed by your doctor",
-        "Nausea, vomiting, and hydration management with IV drips",
+        "Nausea, vomiting, and hydration management with IV drips, on prescription",
         "Monitoring of prescribed pain relief",
-        "Deep emotional support and active listening for patients",
+        "Emotional support and active listening for patients",
       ],
       fr: [
         "Gestion des médicaments selon l'ordonnance de votre médecin",
-        "Gestion des nausées et réhydratation par perfusion à domicile",
+        "Gestion des nausées et réhydratation par perfusion, sur prescription",
         "Surveillance de la douleur selon l'ordonnance",
-        "Soutien psychologique fort et écoute attentive de la personne",
+        "Soutien psychologique et écoute attentive de la personne",
       ],
       ar: [
         "إدارة الأدوية حسب الوصفة الطبية",
-        "إدارة الغثيان والقيء وتركيب محاليل التغذية والترطيب الوريدية",
+        "إدارة الغثيان والقيء وتركيب محاليل الترطيب بوصفة طبية",
         "متابعة تسكين الألم حسب الوصفة الطبية",
-        "دعم معنوي ونفسي عميق والاستماع لمتطلبات المريض والمقربين منه",
+        "دعم معنوي ونفسي والاستماع لمتطلبات المريض والمقربين منه",
       ],
     },
     faqs: {
@@ -404,7 +594,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       ar: [
         {
-          q: "هل يمكنكم المتابعة بعد جلسة العلاج الكيماوي؟",
+          q: "هل يمكنكم المتابعة بعد جلسة العلاج الكيميائي؟",
           a: "نعم. نراقب الأعراض الجانبية، ونوفر الترطيب الوريدي، وننقل الأعراض إلى طبيبك المعالج.",
         },
       ],
@@ -413,14 +603,37 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "stroke-rehabilitation-marrakech": {
     slug: "stroke-rehabilitation-marrakech",
+    areas: {
+      en: [
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Gueliz",
+        "Hivernage",
+        "Daoudiate",
+        "Amerchich",
+        "Route de l'Ourika",
+      ],
+      fr: [
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Guéliz",
+        "Hivernage",
+        "Daoudiate",
+        "Amerchich",
+        "Route de l'Ourika",
+      ],
+      ar: ["أكدال", "تاركة", "المسيرة", "جليز", "الهيفرناج", "الداوديات", "أمرشيش", "طريق أوريكا"],
+    },
     packs: [],
-    shortTitle: { en: "Stroke recovery", fr: "Après-AVC", ar: "التعافي بعد الجلطة" },
+    shortTitle: { en: "Stroke recovery", fr: "Après-AVC", ar: "التعافي بعد السكتة الدماغية" },
     procedures: ["standard-nursing-visit", "cardio-monitoring"],
     category: "condition",
     title: {
       en: "Stroke Recovery & Rehabilitation Support",
       fr: "Réadaptation et Suivi Post-AVC à Domicile",
-      ar: "التعافي وإعادة التأهيل بعد الجلطة الدماغية بالمنزل",
+      ar: "التعافي وإعادة التأهيل بعد السكتة الدماغية بالمنزل",
     },
     subtitle: {
       en: "Nursing Monitoring, Mobility Recovery, and Complication Prevention",
@@ -430,12 +643,12 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     metaTitle: {
       en: "Stroke Rehabilitation Marrakech | Stroke Recovery Care",
       fr: "Rééducation Post-AVC Marrakech | Suivi AVC Domicile",
-      ar: "تأهيل السكتة الدماغية مراكش | رعاية جلطة الدماغ بالمنزل",
+      ar: "تأهيل السكتة الدماغية مراكش | رعاية السكتة الدماغية بالمنزل",
     },
     metaDescription: {
-      en: "Dedicated stroke recovery care at home in Marrakech. Registered nurses and physiotherapists assisting with mobility, speech exercise support, and vital monitoring.",
+      en: "Stroke recovery care at home in Marrakech. Qualified nurses and physiotherapists assisting with mobility, speech exercise support, and vital monitoring.",
       fr: "Accompagnement post-AVC à domicile à Marrakech. Surveillance clinique, rééducation physique et aide à la reprise d'autonomie par nos équipes.",
-      ar: "رعاية تأهيلية متكاملة بعد الجلطة الدماغية بالمنزل في مراكش. يشارك ممرضونا وأخصائيو الترويض في استعادة الحركة والوقاية من جلطات جديدة.",
+      ar: "رعاية تأهيلية بعد السكتة الدماغية بالمنزل في مراكش. يشارك ممرضونا وأخصائيو الترويض في استعادة الحركة ومتابعة الحالة.",
     },
     keywords: {
       en: [
@@ -451,16 +664,16 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
         "surveillance récidive AVC",
       ],
       ar: [
-        "تأهيل جلطات الدماغ مراكش",
-        "التعافي من الجلطة الدماغية بالمنزل",
-        "ممرض لمريض الجلطة بمراكش",
+        "تأهيل السكتة الدماغية مراكش",
+        "التعافي من السكتة الدماغية بالمنزل",
+        "ممرض لمريض السكتة بمراكش",
         "علاج الشلل النصفي بالمنزل",
       ],
     },
     description: {
-      en: "Recovering from a stroke (AVC) requires a multidisciplinary effort and close medical supervision. We provide dedicated nursing monitoring to prevent recurrences, manage anticoagulant treatments, assist with daily transfers, and coordinate with home physiotherapists to restore motor functions.",
-      fr: "La récupération après un accident vasculaire cérébral (AVC) demande un suivi quotidien. Nos équipes assurent la surveillance de la tension, la gestion des traitements anticoagulants, l'aide aux transferts et coordonnent la kinésithérapie.",
-      ar: "يتطلب التعافي بعد السكتة الدماغية (AVC) رعاية دقيقة ومستمرة. يوفر ممرضونا مراقبة ضغط الدم والنبض، تنظيم أدوية السيولة والوقاية من الجلطات.",
+      en: "Recovering from a stroke requires a multidisciplinary effort and close medical supervision. We provide nursing monitoring to watch for recurrences, manage anticoagulant treatments, assist with daily transfers, and coordinate with home physiotherapists to restore motor functions.",
+      fr: "La récupération après un accident vasculaire cérébral (AVC) demande une surveillance régulière. Nos équipes assurent la surveillance de la tension, la gestion des traitements anticoagulants, l'aide aux transferts et coordonnent la kinésithérapie.",
+      ar: "يتطلب التعافي بعد السكتة الدماغية رعاية دقيقة ومستمرة. يوفر ممرضونا مراقبة ضغط الدم والنبض، وتنظيم مضادات التخثر، ومتابعة الحالة.",
     },
     highlights: {
       en: [
@@ -471,22 +684,22 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       fr: [
         "Contrôle strict de la tension artérielle pour prévenir les récidives",
-        "Suivi précis des traitements anticoagulants et dosages (INR)",
+        "Suivi des traitements anticoagulants et des dosages (INR)",
         "Mobilisation sécurisée pour stimuler la motricité et éviter la raideur",
         "Liaison étroite avec les kinésithérapeutes et orthophonistes",
       ],
       ar: [
-        "مراقبة صارمة لضغط الدم ومؤشرات القلب لمنع تكرار الجلطة",
-        "تتبع أدوية السيولة وفحص تحاليل تخثر الدم (مثل INR)",
+        "مراقبة صارمة لضغط الدم ومؤشرات القلب لتقليل خطر تكرار السكتة",
+        "تتبع مضادات التخثر وتحاليل تخثر الدم",
         "مساعدة حركية آمنة لمنع تيبس العضلات والمفاصل",
-        "تنسيق مستمر مع أخصائيي العلاج الطبيعي والنطق",
+        "تنسيق مستمر مع أخصائيي الترويض الطبي والنطق",
       ],
     },
     faqs: {
       en: [
         {
           q: "How does Sanad Care support post-stroke mobility?",
-          a: "Our nurses assist with daily positioning and walking practice, and we can schedule a home physiotherapist for intensive motor rehabilitation.",
+          a: "Our nurses assist with daily positioning and walking practice, and we can schedule a home physiotherapist for motor rehabilitation.",
         },
       ],
       fr: [
@@ -497,8 +710,8 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       ar: [
         {
-          q: "كيف يساعد سند كير في تحسين حركة مريض الجلطة؟",
-          a: "يساعد ممرضونا في المشي والحركة اليومية الآمنة، ويمكننا جدولة أخصائي ترويض طبي منزلي لبرنامج حركي مكثف.",
+          q: "كيف يساعد سند كير في تحسين حركة مريض السكتة الدماغية؟",
+          a: "يساعد ممرضونا في المشي والحركة اليومية الآمنة، ويمكننا جدولة مروّض طبي منزلي لبرنامج حركي.",
         },
       ],
     },
@@ -506,6 +719,11 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "parkinson-care-marrakech": {
     slug: "parkinson-care-marrakech",
+    areas: {
+      en: ["Hivernage", "Agdal", "Palmeraie", "Gueliz", "Targa", "Route de l'Ourika", "Semlalia"],
+      fr: ["Hivernage", "Agdal", "Palmeraie", "Guéliz", "Targa", "Route de l'Ourika", "Semlalia"],
+      ar: ["الهيفرناج", "أكدال", "النخيل", "جليز", "تاركة", "طريق أوريكا", "السملالية"],
+    },
     packs: [],
     shortTitle: { en: "Parkinson's care", fr: "Parkinson", ar: "رعاية باركنسون" },
     procedures: ["standard-nursing-visit"],
@@ -526,9 +744,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية باركنسون مراكش | تمريض منزلي للشلل الرعاش",
     },
     metaDescription: {
-      en: "Get specialized Parkinson's disease home care in Marrakech. Registered nurses ensuring strict medication schedules, mobility support, and safety checks.",
+      en: "Parkinson's disease home care in Marrakech. Qualified nurses help keep strict medication schedules, with mobility support and safety checks.",
       fr: "Prise en charge de la maladie de Parkinson à domicile à Marrakech. Respect rigoureux des heures de traitement, aide à la marche et sécurité.",
-      ar: "احصل على رعاية منزلية متخصصة لمرضى الباركنسون في مراكش. ممرضون يضمنون الالتزام التام بمواعيد الأدوية والمساعدة الحركية لتفادي السقوط.",
+      ar: "رعاية منزلية لمرضى الباركنسون في مراكش. ممرضون مؤهلون يساعدون في الالتزام بمواعيد الأدوية والمساعدة الحركية لتقليل خطر السقوط.",
     },
     keywords: {
       en: [
@@ -551,7 +769,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Parkinson's management requires highly strict medication timing to control tremors and rigidity. Our nurses help maintain this schedule, assist patients during 'off' periods, support safe walking to prevent falls, and encourage exercises to preserve motor skills.",
+      en: "Parkinson's management requires highly strict medication timing to control tremors and rigidity. Our nurses help maintain this schedule, assist patients during 'off' periods, support safe walking to reduce the risk of falls, and encourage exercises to preserve motor skills.",
       fr: "La gestion de la maladie de Parkinson repose sur une prise médicamenteuse à heures très précises. Nos infirmiers veillent au respect de ce rythme, soutiennent le patient lors des phases de blocage et sécurisent les déplacements.",
       ar: "تعتمد السيطرة على أعراض الباركنسون على تناول الأدوية في مواعيد دقيقة للغاية لمنع التصلب والارتعاش. يساعد ممرضونا في ضبط المنبهات الدوائية ومساعدة الحركة.",
     },
@@ -564,13 +782,13 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       fr: [
         "Administration rigoureuse des traitements (Lévodopa) à heures fixes",
-        "Aide aux transferts et à la marche pour prévenir le risque de chute",
+        "Aide aux transferts et à la marche pour réduire le risque de chute",
         "Stimulation de la motricité fine et des exercices d'étirement",
         "Surveillance de l'alimentation face aux risques de fausse route",
       ],
       ar: [
         "إعطاء الأدوية بدقة متناهية وفي مواعيدها الثابتة (مثل ليفودوبا)",
-        "مساعدة التوازن والحركة أثناء المشي لتفادي السقوط",
+        "مساعدة التوازن والحركة أثناء المشي لتقليل خطر السقوط",
         "تشجيع المريض على القيام بتمارين حركية خفيفة",
         "مراقبة البلع والتغذية لتفادي الاختناق وصعوبة البلع",
       ],
@@ -598,6 +816,11 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
   },
   "dementia-care-marrakech": {
     slug: "dementia-care-marrakech",
+    areas: {
+      en: ["Palmeraie", "Hivernage", "Agdal", "Route de l'Ourika", "Amelkis", "Targa", "Bab Atlas"],
+      fr: ["Palmeraie", "Hivernage", "Agdal", "Route de l'Ourika", "Amelkis", "Targa", "Bab Atlas"],
+      ar: ["النخيل", "الهيفرناج", "أكدال", "طريق أوريكا", "أملاكيس", "تاركة", "باب أطلس"],
+    },
     packs: ["essential", "suivi", "intensif", "vip"],
     shortTitle: { en: "Dementia care", fr: "Démence", ar: "رعاية الخرف" },
     procedures: [],
@@ -608,9 +831,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية مرضى الخرف بالمنزل في مراكش",
     },
     subtitle: {
-      en: "Patient Behavioral Support, Memory Care, and Household Safety",
-      fr: "Suivi comportemental, stimulation cognitive et repères sécurisés",
-      ar: "الدعم السلوكي، تنشيط الذاكرة، وتهيئة المنزل لسلامة المريض",
+      en: "Memory Care, Household Safety, and Gentle Routines",
+      fr: "Stimulation cognitive, repères et sécurité à domicile",
+      ar: "تنشيط الذاكرة، تهيئة المنزل لسلامة المريض، وروتين يومي هادئ",
     },
     metaTitle: {
       en: "Dementia Care Marrakech | Dementia Home Nurse",
@@ -618,9 +841,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية الخرف مراكش | جليس مريض الخرف بالمنزل",
     },
     metaDescription: {
-      en: "Professional dementia home care in Marrakech. Experienced nurses and caregivers for safety monitoring, behavioral stabilization, and memory support.",
-      fr: "Accompagnement de la démence à domicile à Marrakech. Garde-malade qualifié pour assurer la sécurité et la stimulation cognitive du patient.",
-      ar: "رعاية منزلية متخصصة لمرضى الخرف في مراكش. ممرضون ومقدمو رعاية للحفاظ على سلامة المريض، استقراره السلوكي وتنشيط ذاكرته.",
+      en: "Dementia home care in Marrakech. Qualified nurses and caregivers for safety, daily routines, and memory support.",
+      fr: "Accompagnement de la démence à domicile à Marrakech. Infirmiers qualifiés pour assurer la sécurité et la stimulation cognitive du patient.",
+      ar: "رعاية منزلية لمرضى الخرف في مراكش. ممرضون مؤهلون ومقدمو رعاية للحفاظ على سلامة المريض وروتينه اليومي وتنشيط ذاكرته.",
     },
     keywords: {
       en: [
@@ -645,11 +868,11 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     description: {
       en: "Dementia conditions (including vascular and senile dementia) present complex behavioral challenges. Our caregivers offer experienced support to manage mood shifts, create a secure physical environment to prevent accidents, establish reassuring daily structures, and support general health.",
       fr: "Les démences (séniles, vasculaires...) entraînent des troubles cognitifs et comportementaux complexes. Nos intervenants proposent une garde sécurisante, préviennent les accidents domestiques et instaurent un cadre quotidien stable.",
-      ar: "يتسبب الخرف (بأنواعه المختلفة كالأوعية الدموية والشيخوخي) في اضطرابات سلوكية ومعرفية صعبة. يوفر فريقنا بيئة منزلية هادئة تحمي المريض وتمنع تقلب المزاج.",
+      ar: "يتسبب الخرف (بأنواعه المختلفة كالأوعية الدموية والشيخوخي) في اضطرابات سلوكية ومعرفية صعبة. يوفر فريقنا بيئة منزلية هادئة تحدّ من خطر ضياع المريض وتخفف من تقلب المزاج.",
     },
     highlights: {
       en: [
-        "Creation of a safe living space to prevent falls and disorientation",
+        "Creation of a safe living space to reduce the risk of falls and disorientation",
         "Soft redirection techniques to manage anxiety and wandering",
         "Cognitive exercises and memory games",
         "Comprehensive health monitoring and family support",
@@ -661,7 +884,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
         "Suivi de l'état de santé général et écoute des aidants",
       ],
       ar: [
-        "تهيئة مساحة معيشية آمنة تمنع السقوط أو تيهان المريض",
+        "تهيئة مساحة معيشية آمنة لتقليل خطر السقوط أو تيهان المريض",
         "أساليب تهدئة لطيفة للتعامل مع التوتر والمشي المتكرر بلا هدف",
         "ألعاب تنشيط الذاكرة وتمارين الإدراك المعرفي",
         "متابعة صحية شاملة ودعم مستمر لأفراد الأسرة",
@@ -691,6 +914,44 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "home-nursing-marrakech": {
     slug: "home-nursing-marrakech",
+    areas: {
+      en: [
+        "Gueliz",
+        "Hivernage",
+        "Medina",
+        "Kasbah",
+        "Agdal",
+        "Palmeraie",
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Route de l'Ourika",
+      ],
+      fr: [
+        "Guéliz",
+        "Hivernage",
+        "Médina",
+        "Kasbah",
+        "Agdal",
+        "Palmeraie",
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Route de l'Ourika",
+      ],
+      ar: [
+        "جليز",
+        "الهيفرناج",
+        "المدينة العتيقة",
+        "القصبة",
+        "أكدال",
+        "النخيل",
+        "تاركة",
+        "المسيرة",
+        "الداوديات",
+        "طريق أوريكا",
+      ],
+    },
     packs: ["essential", "suivi", "intensif", "vip"],
     shortTitle: { en: "Home nursing", fr: "Soins infirmiers", ar: "التمريض المنزلي" },
     procedures: ["standard-nursing-visit", "simple-dressing", "im-injection", "iv-infusion"],
@@ -701,26 +962,26 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية تمريضية منزلية في مراكش",
     },
     subtitle: {
-      en: "24/7 Professional & Certified Home Healthcare Support",
-      fr: "Soins médicaux professionnels à domicile 24h/24 & 7j/7",
-      ar: "دعم رعاية صحية منزلية محترف ومعتمد على مدار الساعة",
+      en: "Qualified Home Nursing, Day and Night",
+      fr: "Soins infirmiers à domicile par des infirmiers qualifiés",
+      ar: "دعم تمريضي منزلي من ممرضين مؤهلين",
     },
     metaTitle: {
-      en: "Home Nursing Marrakech | 24/7 Professional Medical Care",
+      en: "Home Nursing Marrakech | Qualified Home Nursing",
       fr: "Soins à Domicile Marrakech | Soins Infirmiers Professionnels",
-      ar: "تمريض منزلي مراكش | رعاية طبية منزلية على مدار الساعة",
+      ar: "تمريض منزلي مراكش | رعاية تمريضية منزلية",
     },
     metaDescription: {
-      en: "Professional home nursing services in Marrakech. Registered nurses for elderly care, post-surgery, IV therapy, and medical assistance for tourists. Available 24/7.",
-      fr: "Services de soins infirmiers à domicile à Marrakech. Infirmiers qualifiés pour personnes âgées, convalescence, perfusion et assistance médicale touristique.",
-      ar: "خدمات تمريض منزلي محترفة في مراكش. ممرضون مسجلون لرعاية المسنين، ما بعد الجراحة، العلاج بالحقن الوريدي، والمساعدة الطبية للسياح. متاح 24/7.",
+      en: "Home nursing in Marrakech, on prescription: dressings, infusions, blood tests, elderly care. Written summary every week for regular follow-ups.",
+      fr: "Soins infirmiers à domicile à Marrakech, sur prescription : pansements, perfusions, prélèvements, suivi des personnes âgées. Synthèse écrite chaque semaine.",
+      ar: "تمريض منزلي بمراكش بوصفة طبية: غيار الجروح، المحاليل الوريدية، سحب الدم، ورعاية كبار السن. ملخص مكتوب كل أسبوع للمتابعات المنتظمة.",
     },
     keywords: {
       en: [
         "home nursing Marrakech",
         "healthcare at home Marrakech",
         "medical care at home Marrakech",
-        "24/7 home nursing services Marrakech",
+        "home nursing services Marrakech",
         "English speaking nurse Marrakech",
       ],
       fr: [
@@ -733,43 +994,43 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: [
         "ممرض منزلي مراكش",
         "رعاية طبية منزلية مراكش",
-        "تمريض منزلي في مراكش 24/7",
+        "تمريض منزلي في مراكش",
         "خدمات صحية بالمنزل مراكش",
       ],
     },
     description: {
-      en: "Sanad Care provides comprehensive, high-quality home nursing and clinical care directly in the comfort of your home, villa, or hotel in Marrakech. Our team of state-registered nurses delivers concierge-level medical monitoring and interventions under strict protocols.",
-      fr: "Sanad Care propose des soins infirmiers et une assistance médicale complète directement dans le confort de votre maison, riad ou hôtel à Marrakech. Nos infirmiers diplômés d'État assurent une surveillance clinique et des interventions conformes aux standards médicaux les plus stricts.",
-      ar: "يقدم سند كير رعاية تمريضية منزلية شاملة وعالية الجودة مباشرة في منزلك أو فيلتك أو فندقك بمراكش. يقدم فريقنا من الممرضين والممرضات المؤهلين مراقبة طبية وتدخلات دقيقة تحت بروتوكولات صارمة.",
+      en: "Sanad Care provides home nursing and clinical care in your home, villa or hotel in Marrakech. Our qualified nurses follow your doctor's prescription and stay by your side, with a written summary every week for the family and the doctor.",
+      fr: "Sanad Care propose des soins infirmiers et une assistance médicale à votre domicile, riad ou hôtel à Marrakech. Nos infirmiers qualifiés suivent la prescription de votre médecin, avec une synthèse écrite chaque semaine pour la famille et le médecin.",
+      ar: "يقدم سند كير رعاية تمريضية منزلية مباشرة في منزلك أو فيلتك أو فندقك بمراكش. يتبع ممرضونا المؤهلون وصفة طبيبك، مع ملخص مكتوب كل أسبوع للعائلة وللطبيب.",
     },
     highlights: {
       en: [
-        "Licensed and certified registered nurses on call",
-        "Available 24/7 for regular care and urgent visits",
-        "English, French, and Arabic speaking healthcare staff",
-        "Coordination with local doctors and clinics",
-        "Detailed medical reports and family updates",
+        "Qualified nurses for home care",
+        "Regular visits and night shifts",
+        "English, French, and Arabic speaking staff",
+        "Coordination with your doctors and clinics",
+        "Written summary every week for the family and the doctor",
       ],
       fr: [
-        "Infirmiers et infirmières diplômés d'État agréés",
-        "Disponibilité 24h/24 et 7j/7 pour soins réguliers ou urgents",
-        "Personnel médical parlant français, anglais et arabe",
-        "Coordination directe avec les médecins traitants et cliniques",
-        "Suivi informatisé et rapports réguliers aux familles",
+        "Infirmiers qualifiés pour les soins à domicile",
+        "Visites régulières et gardes de nuit possibles",
+        "Personnel parlant français, anglais et arabe",
+        "Coordination avec vos médecins traitants et cliniques",
+        "Synthèse écrite chaque semaine pour la famille et le médecin",
       ],
       ar: [
-        "ممرضون وممرضات مرخصون ومؤهلون علمياً",
-        "متاحون 24 ساعة طوال أيام الأسبوع للزيارات الطارئة والرعاية الدورية",
-        "طاقم يتحدث العربية والفرنسية والإنجليزية بطلاقة",
-        "تنسيق كامل مع الأطباء المعالجين والمستشفيات",
-        "تقارير طبية وتحديثات دورية للعائلات",
+        "ممرضون مؤهلون للرعاية المنزلية",
+        "زيارات منتظمة ومناوبات ليلية ممكنة",
+        "طاقم يتحدث العربية والفرنسية والإنجليزية",
+        "تنسيق مع طبيبك المعالج والمصحات",
+        "ملخص مكتوب كل أسبوع للعائلة وللطبيب",
       ],
     },
     faqs: {
       en: [
         {
           q: "What services do your home nurses provide in Marrakech?",
-          a: "Our home nurses handle injections, IV therapy, wound dressings, blood collections, post-surgery recovery, and daily clinical monitoring.",
+          a: "Our home nurses handle injections, IV therapy, wound dressings, blood collections, post-surgery recovery, and regular clinical monitoring.",
         },
         {
           q: "Do you have English speaking nurses for tourists?",
@@ -783,7 +1044,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
         },
         {
           q: "Proposez-vous des interventions d'urgence à Marrakech ?",
-          a: "Oui, nos équipes peuvent intervenir rapidement à domicile ou à l'hôtel pour des soins prescrits ou des évaluations cliniques.",
+          a: "Oui, nos équipes peuvent intervenir à domicile ou à l'hôtel pour des soins prescrits ou des évaluations cliniques.",
         },
       ],
       ar: [
@@ -801,35 +1062,73 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "nurse-at-home-marrakech": {
     slug: "nurse-at-home-marrakech",
+    areas: {
+      en: [
+        "Gueliz",
+        "Hivernage",
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Medina",
+        "Kasbah",
+        "Palmeraie",
+        "Menara",
+      ],
+      fr: [
+        "Guéliz",
+        "Hivernage",
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Médina",
+        "Kasbah",
+        "Palmeraie",
+        "Ménara",
+      ],
+      ar: [
+        "جليز",
+        "الهيفرناج",
+        "أكدال",
+        "تاركة",
+        "المسيرة",
+        "الداوديات",
+        "المدينة العتيقة",
+        "القصبة",
+        "النخيل",
+        "المنارة",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Nurse at home", fr: "Infirmier à domicile", ar: "ممرض في المنزل" },
     procedures: ["standard-nursing-visit", "im-injection", "iv-infusion"],
     category: "service",
     title: {
-      en: "Registered Nurse at Home in Marrakech",
+      en: "Nurse at Home in Marrakech",
       fr: "Infirmier à Domicile à Marrakech",
       ar: "ممرض بالمنزل في مراكش",
     },
     subtitle: {
-      en: "Qualified Private Nurses for Short or Long-Term Medical Care",
-      fr: "Infirmiers et infirmières qualifiés pour soins ponctuels ou continus",
-      ar: "ممرضون خصوصيون مؤهلون للرعاية الطبية قصيرة أو طويلة الأمد",
+      en: "Qualified Nurses for Short or Long-Term Medical Care",
+      fr: "Infirmiers qualifiés pour soins ponctuels ou continus",
+      ar: "ممرضون مؤهلون للرعاية الطبية قصيرة أو طويلة الأمد",
     },
     metaTitle: {
-      en: "Nurse at Home Marrakech | Registered Private Nurses",
+      en: "Nurse at Home Marrakech | Private Home Nursing",
       fr: "Infirmier à Domicile Marrakech | Infirmière Libérale Privée",
       ar: "ممرض منزلي مراكش | خدمة تمريض منزلي خصوصي",
     },
     metaDescription: {
-      en: "Book a registered nurse at home in Marrakech. Qualified private nursing services for injections, blood tests, dressings, and elderly care. Available 24/7.",
-      fr: "Réservez un infirmier à domicile à Marrakech. Soins infirmiers qualifiés pour injections, prises de sang, pansements et garde-malade. Disponible 24h/24.",
-      ar: "احجز ممرضًا منزليًا في مراكش. خدمات تمريضية خصوصية مؤهلة للحقن، سحب الدم، الضمادات، ورعاية كبار السن. متاح على مدار الساعة.",
+      en: "Home nursing in Marrakech, on prescription: dressings, infusions, blood tests, elderly care. Written summary every week for regular follow-ups.",
+      fr: "Soins infirmiers à domicile à Marrakech, sur prescription : pansements, perfusions, prélèvements, suivi des personnes âgées. Synthèse écrite chaque semaine.",
+      ar: "تمريض منزلي بمراكش بوصفة طبية: غيار الجروح، المحاليل الوريدية، سحب الدم، ورعاية كبار السن. ملخص مكتوب كل أسبوع للمتابعات المنتظمة.",
     },
     keywords: {
       en: [
         "nurse at home Marrakech",
         "private nurse Marrakech",
-        "registered nurse Marrakech",
+        "home nursing visit Marrakech",
         "urgent nurse visit Marrakech",
       ],
       fr: [
@@ -846,28 +1145,28 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Whether you need an urgent single visit for an injection or a dedicated nurse for long-term clinical care, our certified nursing professionals are ready to assist. We match patients with experienced nurses tailored to their medical requirements.",
-      fr: "Que ce soit pour une injection unique ou pour un suivi de soins complexes à long terme, nos infirmiers diplômés d'État sont à votre service. Nous sélectionnons le profil le plus adapté aux besoins spécifiques de chaque patient.",
-      ar: "سواء كنت بحاجة إلى زيارة واحدة عاجلة لإعطاء حقنة أو ممرض مخصص لمراقبة طبية طويلة الأمد، فإن ممرضينا المعتمدين جاهزون لخدمتكم بمراكش.",
+      en: "Whether you need a single visit for an injection or a nurse for regular follow-up, our qualified nurses are at your service. We choose the profile that fits each patient's needs.",
+      fr: "Que ce soit pour une injection unique ou pour un suivi régulier, nos infirmiers qualifiés sont à votre service. Nous choisissons le profil adapté aux besoins de chaque patient.",
+      ar: "سواء كنت بحاجة إلى زيارة واحدة لإعطاء حقنة أو ممرض لمتابعة منتظمة، فإن ممرضينا المؤهلين رهن خدمتكم بمراكش.",
     },
     highlights: {
       en: [
-        "Experienced registered nurses (IDE)",
+        "Qualified nurses",
         "Strict compliance with doctor prescriptions",
-        "Emergency calls and rapid nurse deployments",
+        "Visits for scheduled or urgent care",
         "Caring and respectful approach",
       ],
       fr: [
-        "Infirmiers diplômés d'État expérimentés",
-        "Respect absolu des prescriptions médicales",
-        "Déploiement rapide pour soins programmés ou urgents",
+        "Infirmiers qualifiés",
+        "Respect strict des prescriptions médicales",
+        "Visites pour soins programmés ou urgents",
         "Approche douce axée sur le confort et la dignité",
       ],
       ar: [
-        "ممرضون مجازون من الدولة ذوو خبرة واسعة",
-        "التزام مطلق بالوصفات الطبية وتعليمات الأطباء",
-        "إمكانية الحضور السريع للزيارات العاجلة",
-        "عناية فائقة تركز على كرامة المريض وراحته",
+        "ممرضون مؤهلون",
+        "التزام دقيق بالوصفات الطبية وتعليمات الأطباء",
+        "إمكانية الحضور للزيارات العاجلة",
+        "عناية تركز على كرامة المريض وراحته",
       ],
     },
     faqs: {
@@ -894,6 +1193,44 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "blood-test-at-home-marrakech": {
     slug: "blood-test-at-home-marrakech",
+    areas: {
+      en: [
+        "Gueliz",
+        "Hivernage",
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Medina",
+        "Palmeraie",
+        "Menara",
+        "Route de l'Ourika",
+      ],
+      fr: [
+        "Guéliz",
+        "Hivernage",
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Médina",
+        "Palmeraie",
+        "Ménara",
+        "Route de l'Ourika",
+      ],
+      ar: [
+        "جليز",
+        "الهيفرناج",
+        "أكدال",
+        "تاركة",
+        "المسيرة",
+        "الداوديات",
+        "المدينة العتيقة",
+        "النخيل",
+        "المنارة",
+        "طريق أوريكا",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Blood test", fr: "Prise de sang", ar: "سحب الدم" },
     procedures: ["blood-sampling"],
@@ -914,16 +1251,16 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "تحليل دم منزلي مراكش | سحب عينات الدم في المنزل",
     },
     metaDescription: {
-      en: "Need a blood test? Skip the wait. Get professional blood collection at your home or hotel in Marrakech with quick delivery to trusted laboratories.",
-      fr: "Besoin d'une prise de sang ? Évitez l'attente. Prélèvement sanguin professionnel à domicile ou à l'hôtel à Marrakech avec envoi rapide au laboratoire.",
-      ar: "هل تحتاج لتحليل دم؟ تجنب عناء الانتظار. احصل على سحب دم احترافي في منزلك أو فندقك بمراكش مع نقل سريع ومضمون لأفضل المختبرات.",
+      en: "Blood test at home or hotel in Marrakech. A qualified nurse takes the sample and delivers it to a partner laboratory.",
+      fr: "Prise de sang à domicile ou à l'hôtel à Marrakech. Un infirmier qualifié effectue le prélèvement et le dépose au laboratoire partenaire.",
+      ar: "سحب الدم في المنزل أو الفندق بمراكش. ممرض مؤهل يأخذ العينة ويوصلها إلى المختبر الشريك.",
     },
     keywords: {
       en: [
         "blood test at home Marrakech",
         "home blood collection Marrakech",
         "blood test for tourists Marrakech",
-        "same day blood test Marrakech",
+        "nurse blood collection Marrakech",
       ],
       fr: [
         "prise de sang à domicile Marrakech",
@@ -939,28 +1276,28 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "We arrange for qualified nurses to collect blood samples at your residence or hotel room. The samples are quickly transported to partner accredited medical laboratories in Marrakech, ensuring fast and accurate results without you having to travel.",
-      fr: "Nous organisons le prélèvement de vos bilans sanguins directement chez vous ou à votre hôtel. Nos infirmiers acheminent ensuite les tubes dans des conditions de sécurité optimales vers des laboratoires accrédités partenaires à Marrakech.",
-      ar: "نوفر ممرضين مؤهلين لسحب عينات الدم في منزلك أو غرفتك بالفندق، ثم نقوم بنقلها سريعاً إلى مختبرات التحاليل الطبية الشريكة والمعتمدة بمراكش لضمان نتائج دقيقة.",
+      en: "Qualified nurses collect blood samples at your residence or hotel room and deliver them to a partner laboratory in Marrakech. The analysis results are issued by the laboratory.",
+      fr: "Des infirmiers qualifiés effectuent le prélèvement de vos bilans sanguins chez vous ou à votre hôtel, puis déposent les tubes au laboratoire partenaire à Marrakech. Les résultats d'analyse sont délivrés par le laboratoire.",
+      ar: "ممرضون مؤهلون يأخذون عينة الدم في منزلك أو غرفتك بالفندق ويوصلونها إلى المختبر الشريك بمراكش. نتائج التحليل تصدر عن المختبر.",
     },
     highlights: {
       en: [
-        "Painless and hygienic collection protocols",
-        "Immediate transfer to certified clinical laboratories",
-        "Fast result collection sent directly to your email/WhatsApp",
-        "Available for elderly, children, and hotel guests",
+        "Gentle collection technique and strict hygiene",
+        "Delivery to a partner laboratory in Marrakech",
+        "Results sent to you by the laboratory",
+        "Suitable for elderly people, children, and hotel guests",
       ],
       fr: [
         "Technique de prélèvement douce et hygiène stricte",
-        "Acheminement rapide dans le respect de la chaîne du froid",
-        "Résultats transmis directement par e-mail ou WhatsApp",
+        "Acheminement au laboratoire partenaire dans le respect de la chaîne du froid",
+        "Résultats transmis par le laboratoire partenaire",
         "Idéal pour personnes âgées, enfants ou touristes à l'hôtel",
       ],
       ar: [
-        "طرق سحب دم غير مؤلمة مع تعقيم كامل",
-        "نقل فوري وسريع للمختبرات الطبية المعتمدة",
-        "إرسال النتائج فور صدورها عبر البريد الإلكتروني أو واتساب",
-        "مناسب جداً لكبار السن والأطفال ونزلاء الفنادق",
+        "سحب الدم بلطف مع تعقيم كامل",
+        "نقل العينة إلى المختبر الشريك بمراكش",
+        "النتائج تصدر عن المختبر وتُرسل إليك",
+        "مناسب لكبار السن والأطفال ونزلاء الفنادق",
       ],
     },
     faqs: {
@@ -987,29 +1324,67 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "injection-at-home-marrakech": {
     slug: "injection-at-home-marrakech",
+    areas: {
+      en: [
+        "Gueliz",
+        "Hivernage",
+        "Medina",
+        "Kasbah",
+        "Agdal",
+        "Palmeraie",
+        "Prestigia",
+        "Targa",
+        "Massira",
+        "Route de l'Ourika",
+      ],
+      fr: [
+        "Guéliz",
+        "Hivernage",
+        "Médina",
+        "Kasbah",
+        "Agdal",
+        "Palmeraie",
+        "Prestigia",
+        "Targa",
+        "Massira",
+        "Route de l'Ourika",
+      ],
+      ar: [
+        "جليز",
+        "الهيفرناج",
+        "المدينة العتيقة",
+        "القصبة",
+        "أكدال",
+        "النخيل",
+        "برستيجيا",
+        "تاركة",
+        "المسيرة",
+        "طريق أوريكا",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Injections", fr: "Injections", ar: "الحقن" },
-    procedures: ["im-injection", "sc-injection", "home-vaccination"],
+    procedures: ["im-injection", "sc-injection"],
     category: "service",
     title: {
-      en: "Injection at Home in Marrakech",
-      fr: "Injection à Domicile à Marrakech",
-      ar: "حقن في المنزل بمراكش",
+      en: "Injections at Home in Marrakech, on Prescription",
+      fr: "Injections à domicile à Marrakech, sur prescription",
+      ar: "الحقن في المنزل في مراكش، بوصفة طبية",
     },
     subtitle: {
-      en: "Safe Administration of Prescribed Injections (IM, SC, IV)",
-      fr: "Administration sécurisée d'injections prescrites par votre médecin",
-      ar: "تقديم آمن للحقن الموصوفة طبياً (عضلي، تحت الجلد، وريدي)",
+      en: "A qualified nurse comes with your prescription, stays a few minutes after the injection and checks that all is well.",
+      fr: "Un infirmier qualifié vient avec votre ordonnance, reste quelques minutes après l'injection et vérifie que tout va bien.",
+      ar: "ممرض مؤهل يأتيك بوصفة طبيبك، ويبقى معك دقائق بعد الحقنة للتأكد أن كل شيء بخير.",
     },
     metaTitle: {
-      en: "Injection at Home Marrakech | Nurse for Injection",
-      fr: "Injection à Domicile Marrakech | Piqûre à Domicile",
-      ar: "حقن في المنزل مراكش | ممرض لإعطاء الحقن بالمنزل",
+      en: "Injections at Home in Marrakech, on Prescription | Sanad Care",
+      fr: "Injections à domicile à Marrakech, sur prescription | Sanad Care",
+      ar: "الحقن في المنزل بمراكش، بوصفة طبية | سند كير",
     },
     metaDescription: {
-      en: "Need a prescribed injection? Get safe, professional intramuscular or subcutaneous injections administered at home by registered nurses in Marrakech.",
-      fr: "Besoin d'une injection ? Faites appel à un infirmier à domicile à Marrakech pour vos injections intramusculaires, sous-cutanées ou intraveineuses.",
-      ar: "هل تحتاج لحقنة موصوفة؟ احصل على حقن عضلي أو تحت الجلد آمن وبطريقة احترافية في منزلك بواسطة ممرضين معتمدين في مراكش.",
+      en: "A qualified nurse comes to your home or hotel in Marrakech for a prescribed injection: intramuscular, subcutaneous or IV, on your doctor's prescription.",
+      fr: "Un infirmier qualifié se déplace à votre domicile ou hôtel à Marrakech pour une injection prescrite : intramusculaire, sous-cutanée ou intraveineuse, sur ordonnance.",
+      ar: "ممرض مؤهل يأتيك إلى البيت أو الفندق في مراكش لحقنة موصوفة: عضلي، تحت الجلد أو وريدي، حسب وصفة طبيبك.",
     },
     keywords: {
       en: [
@@ -1032,47 +1407,113 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Skip the trip to a crowded clinic. Our home nurses safely administer your prescribed treatments, including insulin, vitamins, pain relief, anticoagulants, or antibiotics. We strictly follow medical protocols to prevent complications.",
-      fr: "Évitez les déplacements. Nos infirmiers administrent vos injections prescrites (anticoagulants, vitamines, antibiotiques, insuline) à votre domicile, dans le respect rigoureux des règles d'asepsie et de sécurité.",
-      ar: "تجنب عناء الذهاب للمستوصف. يقوم ممرضونا بإعطاء الحقن الموصوفة لك مثل الأنسولين، الفيتامينات، مسكنات الألم، مضادات التخثر أو المضادات الحيوية في منزلك.",
+      en: "Without travelling to a clinic, a qualified nurse gives you the injections prescribed by your doctor: insulin, anticoagulants, antibiotics, painkillers or vitamins. Each visit follows your prescription, with single-use sterile equipment and a short check after the injection. Foreign prescriptions are accepted; the partner doctor is consulted when in doubt. We are not an emergency service: in an emergency, call 141.",
+      fr: "Sans vous déplacer en clinique, un infirmier qualifié vous administre les injections prescrites par votre médecin : insuline, anticoagulants, antibiotiques, antalgiques ou vitamines. Chaque visite suit votre ordonnance, avec du matériel stérile à usage unique et une courte surveillance après l'injection. Les ordonnances étrangères sont acceptées ; le médecin partenaire est consulté en cas de doute. Nous ne sommes pas un service d'urgence : en cas d'urgence, appelez le 141.",
+      ar: "دون التنقل إلى المستوصف، يعطيك ممرض مؤهل الحقن التي وصفها طبيبك: الأنسولين، مضادات التخثر، المضادات الحيوية، مسكنات الألم أو الفيتامينات، حسب الوصفة، بمعدات معقمة للاستعمال الواحد ومراقبة قصيرة بعد الحقنة. نقبل الوصفات الأجنبية، ونرجع إلى الطبيب الشريك عند أي شك. لسنا خدمة إسعاف: في حالة الخطر اتصل بالرقم 141.",
     },
     highlights: {
       en: [
-        "Strict adherence to medical prescriptions",
-        "Sterile equipment and clinical waste disposal",
-        "Post-injection safety monitoring for side effects",
-        "Qualified for IM, SC, and direct IV injections",
+        "Strict adherence to your doctor's prescription",
+        "Sterile single-use equipment and safe disposal of medical waste",
+        "A few minutes of monitoring after the injection",
+        "IM, SC and IV injections, on prescription; foreign prescriptions accepted",
+        "The nurse shows their Sanad Care card on arrival; a coordinator nurse follows each patient's plan",
+        "You can ask to change the nurse at any time",
       ],
       fr: [
-        "Respect strict de l'ordonnance médicale",
-        "Utilisation de matériel stérile à usage unique",
-        "Surveillance post-injection des effets indésirables",
-        "Compétence pour injections IM, sous-cutanées et IV",
+        "Respect strict de l'ordonnance de votre médecin",
+        "Matériel stérile à usage unique et élimination sûre des déchets médicaux",
+        "Quelques minutes de surveillance après l'injection",
+        "Injections IM, sous-cutanées et IV, sur prescription ; ordonnances étrangères acceptées",
+        "L'infirmier présente sa carte Sanad Care en arrivant ; un infirmier coordinateur suit le plan de chaque patient",
+        "Vous pouvez demander à changer d'infirmier à tout moment",
       ],
       ar: [
-        "اتباع دقيق ومطابقة تامة للوصفة الطبية",
-        "استخدام مستلزمات معقمة مع التخلص الآمن من النفايات الطبية",
-        "مراقبة المريض بعد الحقن للاطمئنان على عدم حدوث أعراض جانبية",
-        "مؤهلون للحقن العضلي، تحت الجلد، والوريدي المباشر",
+        "التزام دقيق بوصفة طبيبك",
+        "معدات معقمة للاستعمال الواحد والتخلص الآمن من النفايات الطبية",
+        "مراقبة المريض دقائق بعد الحقنة",
+        "حقن عضلي، تحت الجلد ووريدي، بوصفة طبية، ونقبل الوصفات الأجنبية",
+        "الممرض يُظهر بطاقة سند كير عند وصوله، وممرض منسّق يتابع خطة كل مريض",
+        "يمكنك أن تطلب تغيير الممرض في أي وقت",
       ],
     },
     faqs: {
       en: [
         {
-          q: "Do I need a medical prescription for home injections?",
-          a: "Yes. For safety and legal compliance, we require a valid doctor's prescription to administer any injection.",
+          q: "Do I need a prescription?",
+          a: "Yes, for your safety. We accept foreign prescriptions; if anything is unclear, we refer to the partner doctor.",
+        },
+        {
+          q: "How much does a visit cost?",
+          a: "It depends on the type of injection and the place; we confirm it in writing before the visit.",
+        },
+        {
+          q: "Do you come to hotels and riads?",
+          a: "Yes, to hotels and riads in Marrakech.",
+        },
+        {
+          q: "What languages do you speak?",
+          a: "Darija, Arabic, French and English.",
+        },
+        {
+          q: "How do I pay, and can I cancel?",
+          a: "Payment in cash or by bank transfer only, with a detailed invoice for each visit. Cancellation is free if you inform us before the nurse arrives; after arrival, travel fees apply.",
+        },
+        {
+          q: "What should I do in an emergency?",
+          a: "We are not an emergency service. In an emergency, call 141.",
         },
       ],
       fr: [
         {
-          q: "Faut-il une ordonnance pour faire une piqûre à domicile ?",
-          a: "Oui. Pour des raisons réglementaires et de sécurité, nous exigeons une ordonnance médicale valide.",
+          q: "Faut-il une ordonnance ?",
+          a: "Oui, pour votre sécurité. Nous acceptons les ordonnances étrangères ; en cas de doute, nous consultons le médecin partenaire.",
+        },
+        {
+          q: "Quel est le tarif d'une visite ?",
+          a: "Il dépend du type d'injection et du lieu ; nous vous le confirmons par écrit avant la visite.",
+        },
+        {
+          q: "Venez-vous à l'hôtel ou au riad ?",
+          a: "Oui, dans les hôtels et riads de Marrakech.",
+        },
+        {
+          q: "Quelles langues parlez-vous ?",
+          a: "Darija, arabe, français et anglais.",
+        },
+        {
+          q: "Comment payer et comment annuler ?",
+          a: "Paiement en espèces ou par virement bancaire uniquement, avec facture détaillée pour chaque visite. Annulation gratuite si vous nous prévenez avant l'arrivée de l'infirmier ; après son arrivée, des frais de déplacement s'appliquent.",
+        },
+        {
+          q: "Que faire en cas d'urgence ?",
+          a: "Nous ne sommes pas un service d'urgence. En cas d'urgence, appelez le 141.",
         },
       ],
       ar: [
         {
-          q: "هل أحتاج لوصفة طبية لإعطاء الحقن بالمنزل؟",
-          a: "نعم، لأسباب قانونية وطبية تتعلق بسلامتك، نطلب وجود وصفة طبية صالحة لإعطاء أي حقنة.",
+          q: "هل أحتاج وصفة طبية؟",
+          a: "نعم، لسلامتك. نقبل الوصفات الأجنبية، وعند أي شك نرجع إلى الطبيب الشريك.",
+        },
+        {
+          q: "كم تعرفة الزيارة؟",
+          a: "تختلف حسب نوع الحقنة والمكان، ونؤكدها لك كتابياً قبل الزيارة.",
+        },
+        {
+          q: "هل تأتون إلى الفندق أو الرياض؟",
+          a: "نعم، إلى الفنادق والرياضات في مراكش.",
+        },
+        {
+          q: "بأي لغة تتحدثون؟",
+          a: "الدارجة، العربية، الفرنسية والإنجليزية.",
+        },
+        {
+          q: "كيف يتم الدفع والإلغاء؟",
+          a: "الدفع نقداً أو بتحويل بنكي فقط، مع فاتورة مفصّلة لكل زيارة. الإلغاء مجاني إذا أخبرتنا قبل وصول الممرض، وبعد وصوله تُحتسب رسوم التنقل.",
+        },
+        {
+          q: "ماذا أفعل في حالة الخطر؟",
+          a: "لسنا خدمة إسعاف. في حالة الخطر اتصل بالرقم 141.",
         },
       ],
     },
@@ -1080,6 +1521,44 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "wound-care-marrakech": {
     slug: "wound-care-marrakech",
+    areas: {
+      en: [
+        "Gueliz",
+        "Hivernage",
+        "Agdal",
+        "Palmeraie",
+        "Targa",
+        "Medina",
+        "Kasbah",
+        "Amelkis",
+        "Prestigia",
+        "Massira",
+      ],
+      fr: [
+        "Guéliz",
+        "Hivernage",
+        "Agdal",
+        "Palmeraie",
+        "Targa",
+        "Médina",
+        "Kasbah",
+        "Amelkis",
+        "Prestigia",
+        "Massira",
+      ],
+      ar: [
+        "جليز",
+        "الهيفرناج",
+        "أكدال",
+        "النخيل",
+        "تاركة",
+        "المدينة العتيقة",
+        "القصبة",
+        "أملاكيس",
+        "برستيجيا",
+        "المسيرة",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Wound care", fr: "Soins des plaies", ar: "العناية بالجروح" },
     procedures: ["simple-dressing", "complex-dressing", "stitch-removal"],
@@ -1100,7 +1579,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "ضمادة وتضميد الجروح بالمنزل مراكش | علاج قرح الفراش",
     },
     metaDescription: {
-      en: "Professional wound care and dressing changes at home in Marrakech. Post-surgical dressing, bedsore treatment, and complex wound management by registered nurses.",
+      en: "Wound care and dressing changes at home in Marrakech. Post-surgical dressing, bedsore treatment, and complex wound management by qualified nurses.",
       fr: "Soins des plaies et changement de pansements à domicile à Marrakech. Pansements chirurgicaux, traitement des escarres par des infirmiers qualifiés.",
       ar: "رعاية احترافية للجروح وتغيير الضمادات في المنزل بمراكش. ضمادات العمليات الجراحية، علاج قرح الفراش، والعناية بالجروح المعقدة بواسطة ممرضين.",
     },
@@ -1134,38 +1613,38 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
         "Stitch and staple removal protocols",
         "Aseptic wound cleansing and disinfection",
         "Specialized dressings (hydrocolloid, alginate) based on wound stage",
-        "Detailed healing progression reports",
+        "Written summary every week for the family and the doctor",
       ],
       fr: [
         "Retrait sécurisé des fils de suture et agrafes",
         "Nettoyage et désinfection en milieu stérile",
         "Application de pansements spécifiques (hydrocolloïdes, alginates)",
-        "Suivi photographique et transmission de l'évolution au chirurgien",
+        "Synthèse écrite chaque semaine pour la famille et le médecin",
       ],
       ar: [
         "بروتوكولات إزالة الخيوط والدبابيس الجراحية بأمان",
         "تنظيف وتطهير الجروح تحت ظروف تعقيم كاملة",
         "استخدام ضمادات متخصصة بحسب نوع ومرحلة الجرح",
-        "تقارير تفصيلية عن مدى تحسن وتئام الجرح",
+        "ملخص مكتوب كل أسبوع للعائلة وللطبيب",
       ],
     },
     faqs: {
       en: [
         {
           q: "How often should my dressing be changed?",
-          a: "The frequency depends on the surgeon's instructions or the wound state, ranging from daily changes to every 48/72 hours.",
+          a: "The frequency depends on the surgeon's instructions or the wound state, from changes every day to every 48/72 hours.",
         },
       ],
       fr: [
         {
           q: "À quelle fréquence faut-il refaire le pansement ?",
-          a: "La fréquence dépend des consignes du chirurgien ou du type de plaie (quotidien, tous les 2 jours ou 3 jours).",
+          a: "La fréquence dépend des consignes du chirurgien ou du type de plaie (tous les jours, tous les 2 ou 3 jours).",
         },
       ],
       ar: [
         {
           q: "كم مرة يجب تغيير الضمادة على الجرح؟",
-          a: "يعتمد معدل تغيير الضمادة على تعليمات الجراح المشرف أو حالة الجرح (يومياً، أو كل يومين، أو كل ثلاثة أيام).",
+          a: "يعتمد معدل تغيير الضمادة على تعليمات الجراح المشرف أو حالة الجرح (كل يوم، أو كل يومين، أو كل ثلاثة أيام).",
         },
       ],
     },
@@ -1173,6 +1652,44 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "post-surgery-care-marrakech": {
     slug: "post-surgery-care-marrakech",
+    areas: {
+      en: [
+        "Hivernage",
+        "Gueliz",
+        "Palmeraie",
+        "Agdal",
+        "Amelkis",
+        "Prestigia",
+        "Al Maaden",
+        "Route de l'Ourika",
+        "Medina",
+        "Kasbah",
+      ],
+      fr: [
+        "Hivernage",
+        "Guéliz",
+        "Palmeraie",
+        "Agdal",
+        "Amelkis",
+        "Prestigia",
+        "Al Maaden",
+        "Route de l'Ourika",
+        "Médina",
+        "Kasbah",
+      ],
+      ar: [
+        "الهيفرناج",
+        "جليز",
+        "النخيل",
+        "أكدال",
+        "أملاكيس",
+        "برستيجيا",
+        "المعادن",
+        "طريق أوريكا",
+        "المدينة العتيقة",
+        "القصبة",
+      ],
+    },
     packs: ["essential", "suivi", "intensif", "vip"],
     shortTitle: { en: "Post-surgery care", fr: "Après-opératoire", ar: "ما بعد الجراحة" },
     procedures: ["standard-nursing-visit", "simple-dressing", "im-injection", "iv-infusion"],
@@ -1193,9 +1710,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية ما بعد الجراحة مراكش | تمريض منزلي بعد العمليات",
     },
     metaDescription: {
-      en: "Professional post-surgery care at home in Marrakech. Wound monitoring, pain management, drain care, and recovery support by registered nurses.",
-      fr: "Soins post-opératoires à domicile à Marrakech. Gestion de la douleur, surveillance des plaies et drains par des infirmiers diplômés d'État.",
-      ar: "رعاية تمريضية متخصصة ما بعد الجراحة بالمنزل في مراكش. مراقبة الجروح، إدارة وتخفيف الألم، العناية بالدرنقة وتسهيل فترة النقاهة.",
+      en: "Post-surgery care at home in Marrakech. Wound monitoring, pain management, drain care, and recovery support by qualified nurses.",
+      fr: "Soins post-opératoires à domicile à Marrakech. Gestion de la douleur, surveillance des plaies et drains par des infirmiers qualifiés.",
+      ar: "رعاية تمريضية ما بعد الجراحة بالمنزل في مراكش. مراقبة الجروح، إدارة وتخفيف الألم، العناية بموضع الجراحة وتسهيل فترة النقاهة.",
     },
     keywords: {
       en: [
@@ -1218,9 +1735,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Returning home after surgery can feel overwhelming. Our nurses ease this transition by managing vital signs, administering analgesics and anticoagulants, monitoring surgical drains, dressing wounds, and coordinating with your surgeon to prevent postoperative complications.",
-      fr: "Le retour à la maison après une opération nécessite un suivi rigoureux. Nos infirmiers prennent en charge la surveillance des drains, la réfection des pansements, l'injection d'anticoagulants et la gestion de la douleur conformément aux directives médicales.",
-      ar: "العودة للمنزل بعد الجراحة تتطلب رعاية دقيقة. يقدم ممرضونا المتابعة الطبية للعلامات الحيوية، إعطاء مسكنات الألم ومضادات التخثر، مراقبة درنقة الجراحة وغيار الجروح لتفادي أي مضاعفات.",
+      en: "Returning home after surgery can feel overwhelming. Our nurses ease this transition by managing vital signs, administering prescribed analgesics and anticoagulants, monitoring the surgical site, dressing wounds, and coordinating with your surgeon to prevent postoperative complications.",
+      fr: "Le retour à la maison après une opération nécessite un suivi rigoureux. Nos infirmiers prennent en charge la surveillance des drains, la réfection des pansements, l'injection d'anticoagulants sur prescription et la gestion de la douleur conformément aux directives médicales.",
+      ar: "العودة للمنزل بعد الجراحة تتطلب رعاية دقيقة. يقدم ممرضونا المتابعة الطبية للعلامات الحيوية، إعطاء مسكنات الألم ومضادات التخثر حسب الوصفة، ومراقبة موضع الجراحة وغيار الجروح لتفادي أي مضاعفات.",
     },
     highlights: {
       en: [
@@ -1233,12 +1750,12 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
         "Surveillance clinique de la cicatrisation",
         "Administration de la médication antalgique prescrite",
         "Suivi, vidange et gestion des drains chirurgicaux",
-        "Prévention active des phlébites et infections nosocomiales",
+        "Surveillance des signes de phlébite ou d'infection",
       ],
       ar: [
         "متابعة دقيقة لمكان الشق الجراحي والتئام الجرح",
         "إعطاء مسكنات الألم والأدوية الموصوفة بدقة",
-        "تفريغ ومراقبة كمية إفرازات الدرنقة والتخلص منها بأمان",
+        "العناية بموضع الجراحة وتغيير الضمادات بأمان",
         "الكشف المبكر عن أي علامات التهاب أو جلطات وريدية عميقة",
       ],
     },
@@ -1264,98 +1781,133 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     },
   },
 
-  "hospitalization-at-home-marrakech": {
-    slug: "hospitalization-at-home-marrakech",
+  "post-hospital-follow-up-marrakech": {
+    slug: "post-hospital-follow-up-marrakech",
+    areas: {
+      en: [
+        "Amerchich",
+        "Daoudiate",
+        "Semlalia",
+        "Gueliz",
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Hivernage",
+        "M'hamid",
+      ],
+      fr: [
+        "Amerchich",
+        "Daoudiate",
+        "Semlalia",
+        "Guéliz",
+        "Agdal",
+        "Targa",
+        "Massira",
+        "Hivernage",
+        "M'hamid",
+      ],
+      ar: [
+        "أمرشيش",
+        "الداوديات",
+        "السملالية",
+        "جليز",
+        "أكدال",
+        "تاركة",
+        "المسيرة",
+        "الهيفرناج",
+        "المحاميد",
+      ],
+    },
     packs: ["essential", "suivi", "intensif", "vip"],
     shortTitle: {
-      en: "Hospital at home",
-      fr: "Hospitalisation à domicile",
-      ar: "الاستشفاء المنزلي",
+      en: "Post-hospital follow-up",
+      fr: "Suivi post-hospitalisation",
+      ar: "متابعة بعد المستشفى",
     },
     procedures: ["standard-nursing-visit", "simple-dressing", "im-injection", "iv-infusion"],
     category: "service",
     title: {
-      en: "Hospitalization at Home in Marrakech",
-      fr: "Hospitalisation à Domicile (HAD) à Marrakech",
-      ar: "الاستشفاء المنزلي في مراكش",
+      en: "Follow-Up After Hospital Discharge in Marrakech",
+      fr: "Suivi après la sortie de l'hôpital à Marrakech",
+      ar: "المتابعة بعد الخروج من المستشفى في مراكش",
     },
     subtitle: {
-      en: "Continuous Medical Supervision as an Alternative to Hospital Stay",
-      fr: "Suivi clinique intensif à domicile pour éviter l'hospitalisation classique",
-      ar: "مراقبة طبية مكثفة بالمنزل كبديل للبقاء في المستشفى",
+      en: "Nursing follow-up at home after a hospital stay, coordinated with the treating doctor",
+      fr: "Maintien à domicile : suivi infirmier à la maison après une sortie d'hôpital, en coordination avec le médecin traitant.",
+      ar: "متابعة تمريضية في البيت بعد الخروج من المستشفى، بتنسيق مع الطبيب المعالج.",
     },
     metaTitle: {
-      en: "Hospitalization at Home Marrakech | Medical Monitoring",
-      fr: "Hospitalisation à Domicile Marrakech | HAD Marrakech",
-      ar: "مستشفى في المنزل مراكش | خدمة الاستشفاء المنزلي",
+      en: "Post-Hospital Follow-Up in Marrakech | Home Nursing After Discharge",
+      fr: "Suivi après sortie d'hôpital à Marrakech | Soins à domicile",
+      ar: "المتابعة بعد الخروج من المستشفى بمراكش | تمريض منزلي",
     },
     metaDescription: {
-      en: "Get continuous clinical monitoring at home. Our hospitalization at home service in Marrakech offers medical-grade care in the comfort of your home.",
-      fr: "Bénéficiez d'une surveillance clinique continue à domicile. Notre HAD à Marrakech propose des soins lourds encadrés dans le confort familial.",
-      ar: "احصل على مراقبة طبية مستمرة في المنزل. توفر خدمة الاستشفاء المنزلي بمراكش رعاية صحية بمستوى المستشفيات مع توفير الراحة المنزلية.",
+      en: "Nursing follow-up at home in Marrakech after a hospital stay: dressing changes, injections, monitoring and weekly written summary for the family and the doctor.",
+      fr: "Suivi infirmier à domicile à Marrakech après une hospitalisation : pansements, injections, surveillance et synthèse écrite chaque semaine pour la famille et le médecin.",
+      ar: "متابعة تمريضية في البيت بمراكش بعد الخروج من المستشفى: غيار الجروح، الحقن، مراقبة الحالة، وملخص مكتوب كل أسبوع للعائلة وللطبيب.",
     },
     keywords: {
       en: [
-        "home hospitalization Marrakech",
-        "hospitalization at home after surgery Marrakech",
-        "alternative to hospital stay Marrakech",
-        "long term home medical care Marrakech",
+        "post hospital follow-up Marrakech",
+        "nursing after hospital discharge Marrakech",
+        "home nursing after hospital stay",
+        "post discharge care Marrakech",
       ],
       fr: [
-        "hospitalisation à domicile Marrakech",
-        "alternative hospitalisation Marrakech",
-        "had marrakech",
-        "soins intensifs à domicile",
+        "suivi après hospitalisation Marrakech",
+        "soins à domicile après sortie d'hôpital",
+        "infirmier après hospitalisation Marrakech",
+        "retour à domicile après hospitalisation",
       ],
       ar: [
-        "الاستشفاء المنزلي مراكش",
-        "تنويم منزلي طبي مراكش",
-        "بديل البقاء في المستشفى بمراكش",
-        "رعاية طبية منزلية مكثفة",
+        "متابعة بعد الخروج من المستشفى مراكش",
+        "تمريض منزلي بعد الخروج من المستشفى",
+        "رعاية بعد المستشفى بالمنزل",
+        "متابعة النقاهة في المنزل",
       ],
     },
     description: {
-      en: "For chronic conditions, severe infections requiring long IV courses, or palliative needs, staying in the hospital is not always necessary. Our team provides hospital-grade monitoring, oxygen management, catheter care, and coordination with physicians for safe home-based recovery.",
-      fr: "Pour certaines affections complexes (infections sévères sous perfusion prolongée, fin de vie), l'HAD permet d'éviter la chambre d'hôpital. Nous assurons la coordination logistique, l'oxygénothérapie et le suivi clinique rigoureux sous protocole médical.",
-      ar: "بالنسبة للحالات المزمنة، أو الالتهابات الشديدة التي تتطلب مضادات حيوية وريدية مطولة، فإن البقاء بالمستشفى ليس حلاً وحيداً. نوفر رعاية استشفاء منزلي متكاملة مع مراقبة الأكسجين وتنسيق كامل مع طبيبك المعالج.",
+      en: "After a hospital stay, the treating doctor often prescribes continued care: dressing changes, injections, IV treatments or regular monitoring. Sanad Care nurses continue this care at home, in coordination with the treating doctor, and send a written summary every week to the family and the doctor, with an immediate alert if anything changes.",
+      fr: "Après une hospitalisation, le médecin traitant prescrit souvent des soins à poursuivre : pansements, injections, perfusions ou surveillance régulière. Les infirmiers Sanad Care poursuivent ces soins à domicile, en coordination avec le médecin traitant, et envoient une synthèse écrite chaque semaine à la famille et au médecin, avec une alerte immédiate en cas d'anomalie.",
+      ar: "بعد الخروج من المستشفى، غالباً ما يصف الطبيب المعالج مواصلة العناية: غيار الجروح، الحقن، المحاليل أو المراقبة المنتظمة. يواصل ممرضو سند كير هذه الرعاية في البيت، بتنسيق مع الطبيب المعالج، ويرسلون ملخصاً مكتوباً كل أسبوع للعائلة وللطبيب، مع تنبيه فوري عند أي خلل.",
     },
     highlights: {
       en: [
-        "Regular multi-daily vital signs monitoring",
-        "Administration of complex treatments and infusions",
-        "Direct collaboration with treating doctors and clinics",
-        "Coordination of medical equipment (beds, oxygen, monitoring monitors)",
+        "Care continued at home after discharge, on the treating doctor's instructions",
+        "Dressing changes, injections and IV treatments on prescription",
+        "Vital signs monitoring and alert in case of change",
+        "Written summary every week for the family and the doctor",
       ],
       fr: [
-        "Passages infirmiers multiples et réguliers dans la journée",
-        "Administration de protocoles thérapeutiques complexes",
-        "Collaboration et rapports directs avec le médecin prescripteur",
-        "Logistique de matériel médicalisé (lit médicalisé, oxygène, etc.)",
+        "Poursuite à domicile des soins prescrits après la sortie",
+        "Pansements, injections et perfusions sur prescription",
+        "Surveillance des constantes et alerte en cas de changement",
+        "Synthèse écrite chaque semaine pour la famille et le médecin",
       ],
       ar: [
-        "زيارات ومراقبة متعددة للعلامات الحيوية على مدار اليوم",
-        "تنفيذ البروتوكولات العلاجية المعقدة والمحاليل الوريدية",
-        "تنسيق مباشر وإرسال تحديثات دورية للطبيب المعالج",
-        "ترتيب وتأمين الأجهزة الطبية اللازمة (أسرّة طبية، أجهزة أكسجين)",
+        "مواصلة في البيت للعلاجات الموصوفة بعد الخروج",
+        "غيار الجروح والحقن والمحاليل بوصفة طبية",
+        "مراقبة العلامات الحيوية وتنبيه عند أي تغيير",
+        "ملخص مكتوب كل أسبوع للعائلة وللطبيب",
       ],
     },
     faqs: {
       en: [
         {
-          q: "How does hospitalization at home work?",
-          a: "The treatment is requested by your doctor. We deploy a lead nurse to set up the care plan, place necessary equipment, and schedule regular nursing shifts.",
+          q: "How does the follow-up work?",
+          a: "Your treating doctor indicates what needs to be continued after discharge. We follow those instructions at home and coordinate with him for any adjustment.",
         },
       ],
       fr: [
         {
-          q: "Comment s'organise une HAD à Marrakech ?",
-          a: "Sur prescription de votre médecin, nous mettons en place un planning de passage d'infirmiers, livrons le matériel nécessaire et assurons le suivi clinique quotidien.",
+          q: "Comment se déroule le suivi ?",
+          a: "Votre médecin traitant indique ce qu'il faut poursuivre après la sortie. Nous appliquons ses consignes à domicile et le sollicitons pour tout ajustement.",
         },
       ],
       ar: [
         {
-          q: "كيف يتم تنظيم الاستشفاء المنزلي؟",
-          a: "بناءً على طلب وتوجيهات طبيبك، نقوم بوضع خطة زيارات التمريض، توفير الأجهزة الطبية المطلوبة، وجدولة المتابعة الطبية اليومية للمريض.",
+          q: "كيف تتم المتابعة؟",
+          a: "طبيبك المعالج يحدد ما يجب مواصلته بعد الخروج. ننفّذ توصياته في البيت ونتواصل معه عند أي تعديل.",
         },
       ],
     },
@@ -1363,6 +1915,11 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "palliative-care-marrakech": {
     slug: "palliative-care-marrakech",
+    areas: {
+      en: ["Hivernage", "Agdal", "Palmeraie", "Targa", "Route de l'Ourika", "Gueliz", "Semlalia"],
+      fr: ["Hivernage", "Agdal", "Palmeraie", "Targa", "Route de l'Ourika", "Guéliz", "Semlalia"],
+      ar: ["الهيفرناج", "أكدال", "النخيل", "تاركة", "طريق أوريكا", "جليز", "السملالية"],
+    },
     packs: [],
     shortTitle: { en: "Palliative care", fr: "Soins palliatifs", ar: "الرعاية التلطيفية" },
     procedures: [],
@@ -1408,9 +1965,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Sanad Care provides comfort-oriented medical and psychological support for patients facing advanced or terminal illnesses. Our nurses specialize in pain management, symptom relief, hygiene, and ensuring the highest quality of life and dignity in the comfort of home.",
+      en: "Sanad Care provides comfort-oriented medical and psychological support for patients facing advanced or terminal illnesses. Our nurses specialize in pain management, symptom relief, hygiene, and supporting quality of life and dignity in the comfort of home.",
       fr: "Sanad Care accompagne les personnes en phase avancée de maladie avec une approche centrée sur le confort. Nos infirmiers sont formés au soulagement de la douleur, à la prévention de l'inconfort et à l'écoute bienveillante du patient et de ses proches.",
-      ar: "يقدم سند كير دعماً طبياً ونفسياً مريحاً للمرضى الذين يواجهون أمراضاً مستعصية أو في مراحلها الأخيرة. يتخصص ممرضونا في السيطرة على الألم، وتخفيف الأعراض، والحفاظ على كرامة المريض.",
+      ar: "يقدم سند كير دعماً طبياً ونفسياً مريحاً للمرضى الذين يواجهون أمراضاً مستعصية أو في مراحلها الأخيرة. يساعد ممرضونا في تخفيف الألم والأعراض، مع الحفاظ على كرامة المريض.",
     },
     highlights: {
       en: [
@@ -1421,7 +1978,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       fr: [
         "Surveillance du traitement prescrit et des perfusions",
-        "Soins d'hygiène prévenant les douleurs, effleurages escarres",
+        "Soins d'hygiène et de confort, prévention des escarres",
         "Contrôle des symptômes pénibles (nausées, détresse respiratoire)",
         "Soutien psychologique et écoute pour la famille",
       ],
@@ -1456,6 +2013,29 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "disability-care-marrakech": {
     slug: "disability-care-marrakech",
+    areas: {
+      en: [
+        "Targa",
+        "Agdal",
+        "Massira",
+        "Daoudiate",
+        "Gueliz",
+        "Hivernage",
+        "Palmeraie",
+        "Amerchich",
+      ],
+      fr: [
+        "Targa",
+        "Agdal",
+        "Massira",
+        "Daoudiate",
+        "Guéliz",
+        "Hivernage",
+        "Palmeraie",
+        "Amerchich",
+      ],
+      ar: ["تاركة", "أكدال", "المسيرة", "الداوديات", "جليز", "الهيفرناج", "النخيل", "أمرشيش"],
+    },
     packs: [],
     shortTitle: { en: "Disability care", fr: "Handicap", ar: "رعاية ذوي الاحتياجات" },
     procedures: [],
@@ -1476,7 +2056,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية ذوي الاحتياجات الخاصة مراكش | مرافق لذوي الهمم",
     },
     metaDescription: {
-      en: "Professional home support for disabled individuals in Marrakech. Registered caregivers and nurses for daily transfers, personal hygiene, and health monitoring.",
+      en: "Home support for disabled individuals in Marrakech. Qualified nurses and caregivers for transfers, personal hygiene, and health monitoring.",
       fr: "Accompagnement au domicile des personnes en situation de handicap à Marrakech. Soins, transferts sécurisés et aide à la vie quotidienne.",
       ar: "دعم منزلي محترف لذوي الاحتياجات الخاصة في مراكش. ممرضون ومقدمو رعاية للمساعدة في الحركة والنظافة الشخصية والمتابعة الصحية اليومية.",
     },
@@ -1549,6 +2129,41 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "physiotherapy-at-home-marrakech": {
     slug: "physiotherapy-at-home-marrakech",
+    areas: {
+      en: [
+        "Gueliz",
+        "Hivernage",
+        "Agdal",
+        "Palmeraie",
+        "Targa",
+        "Amelkis",
+        "Al Maaden",
+        "Route de l'Ourika",
+        "Semlalia",
+      ],
+      fr: [
+        "Guéliz",
+        "Hivernage",
+        "Agdal",
+        "Palmeraie",
+        "Targa",
+        "Amelkis",
+        "Al Maaden",
+        "Route de l'Ourika",
+        "Semlalia",
+      ],
+      ar: [
+        "جليز",
+        "الهيفرناج",
+        "أكدال",
+        "النخيل",
+        "تاركة",
+        "أملاكيس",
+        "المعادن",
+        "طريق أوريكا",
+        "السملالية",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Physiotherapy", fr: "Kinésithérapie", ar: "العلاج الطبيعي" },
     procedures: [],
@@ -1561,7 +2176,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     subtitle: {
       en: "In-Home Rehabilitation for Post-Surgery, Stroke, and Joint Replacements",
       fr: "Séances de rééducation physique à domicile après opération ou AVC",
-      ar: "جلسات ترويض طبي منزلي بعد الجلطات الدماغية وعمليات المفاصل",
+      ar: "جلسات ترويض طبي منزلي بوصفة الطبيب بعد عمليات المفاصل والسكتة الدماغية",
     },
     metaTitle: {
       en: "Physiotherapy at Home Marrakech | Home Physio",
@@ -1569,9 +2184,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "ترويض طبي بالمنزل مراكش | علاج طبيعي منزلي",
     },
     metaDescription: {
-      en: "Professional physiotherapy sessions at your home in Marrakech. Specialized rehabilitation for knee/hip replacements, stroke recovery, and mobility loss.",
-      fr: "Séances de kinésithérapie à domicile à Marrakech. Rééducation après prothèse de hanche/genou, réadaptation post-AVC et reprise de la marche.",
-      ar: "جلسات علاج طبيعي وترويض طبي محترفة في منزلك بمراكش. تأهيل متخصص لعمليات تغيير مفاصل الركبة والورك، والتعافي من الجلطات الدماغية.",
+      en: "Physiotherapy sessions at home in Marrakech, on prescription: rehabilitation for knee/hip replacements, stroke recovery, and mobility loss.",
+      fr: "Séances de kinésithérapie à domicile à Marrakech, sur prescription. Rééducation après prothèse de hanche/genou, réadaptation post-AVC et reprise de la marche.",
+      ar: "جلسات ترويض طبي في منزلك بمراكش بوصفة الطبيب. تأهيل بعد عمليات المفاصل والتعافي بعد السكتة الدماغية.",
     },
     keywords: {
       en: [
@@ -1594,15 +2209,15 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Recover your mobility faster without the pain of traveling. We connect you with qualified physiotherapists who bring rehabilitation equipment directly to your home or hotel. Perfect for post-fracture recovery, post-stroke motor training, and elderly gait stability.",
-      fr: "Retrouvez votre mobilité sans vous déplacer. Nous coordonnons l'intervention de kinésithérapeutes qualifiés à votre domicile ou hôtel pour des séances de rééducation fonctionnelle adaptées à votre rythme.",
-      ar: "استعد حركتك ونشاطك بشكل أسرع دون تحمل عناء الانتقال. نوفر أخصائيين مؤهلين في الترويض الطبي وجلسات العلاج الطبيعي مع إحضار الأجهزة اللازمة لمنزلك أو فندقك بمراكش.",
+      en: "Sessions at home are carried out by a physiotherapist, on prescription. We connect you with qualified physiotherapists who bring rehabilitation equipment directly to your home or hotel. For post-fracture recovery, post-stroke motor training, and elderly gait stability.",
+      fr: "Des séances réalisées par un kinésithérapeute, sur prescription. Nous coordonnons l'intervention de kinésithérapeutes à votre domicile ou à l'hôtel pour une rééducation fonctionnelle adaptée à votre rythme.",
+      ar: "جلسات في البيت يقوم بها مروّض طبي، بوصفة الطبيب. ننسّق مع مروّضين طبيين لإحضار الأجهزة اللازمة إلى منزلك أو فندقك بمراكش.",
     },
     highlights: {
       en: [
         "Post-surgical joint mobilization (knee, hip, shoulder)",
         "Stroke and neurological motor rehabilitation",
-        "Gait training, balance exercises, and fall prevention for seniors",
+        "Gait training, balance exercises, and reducing the risk of falls for seniors",
         "Tailored muscular strengthening programs",
       ],
       fr: [
@@ -1613,8 +2228,8 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       ar: [
         "تأهيل وحركة المفاصل بعد الجراحات (الركبة، الورك، الكتف)",
-        "التأهيل الحركي والعصبي بعد الجلطات الدماغية (AVC)",
-        "تدريب التوازن، تحسين المشي، والوقاية من السقوط للمسنين",
+        "التأهيل الحركي والعصبي بعد السكتة الدماغية",
+        "تدريب التوازن وتحسين المشي وتقليل خطر السقوط للمسنين",
         "برامج مخصصة لتقوية العضلات واستعادة مرونتها",
       ],
     },
@@ -1642,6 +2257,29 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "postpartum-care-marrakech": {
     slug: "postpartum-care-marrakech",
+    areas: {
+      en: [
+        "Targa",
+        "Agdal",
+        "Hivernage",
+        "Gueliz",
+        "Massira",
+        "Palmeraie",
+        "Route de l'Ourika",
+        "M'hamid",
+      ],
+      fr: [
+        "Targa",
+        "Agdal",
+        "Hivernage",
+        "Guéliz",
+        "Massira",
+        "Palmeraie",
+        "Route de l'Ourika",
+        "M'hamid",
+      ],
+      ar: ["تاركة", "أكدال", "الهيفرناج", "جليز", "المسيرة", "النخيل", "طريق أوريكا", "المحاميد"],
+    },
     packs: [],
     shortTitle: { en: "Postpartum care", fr: "Post-partum", ar: "رعاية ما بعد الولادة" },
     procedures: [],
@@ -1663,7 +2301,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     },
     metaDescription: {
       en: "Professional postpartum support at home in Marrakech. Mother care after delivery, cesarean incision dressing, health checks, and nurse support.",
-      fr: "Soutien postpartum à domicile à Marrakech. Soins à la jeune maman, pansement césarienne, conseils allaitement et accompagnement par nos infirmières.",
+      fr: "Soutien postpartum à domicile à Marrakech. Soins à la jeune maman, pansement césarienne, conseils allaitement et accompagnement par des infirmiers qualifiés.",
       ar: "دعم ورعاية متخصصة للأم بعد الولادة في المنزل بمراكش. العناية بجرح القيصرية، فحص الصحة العامة للأم، وإرشادات الرعاية الذاتية والرضاعة.",
     },
     keywords: {
@@ -1721,7 +2359,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       fr: [
         {
           q: "Quand doivent commencer les visites postpartum ?",
-          a: "Dès le lendemain du retour à la maison, surtout en cas de césarienne nécessitant des soins de pansement quotidiens ou réguliers.",
+          a: "Dès le lendemain du retour à la maison, surtout en cas de césarienne nécessitant des soins de pansement réguliers.",
         },
       ],
       ar: [
@@ -1735,6 +2373,29 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "newborn-care-marrakech": {
     slug: "newborn-care-marrakech",
+    areas: {
+      en: [
+        "Targa",
+        "Agdal",
+        "Hivernage",
+        "Gueliz",
+        "Massira",
+        "M'hamid",
+        "Route de l'Ourika",
+        "Palmeraie",
+      ],
+      fr: [
+        "Targa",
+        "Agdal",
+        "Hivernage",
+        "Guéliz",
+        "Massira",
+        "M'hamid",
+        "Route de l'Ourika",
+        "Palmeraie",
+      ],
+      ar: ["تاركة", "أكدال", "الهيفرناج", "جليز", "المسيرة", "المحاميد", "طريق أوريكا", "النخيل"],
+    },
     packs: [],
     shortTitle: { en: "Newborn care", fr: "Nouveau-né", ar: "رعاية المولود" },
     procedures: [],
@@ -1751,7 +2412,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     },
     metaTitle: {
       en: "Newborn Care Marrakech | Baby Home Nursing Support",
-      fr: "Soins Bébé Marrakech | Nurse de Nuit Nouveau-Né",
+      fr: "Soins Bébé Marrakech | Garde de nuit nouveau-né",
       ar: "رعاية حديثي الولادة مراكش | ممرضة أطفال منزلية",
     },
     metaDescription: {
@@ -1768,7 +2429,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       fr: [
         "soins bébé Marrakech",
-        "infirmière puéricultrice Marrakech",
+        "infirmier bébé Marrakech",
         "nurse de nuit bébé Marrakech",
         "soins cordon ombilical",
       ],
@@ -1780,9 +2441,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Ensure your baby has a healthy start. Our specialized pediatric/newborn nurses assist parents with neonatal care, umbilical cord care, infant weight progression, jaundice screening (visual check), hygiene instruction, and building healthy sleep routines.",
-      fr: "Offrez à votre bébé un départ sain. Nos infirmières puéricultrices accompagnent les parents : soins du cordon, surveillance du poids et de la jaunisse, conseils pour le bain, les coliques et le rythme de sommeil.",
-      ar: "أمن بداية صحية لطفلك الرضيع. تساعد ممرضاتنا المتخصصات في رعاية الأطفال حديثي الولادة في: نظافة ورعاية السرة، تتبع الوزن، ومراقبة اليرقان.",
+      en: "Our nurses assist parents with newborn care: umbilical cord care, infant weight monitoring, jaundice screening (visual check), hygiene instruction, and healthy sleep routines.",
+      fr: "Nos infirmiers accompagnent les parents : soins du cordon, surveillance du poids et de la jaunisse, conseils pour le bain, les coliques et le rythme de sommeil.",
+      ar: "تساعد ممرضاتنا في رعاية الأطفال حديثي الولادة: نظافة ورعاية السرة، وتتبع الوزن، ومراقبة اليرقان.",
     },
     highlights: {
       en: [
@@ -1828,6 +2489,41 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "chronic-disease-care-marrakech": {
     slug: "chronic-disease-care-marrakech",
+    areas: {
+      en: [
+        "Massira",
+        "Daoudiate",
+        "Targa",
+        "Gueliz",
+        "Agdal",
+        "Menara",
+        "Sidi Youssef Ben Ali",
+        "Hivernage",
+        "M'hamid",
+      ],
+      fr: [
+        "Massira",
+        "Daoudiate",
+        "Targa",
+        "Guéliz",
+        "Agdal",
+        "Ménara",
+        "Sidi Youssef Ben Ali",
+        "Hivernage",
+        "M'hamid",
+      ],
+      ar: [
+        "المسيرة",
+        "الداوديات",
+        "تاركة",
+        "جليز",
+        "أكدال",
+        "المنارة",
+        "سيدي يوسف بن علي",
+        "الهيفرناج",
+        "المحاميد",
+      ],
+    },
     packs: ["essential", "suivi", "intensif", "vip"],
     shortTitle: { en: "Chronic care", fr: "Maladies chroniques", ar: "الأمراض المزمنة" },
     procedures: ["glucose-insulin", "cardio-monitoring"],
@@ -1848,9 +2544,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "متابعة أمراض مزمنة مراكش | تمريض منزلي دوري",
     },
     metaDescription: {
-      en: "Reduce medical complications. Our chronic disease home care in Marrakech offers regular nurse visits for blood pressure monitoring, blood sugar checks, and treatment adherence.",
-      fr: "Prévenez les complications. Notre service à Marrakech propose des visites infirmières régulières pour contrôler la tension, glycémie et observance.",
-      ar: "قلل من المضاعفات الطبية. تقدم خدمة رعاية الأمراض المزمنة في مراكش زيارات تمريضية دورية لمراقبة ضغط الدم، فحص السكر، والالتزام بالعلاج.",
+      en: "Regular nurse visits in Marrakech for blood pressure, blood sugar and vital signs checks, with a written summary every week for the doctor.",
+      fr: "Visites infirmières régulières à Marrakech pour contrôler la tension, la glycémie et les constantes, avec une synthèse écrite chaque semaine pour le médecin.",
+      ar: "زيارات تمريضية منتظمة في مراكش لقياس الضغط والسكر والعلامات الحيوية، مع ملخص مكتوب كل أسبوع للطبيب.",
     },
     keywords: {
       en: [
@@ -1873,28 +2569,28 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Managing chronic illnesses requires consistency. Our home nursing service ensures patients stay on track with daily vital monitoring, diabetes checks, cardiac parameters tracking, medication compliance, and immediate warning sign reporting to their physicians.",
+      en: "Managing chronic illnesses requires consistency. Our home nursing service keeps care on track with regular vital monitoring, diabetes checks, cardiac parameters tracking, medication compliance, and immediate alert to the physician if anything changes.",
       fr: "Les pathologies chroniques nécessitent une surveillance régulière pour éviter les crises. Nos infirmiers effectuent des bilans réguliers (tension, glycémie, poids pour insuffisance cardiaque) et vérifient l'adéquation du traitement.",
-      ar: "تتطلب الأمراض المزمنة التزاماً ومتابعة دقيقة. يضمن تمريضنا المنزلي بقاء المرضى في حالة مستقرة عبر قياس السكر والضغط، وفحص الوزن لمريض القلب.",
+      ar: "تتطلب الأمراض المزمنة التزاماً ومتابعة دقيقة. يساعد تمريضنا المنزلي على إبقاء المرضى في حالة مستقرة عبر قياس السكر والضغط، وفحص الوزن لمريض القلب، مع ملخص مكتوب كل أسبوع للطبيب.",
     },
     highlights: {
       en: [
-        "Regular capillary blood glucose check and insulin assistance",
+        "Regular capillary blood glucose check and insulin assistance (on prescription)",
         "Accurate blood pressure and pulse rate tracking",
-        "Medication reconciliation and pillbox organization",
-        "Early notification of abnormal clinical changes to doctors",
+        "Medication organization and reminders",
+        "Written summary every week for the family and the doctor, and immediate alert if anything changes",
       ],
       fr: [
-        "Contrôle régulier de la glycémie et aide aux injections d'insuline",
-        "Suivi précis de la pression artérielle et du rythme cardiaque",
-        "Gestion et vérification de la prise correcte des médicaments",
-        "Signalement immédiat des anomalies au médecin traitant",
+        "Contrôle régulier de la glycémie et aide aux injections d'insuline (sur prescription)",
+        "Suivi de la pression artérielle et du rythme cardiaque",
+        "Organisation et rappel des médicaments",
+        "Synthèse écrite chaque semaine pour la famille et le médecin, et alerte immédiate en cas d'anomalie",
       ],
       ar: [
-        "فحص سكر الدم الشعيري بانتظام والمساعدة في حقن الأنسولين",
-        "متابعة دقيقة لضغط الدم ومعدل نبضات القلب",
-        "مراجعة الأدوية وتنظيم علبة الحبوب الأسبوعية",
-        "تنبيه فوري للطبيب المعالج في حال وجود علامات غير طبيعية",
+        "فحص سكر الدم الشعيري بانتظام والمساعدة في حقن الأنسولين بوصفة طبية",
+        "متابعة ضغط الدم ومعدل نبضات القلب",
+        "تنظيم الأدوية والتذكير بمواعيدها",
+        "ملخص مكتوب كل أسبوع للعائلة وللطبيب، وتنبيه فوري عند أي خلل",
       ],
     },
     faqs: {
@@ -1921,6 +2617,29 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "night-care-marrakech": {
     slug: "night-care-marrakech",
+    areas: {
+      en: [
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Gueliz",
+        "Targa",
+        "Route de l'Ourika",
+        "Amelkis",
+        "Bab Atlas",
+      ],
+      fr: [
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Guéliz",
+        "Targa",
+        "Route de l'Ourika",
+        "Amelkis",
+        "Bab Atlas",
+      ],
+      ar: ["الهيفرناج", "النخيل", "أكدال", "جليز", "تاركة", "طريق أوريكا", "أملاكيس", "باب أطلس"],
+    },
     packs: [],
     shortTitle: { en: "Night care", fr: "Garde de nuit", ar: "الرعاية الليلية" },
     procedures: [],
@@ -1966,7 +2685,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Get peaceful nights knowing your loved one is safe. Our night nursing services provide professional clinical oversight, assist with night toileting, administer evening/night medications, prevent falls, and monitor patients with dementia or sleep disturbances.",
+      en: "Get peaceful nights knowing your loved one is safe. Our night nursing services provide clinical oversight, assist with night toileting, administer evening/night medications, reduce the risk of falls, and monitor patients with dementia or sleep disturbances.",
       fr: "Passez des nuits sereines en confiant votre proche à un professionnel. Nos gardes de nuit assurent la surveillance clinique, l'aide à la miction nocturne, la gestion de l'angoisse et la sécurité des patients désorientés.",
       ar: "احصل على نوم هادئ ومريح وأنت مطمئن على سلامة مريضك. توفر خدمات الرعاية الليلية لدينا ممرضين مؤهلين لمتابعة الحالة الطبية للمريض وتلبية احتياجاته ليلاً.",
     },
@@ -1979,15 +2698,15 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       fr: [
         "Présence clinique active et continue toute la nuit (8h à 12h)",
-        "Aide sécurisée pour se lever la nuit et prévention des chutes",
+        "Aide sécurisée pour se lever la nuit et réduction du risque de chute",
         "Administration des traitements du soir et de nuit",
-        "Alerte et gestion immédiate en cas de problème de santé nocturne",
+        "Alerte immédiate en cas de changement",
       ],
       ar: [
         "إشراف ومراقبة طبية مستمرة طوال الليل (من 8 إلى 12 ساعة)",
         "مساعدة آمنة في الذهاب للمرحاض ليلاً وتغيير وضعية النوم",
         "إعطاء أدوية المساء والليل بدقة متناهية وطبقاً للتعليمات",
-        "الاستعداد الكامل والتصرف السريع في حالات الطوارئ الليلية",
+        "تنبيه العائلة والطبيب عند أي تغيير",
       ],
     },
     faqs: {
@@ -2005,7 +2724,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       ar: [
         {
-          q: "ما هي الساعات المعتمدة للرعاية الليلية؟",
+          q: "ما هي الساعات المعتادة للرعاية الليلية؟",
           a: "تكون المناوبة الليلية عادة من الساعة 8:00 مساءً حتى 8:00 صباحاً، ويمكن تعديل الساعات لتناسب ظروف العائلة.",
         },
       ],
@@ -2014,6 +2733,44 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "medical-assistance-tourists-marrakech": {
     slug: "medical-assistance-tourists-marrakech",
+    areas: {
+      en: [
+        "Medina",
+        "Kasbah",
+        "Gueliz",
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Prestigia",
+        "Amelkis",
+        "Al Maaden",
+        "Route de l'Ourika",
+      ],
+      fr: [
+        "Médina",
+        "Kasbah",
+        "Guéliz",
+        "Hivernage",
+        "Palmeraie",
+        "Agdal",
+        "Prestigia",
+        "Amelkis",
+        "Al Maaden",
+        "Route de l'Ourika",
+      ],
+      ar: [
+        "المدينة العتيقة",
+        "القصبة",
+        "جليز",
+        "الهيفرناج",
+        "النخيل",
+        "أكدال",
+        "برستيجيا",
+        "أملاكيس",
+        "المعادن",
+        "طريق أوريكا",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Tourist assistance", fr: "Assistance touristes", ar: "مساعدة السياح" },
     procedures: ["standard-nursing-visit", "im-injection"],
@@ -2024,19 +2781,19 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "المساعدة الطبية للسياح في مراكش",
     },
     subtitle: {
-      en: "English-Speaking Hotel Nurses & Doctor Coordination for Visitors",
+      en: "English-Speaking Nurses & Doctor Coordination for Visitors",
       fr: "Soins infirmiers et coordination médicale à votre hôtel ou riad",
       ar: "ممرضون يتحدثون الإنجليزية وتنسيق طبي للزوار في الفنادق والرياضات",
     },
     metaTitle: {
       en: "Medical Assistance Tourists Marrakech | Hotel Nurse Visit",
       fr: "Assistance Médicale Touriste Marrakech | Infirmier Riad",
-      ar: "مساعده طبيه للسياح مراكش | ممرض فندق مراكش",
+      ar: "مساعدة طبية للسياح مراكش | ممرض فندق مراكش",
     },
     metaDescription: {
-      en: "Sick in Marrakech? Get rapid medical assistance. English-speaking home nurses for hotel visits, IV hydration drips, injury dressings, and doctor referals.",
-      fr: "Malade à Marrakech ? Assistance médicale rapide à l'hôtel ou riad. Infirmiers bilingues pour perfusions, pansements et liaison médecin.",
-      ar: "هل تعرضت لوعكة صحية في مراكش؟ احصل على مساعدة طبية سريعة. ممرضون يتحدثون الإنجليزية لزيارتك في الفندق، وتركيب محاليل الجفاف.",
+      en: "Medical assistance for tourists in Marrakech: qualified English-speaking nurses visit your hotel or riad for dressings, injections and IV hydration, on prescription.",
+      fr: "Assistance médicale pour touristes à Marrakech : un infirmier qualifié se déplace à votre hôtel ou riad pour pansements, injections et réhydratation, sur prescription.",
+      ar: "مساعدة طبية للسياح في مراكش: ممرض مؤهل يتحدث الإنجليزية يزورك في الفندق أو الرياض لغيار الجروح والحقن وتعويض السوائل، بوصفة طبية.",
     },
     keywords: {
       en: [
@@ -2055,31 +2812,31 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
         "مساعدة طبية للسياح في مراكش",
         "ممرض للسياح بمراكش",
         "ممرض فندق في مراكش",
-        "تركيب محلول جفاف في الفندق",
+        "تركيب محاليل الترطيب في الفندق",
       ],
     },
     description: {
-      en: "Don't let illness disrupt your vacation in Marrakech. If you experience travel sickness, dehydration, minor injuries, or need post-op follow-up while staying at a hotel, villa, or riad, our English-speaking registered nurses visit you directly to provide clinical relief.",
-      fr: "Ne laissez pas la maladie gâcher votre séjour. En cas de déshydratation, intoxication alimentaire, blessures légères ou besoin de soins continus pendant vos vacances à Marrakech, nos infirmiers interviennent directement dans votre hôtel ou riad.",
-      ar: "لا تدع الوعكة الصحية تفسد عطلتك في مراكش. إذا شعرت بالجفاف، النزلات المعوية، التسمم الغذائي، أو احتجت لغيار على جرح جراحي خلال إقامتك بالفندق، فإن طاقمنا ينتقل إليك مباشرة.",
+      en: "Don't let illness disrupt your stay in Marrakech. If you experience travel sickness, dehydration, minor injuries, or need post-op follow-up while staying at a hotel, villa, or riad, our English-speaking nurses visit you directly for prescribed care.",
+      fr: "Ne laissez pas la maladie gâcher votre séjour. En cas de déshydratation, intoxication alimentaire, blessures légères ou besoin de soins continus pendant votre séjour à Marrakech, nos infirmiers interviennent directement dans votre hôtel ou riad.",
+      ar: "لا تدع الوعكة الصحية تفسد إقامتك في مراكش. إذا شعرت بالجفاف، النزلات المعوية، التسمم الغذائي، أو احتجت لغيار على جرح جراحي خلال إقامتك بالفندق، فإن طاقمنا ينتقل إليك مباشرة.",
     },
     highlights: {
       en: [
-        "Rapid nursing visits directly to your hotel room or riad",
-        "IV hydration drips for food poisoning and heat exhaustion",
-        "Nurses fluent in English, French, and Arabic",
+        "Nursing visits directly to your hotel room or riad",
+        "IV hydration on prescription",
+        "Nurses speaking English, French, and Arabic",
         "Coordination and referrals to English-speaking local doctors",
       ],
       fr: [
-        "Visite infirmière rapide directement en chambre d'hôtel ou riad",
-        "Perfusion de réhydratation (intoxication alimentaire, insolation)",
-        "Infirmiers parfaitement francophones et anglophones",
+        "Visite infirmière directement en chambre d'hôtel ou riad",
+        "Perfusion de réhydratation, sur prescription",
+        "Infirmiers parlant français, anglais et arabe",
         "Liaison et prise de rendez-vous avec des médecins locaux bilingues",
       ],
       ar: [
-        "زيارات تمريضية سريعة ومباشرة إلى غرفتك بالفندق أو الرياض",
-        "تركيب محاليل الجفاف والترطيب لعلاج التسمم الغذائي والإجهاد الحراري",
-        "ممرضون يتحدثون الإنجليزية والفرنسية والعربية بطلاقة",
+        "زيارات تمريضية مباشرة إلى غرفتك بالفندق أو الرياض",
+        "تركيب محاليل الترطيب بوصفة طبية",
+        "ممرضون يتحدثون الإنجليزية والفرنسية والعربية",
         "تنسيق وتسهيل الكشف مع أطباء محليين يتحدثون لغتك",
       ],
     },
@@ -2087,19 +2844,19 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       en: [
         {
           q: "Can you provide medical invoices for travel insurance reimbursement?",
-          a: "Yes, we issue detailed invoices stating the clinical care delivered to help you claim reimbursement from your travel insurance.",
+          a: "We issue a detailed invoice for each visit. We are not affiliated with AMO, CNSS or any insurer; reimbursement depends on your cover.",
         },
       ],
       fr: [
         {
           q: "Fournissez-vous des factures pour mon assurance voyage ?",
-          a: "Oui, nous émettons des factures détaillées avec les actes infirmiers réalisés pour faciliter vos remboursements auprès de votre assurance voyage.",
+          a: "Nous délivrons une facture détaillée pour chaque visite. Nous ne sommes affiliés ni à l'AMO, ni à la CNSS, ni à aucune assurance ; le remboursement dépend de votre couverture.",
         },
       ],
       ar: [
         {
           q: "هل تقدمون فواتير طبية لتقديمها لشركة التأمين على السفر؟",
-          a: "نعم، نحن نقدم فواتير مفصلة توضح الإجراءات والخدمات الطبية المقدمة لتسهيل استرداد التكاليف من تأمين السفر الخاص بك.",
+          a: "نسلّمك فاتورة مفصّلة عن كل زيارة. لسنا متعاقدين مع أي صندوق للتأمين الصحي، والتعويض حسب تغطيتك.",
         },
       ],
     },
@@ -2107,6 +2864,41 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "diabetes-care-marrakech": {
     slug: "diabetes-care-marrakech",
+    areas: {
+      en: [
+        "Massira",
+        "Daoudiate",
+        "Targa",
+        "Gueliz",
+        "Agdal",
+        "Menara",
+        "Sidi Youssef Ben Ali",
+        "M'hamid",
+        "Hivernage",
+      ],
+      fr: [
+        "Massira",
+        "Daoudiate",
+        "Targa",
+        "Guéliz",
+        "Agdal",
+        "Ménara",
+        "Sidi Youssef Ben Ali",
+        "M'hamid",
+        "Hivernage",
+      ],
+      ar: [
+        "المسيرة",
+        "الداوديات",
+        "تاركة",
+        "جليز",
+        "أكدال",
+        "المنارة",
+        "سيدي يوسف بن علي",
+        "المحاميد",
+        "الهيفرناج",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Diabetes care", fr: "Diabète", ar: "رعاية السكري" },
     procedures: ["glucose-insulin"],
@@ -2127,9 +2919,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "رعاية السكري مراكش | تمريض منزلي لمرضى السكري",
     },
     metaDescription: {
-      en: "Specialized home nursing for diabetes management in Marrakech. Blood sugar monitoring, insulin administration, diabetic foot care, and nutritional advice.",
-      fr: "Soins infirmiers à domicile pour patients diabétiques à Marrakech. Contrôle glycémique, injections d'insuline et soin du pied diabétique.",
-      ar: "تمريض منزلي متخصص لمرضى السكري في مراكش. مراقبة نسبة السكر في الدم، إعطاء الأنسولين، العناية بالقدم السكري، وإرشادات التغذية الصحية.",
+      en: "Home nursing for diabetes in Marrakech: blood sugar monitoring, insulin injections on prescription, diabetic foot checks. Written summary every week.",
+      fr: "Soins infirmiers à domicile pour patients diabétiques à Marrakech. Contrôle glycémique, injections d'insuline sur ordonnance et soin du pied diabétique.",
+      ar: "تمريض منزلي لمرضى السكري في مراكش. مراقبة نسبة السكر، إعطاء الأنسولين بوصفة طبية، والعناية بالقدم السكري.",
     },
     keywords: {
       en: [
@@ -2152,9 +2944,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Living with diabetes requires careful daily management to avoid long-term complications. Our home nurses assist with regular capillary tests, precise insulin dosing, diabetic foot monitoring, dietary reminders, and patient education on hypoglycemia and hyperglycemia signs.",
-      fr: "Le diabète exige un suivi quotidien rigoureux. Nos infirmiers prennent en charge la surveillance glycémique, l'administration d'insuline, l'inspection préventive des pieds et l'éducation thérapeutique du patient.",
-      ar: "يتطلب العيش مع السكري إدارة يومية دقيقة لمنع المضاعفات. يساعد ممرضونا في فحص السكر، ضبط جرعات الأنسولين بدقة، فحص وعناية القدم السكري.",
+      en: "Living with diabetes requires careful management to avoid long-term complications. Our home nurses assist with regular capillary tests, insulin administration on prescription, diabetic foot monitoring, dietary reminders, and patient education on hypoglycemia and hyperglycemia signs.",
+      fr: "Le diabète exige un suivi régulier rigoureux. Nos infirmiers prennent en charge la surveillance glycémique, l'administration d'insuline sur ordonnance, l'inspection préventive des pieds et l'éducation thérapeutique du patient.",
+      ar: "يتطلب العيش مع السكري متابعة منتظمة لمنع المضاعفات. يساعد ممرضونا في فحص السكر، وإعطاء الأنسولين بوصفة طبية، وفحص وعناية القدم السكري.",
     },
     highlights: {
       en: [
@@ -2171,7 +2963,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
       ar: [
         "متابعة مستمرة لنسبة السكر وتسجيلها بانتظام",
-        "إعطاء الأنسولين بدقة بالحقن أو الأقلام الموصوفة",
+        "إعطاء الأنسولين بوصفة طبية بالحقن أو الأقلام",
         "فحص القدم السكري والوقاية من القروح",
         "توعية المريض بكيفية رصد والتعامل مع حالات هبوط أو ارتفاع السكر",
       ],
@@ -2200,6 +2992,38 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "hypertension-care-marrakech": {
     slug: "hypertension-care-marrakech",
+    areas: {
+      en: [
+        "Massira",
+        "Daoudiate",
+        "Targa",
+        "Gueliz",
+        "Agdal",
+        "Menara",
+        "Sidi Youssef Ben Ali",
+        "M'hamid",
+      ],
+      fr: [
+        "Massira",
+        "Daoudiate",
+        "Targa",
+        "Guéliz",
+        "Agdal",
+        "Ménara",
+        "Sidi Youssef Ben Ali",
+        "M'hamid",
+      ],
+      ar: [
+        "المسيرة",
+        "الداوديات",
+        "تاركة",
+        "جليز",
+        "أكدال",
+        "المنارة",
+        "سيدي يوسف بن علي",
+        "المحاميد",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Hypertension", fr: "Hypertension", ar: "ضغط الدم" },
     procedures: ["cardio-monitoring", "standard-nursing-visit"],
@@ -2220,9 +3044,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "علاج ضغط الدم مراكش | قياس ضغط الدم في المنزل",
     },
     metaDescription: {
-      en: "Professional home monitoring for hypertension in Marrakech. Avoid complications with regular blood pressure checks, medication tracking, and nurse visits.",
-      fr: "Suivi de l'hypertension artérielle à domicile à Marrakech. Contrôles réguliers de la tension et suivi médical pour éviter les complications.",
-      ar: "متابعة منزلية متخصصة لارتفاع ضغط الدم في مراكش. تجنب المضاعفات عبر قياس الضغط الدوري، تتبع الأدوية، وزيارات التمريض المنتظمة.",
+      en: "Home monitoring for hypertension in Marrakech: regular blood pressure checks and medication tracking, with a written summary every week for the doctor.",
+      fr: "Suivi de l'hypertension artérielle à domicile à Marrakech. Contrôles réguliers de la tension, suivi médical et synthèse écrite chaque semaine pour le médecin.",
+      ar: "متابعة منزلية لارتفاع ضغط الدم في مراكش. قياس منتظم للضغط، تتبع الأدوية، وملخص مكتوب كل أسبوع للطبيب.",
     },
     keywords: {
       en: [
@@ -2245,9 +3069,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Hypertension is a silent threat that requires constant tracking. Our nurses provide regular, stress-free blood pressure checks in the comfort of your home, ensuring medication adherence, explaining potential side effects, and helping patients follow lifestyle recommendations.",
-      fr: "L'hypertension est un tueur silencieux qui demande un suivi rigoureux. Nos infirmiers effectuent des mesures précises de la tension sans le stress du cabinet médical, et veillent à la bonne prise des médicaments.",
-      ar: "يعتبر ارتفاع ضغط الدم خطراً صامتاً يتطلب مراقبة مستمرة. يقدم ممرضونا فحصاً دورياً ومريحاً لضغط الدم في منزلك، مع التأكد من تناول أدوية الضغط في مواعيدها.",
+      en: "Hypertension often goes unnoticed and requires regular tracking. Our nurses check your blood pressure at home, help you keep up with your medication, explain potential side effects, and help patients follow lifestyle recommendations.",
+      fr: "L'hypertension demande un suivi rigoureux. Nos infirmiers mesurent la tension à domicile sans le stress du cabinet médical, et veillent à la bonne prise des médicaments.",
+      ar: "ارتفاع ضغط الدم لا يُلاحظ في العادة ويتطلب مراقبة منتظمة. يقدم ممرضونا قياساً دورياً ومريحاً لضغط الدم في منزلك، مع التأكد من تناول أدوية الضغط في مواعيدها.",
     },
     highlights: {
       en: [
@@ -2263,7 +3087,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
         "Conseils hygiéno-diététiques adaptés (régime hyposodé)",
       ],
       ar: [
-        "قياس ضغط الدم أثناء الراحة بأجهزة طبية معتمدة ودقيقة",
+        "قياس ضغط الدم أثناء الراحة بأجهزة قياس مناسبة ودقيقة",
         "متابعة معدل النبض ورصد أي اضطراب في ضربات القلب",
         "توعية المريض بأدوية الضغط وأهمية الالتزام بها",
         "نصائح وإرشادات حول نمط الحياة والغذاء الصحي (تقليل الملح)",
@@ -2293,6 +3117,38 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "bedridden-patient-care-marrakech": {
     slug: "bedridden-patient-care-marrakech",
+    areas: {
+      en: [
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Agdal",
+        "Gueliz",
+        "Hivernage",
+        "Palmeraie",
+        "Sidi Youssef Ben Ali",
+      ],
+      fr: [
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Agdal",
+        "Guéliz",
+        "Hivernage",
+        "Palmeraie",
+        "Sidi Youssef Ben Ali",
+      ],
+      ar: [
+        "تاركة",
+        "المسيرة",
+        "الداوديات",
+        "أكدال",
+        "جليز",
+        "الهيفرناج",
+        "النخيل",
+        "سيدي يوسف بن علي",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Bedridden care", fr: "Patient alité", ar: "رعاية طريح الفراش" },
     procedures: ["standard-nursing-visit", "simple-dressing"],
@@ -2338,28 +3194,28 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ],
     },
     description: {
-      en: "Long-term confinement to bed poses severe health risks, including pressure ulcers, joint stiffness, and lung congestion. Our registered nurses manage bedbound patients with strict position-changing schedules, dignified full-bed baths, skin hydration, joint mobilization, and chest physiotherapy.",
+      en: "Long-term confinement to bed poses severe health risks, including pressure ulcers, joint stiffness, and lung congestion. Our qualified nurses manage bedbound patients with regular position changes, dignified full-bed baths, skin hydration, joint mobilization, and respiratory monitoring.",
       fr: "L'alitement prolongé comporte des risques majeurs : escarres, raideurs articulaires, encombrement pulmonaire. Nos infirmiers assurent des soins rigoureux : toilette complète au lit, changements de position réguliers, hydratation de la peau.",
-      ar: "يمثل الاستلقاء الطويل بالسرير مخاطر صحية جسيمة مثل قرح الفراش وتيبس المفاصل. يوفر ممرضونا رعاية متكاملة تشمل غيار وضعية المريض كل ساعتين، النظافة الشخصية بالسرير.",
+      ar: "يمثل الاستلقاء الطويل بالسرير مخاطر صحية جسيمة مثل قرح الفراش وتيبس المفاصل. يوفر ممرضونا رعاية متكاملة تشمل تغيير وضعية المريض بانتظام حسب تعليمات الممرض، والنظافة الشخصية بالسرير.",
     },
     highlights: {
       en: [
-        "Strict turning schedules (every 2 hours) to prevent bedsores",
+        "Regular position changes, as instructed, to prevent bedsores",
         "Dignified bed-bathing, hair washing, and diaper changing",
         "Passive joint range-of-motion exercises to prevent stiffness",
-        "Respiratory checks and chest physical therapy when needed",
+        "Respiratory monitoring and prevention of congestion",
       ],
       fr: [
-        "Changements de position programmés (toutes les 2 heures) anti-escarres",
+        "Changements de position réguliers, selon les consignes de soins",
         "Toilette complète au lit respectant la pudeur, change régulier",
         "Mobilisation passive des articulations pour limiter l'enraidissement",
-        "Surveillance respiratoire et kinésithérapie respiratoire si nécessaire",
+        "Surveillance respiratoire et prévention de l'encombrement",
       ],
       ar: [
-        "تغيير وضعية الاستلقاء بجدول ثابت (كل ساعتين) لتفادي قرح الفراش",
+        "تغيير وضعية الاستلقاء بانتظام حسب تعليمات الممرض لتفادي قرح الفراش",
         "الاستحمام الكامل بالسرير وغسل الشعر وتغيير الحفاضات بأسلوب يحفظ الكرامة",
         "تحريك المفاصل والعضلات تمارين سلبية لمنع التصلب والتيبس",
-        "متابعة الجهاز التنفسي وعمل ترويض للصدر عند تراكم الإفرازات",
+        "متابعة الجهاز التنفسي والوقاية من تراكم الإفرازات",
       ],
     },
     faqs: {
@@ -2386,6 +3242,38 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
 
   "pressure-ulcer-care-marrakech": {
     slug: "pressure-ulcer-care-marrakech",
+    areas: {
+      en: [
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Agdal",
+        "Gueliz",
+        "Hivernage",
+        "Menara",
+        "Sidi Youssef Ben Ali",
+      ],
+      fr: [
+        "Targa",
+        "Massira",
+        "Daoudiate",
+        "Agdal",
+        "Guéliz",
+        "Hivernage",
+        "Ménara",
+        "Sidi Youssef Ben Ali",
+      ],
+      ar: [
+        "تاركة",
+        "المسيرة",
+        "الداوديات",
+        "أكدال",
+        "جليز",
+        "الهيفرناج",
+        "المنارة",
+        "سيدي يوسف بن علي",
+      ],
+    },
     packs: [],
     shortTitle: { en: "Pressure ulcers", fr: "Escarres", ar: "قرح الفراش" },
     procedures: ["complex-dressing", "simple-dressing"],
@@ -2398,7 +3286,7 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     subtitle: {
       en: "Sterile Dressing Care and Wound Monitoring",
       fr: "Nettoyage stérile, pansement cicatrisant et soins des escarres",
-      ar: "تنظيف القرحة، وضع ضمادات معقمة مساعدة على الالتئام السريع",
+      ar: "تنظيف القرحة، وضع ضمادات معقمة متابعة الالتئام",
     },
     metaTitle: {
       en: "Pressure Ulcer Care Marrakech | Bedsore Dressing",
@@ -2406,9 +3294,9 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "علاج قرح الفراش مراكش | غيار معقم لقرحة الفراش",
     },
     metaDescription: {
-      en: "Professional bedsore and pressure ulcer dressing care in Marrakech. Specialized dressing changes and sterile wound care by state-registered nurses.",
-      fr: "Soins et pansements des escarres à domicile à Marrakech. Pansements spécialisés et soins stériles par nos infirmiers diplômés d'État.",
-      ar: "علاج متخصص لقرح الفراش بالمنزل في مراكش. تنظيف القرح وتغيير الضمادات المعقمة لتسريع شفاء الأنسجة التالفة بواسطة ممرضين معتمدين.",
+      en: "Bedsore and pressure ulcer dressing care in Marrakech. Specialized dressing changes and sterile wound care by qualified nurses.",
+      fr: "Soins et pansements des escarres à domicile à Marrakech. Pansements spécialisés et soins stériles par nos infirmiers qualifiés.",
+      ar: "علاج متخصص لقرح الفراش بالمنزل في مراكش. تنظيف القرح وتغيير الضمادات المعقمة بواسطة ممرضين مؤهلين.",
     },
     keywords: {
       en: [
@@ -2438,21 +3326,21 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     highlights: {
       en: [
         "Aseptic cleaning and sterile dressing changes",
-        "Use of advanced moisture-balanced cicatrisation dressings",
+        "Use of advanced moisture-balanced wound dressings",
         "Pressure relief strategies (position changes, padding, floatation cushions)",
-        "Frequent updates and cooperation with the patient's physician",
+        "Written summary every week for the family and the doctor",
       ],
       fr: [
         "Nettoyage stérile et changement de pansements stériles",
-        "Application de pansements cicatrisants de dernière génération",
+        "Application de pansements adaptés au stade de la plaie",
         "Mise en décharge complète de la zone lésée (talons, sacrum)",
-        "Rapport régulier d'évolution et adaptation du protocole avec le médecin",
+        "Synthèse écrite chaque semaine pour la famille et le médecin",
       ],
       ar: [
         "تنظيف معقم وتغيير الضمادات المعقمة",
-        "استخدام ضمادات متقدمة تحافظ على رطوبة الجرح وتسرع بناء الجلد",
+        "استخدام ضمادات متقدمة تحافظ على رطوبة الجرح",
         "تخفيف الضغط الكامل عن المنطقة المصابة (العجز، الكعبين) بالوسائد",
-        "متابعة دورية وإطلاع الطبيب المعالج على مدى تحسن القرحة",
+        "ملخص مكتوب كل أسبوع للعائلة وللطبيب",
       ],
     },
     faqs: {

@@ -1,9 +1,3 @@
-interface PriceFrom {
-  day?: number;
-  week?: number;
-  month?: number;
-}
-
 export interface Lang {
   en: string;
   fr: string;
@@ -20,25 +14,6 @@ export interface LocalizedArray {
   ar: string[];
 }
 
-export interface ServiceItem {
-  id: string;
-  name: Lang;
-}
-
-export interface NursingService {
-  id: string;
-  name: Lang;
-  description: Lang;
-  priceFrom: PriceFrom;
-  included: string[];
-  notIncluded: string[];
-}
-
-export interface NursingServiceFinale extends Omit<NursingService, "name" | "description"> {
-  name: string;
-  description: string;
-}
-
 /** Stable ids for the clinical procedures in `prestationsInfirmieres`. */
 export type ProcedureId =
   | "standard-nursing-visit"
@@ -50,24 +25,11 @@ export type ProcedureId =
   | "iv-infusion"
   | "stitch-removal"
   | "glucose-insulin"
-  | "home-vaccination"
   | "cardio-monitoring";
 
 /**
- * Monthly care plans. Attached to services by id, so a service's
- * "monthly plan available" state is derived from its packs rather than kept
- * as a separate boolean that can drift.
+ * Legacy plan ids still referenced by the service catalog data. The plan
+ * pricing concept was removed from the site; the ids are kept only so the
+ * data file keeps its shape.
  */
 export type PackId = "essential" | "suivi" | "intensif" | "vip";
-
-export interface Pack {
-  id: PackId;
-  /** "Suivi" and "Intensif" are product names; Arabic uses its own. */
-  name: LocalizedText;
-  tagline: LocalizedText;
-  /** Per month, in Moroccan dirhams. */
-  priceMad: number;
-  visitsPerMonth: number;
-  features: LocalizedArray;
-  featured?: boolean;
-}

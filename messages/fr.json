@@ -91,10 +91,10 @@
     "disclosure": "Les avis sont affichés tels que publiés sur Google, dans leur ordre d'affichage, et ne sont pas modifiés par nos soins."
   },
   "seo": {
-    "metaTitle": "Infirmière à domicile à Marrakech | Sanad Care",
-    "metaDescription": "Infirmière à domicile Marrakech disponible 24h/24 et 7j/7. soins infirmiers à domicile, suivi post-opératoire, prise en charge des seniors et assistance médicale pour touristes.",
-    "ogTitle": "infirmière à domicile marrakech | soins Professionnels 24h/24",
-    "ogDescription": "Infirmière à domicile Marrakech disponible 24h/24 et 7j/7. soins infirmiers à domicile, suivi post-opératoire, prise en charge des seniors et assistance médicale pour touristes.",
+    "metaTitle": "Soins infirmiers à domicile à Marrakech | Sanad Care",
+    "metaDescription": "Soins infirmiers à domicile à Marrakech, sur prescription : pansements, perfusions, prélèvements et suivi des personnes âgées. Synthèse écrite chaque semaine.",
+    "ogTitle": "Soins infirmiers à domicile à Marrakech | Sanad Care",
+    "ogDescription": "Des soins infirmiers à domicile, à l'hôtel ou au riad à Marrakech — sur prescription. Personnes âgées, post-opératoire et assistance aux touristes.",
     "ogImageAlt": "Services de soins infirmiers à Domicile Sanad Care à Marrakech"
   },
   "common": {
@@ -127,7 +127,9 @@
     "patient": "Patient",
     "tourism": "Tourisme Médical",
     "document": "Formulaire médical",
-    "contact": "Contact"
+    "contact": "Contact",
+    "iv": "Sanad Care IV",
+    "request": "Demander un tarif"
   },
   "document": {
     "brand": "Sanad Care",
@@ -193,8 +195,9 @@
     "sections": {
       "rentersTitle": "Navigation",
       "contactTitle": "Contactez-Nous",
-      "hotline": "Ligne d'Urgence",
-      "email": "Email"
+      "hotline": "Ligne d'assistance",
+      "email": "Email",
+      "formsTitle": "Demandes de soins"
     },
     "links": {
       "about": "À Propos de Nous",
@@ -202,9 +205,11 @@
       "faq": "FAQ"
     },
     "workingDays": "Tous les jours",
-    "copyright": "Sanad Care. Tous droits réservés.",
+    "copyright": "Sanad Care SARL AU. Tous droits réservés.",
     "developedBy": "Développé par",
-    "privacy": "Politique de confidentialité"
+    "privacy": "Politique de confidentialité",
+    "address": "N° 3, Immeuble Palmier 104, Lotissement Iguider 2, Rouidate, Marrakech",
+    "hours": "Notre équipe est joignable tous les jours, jour et nuit"
   },
   "header": {
     "openMenu": "Ouvrir la Barre de Menu",
@@ -219,32 +224,53 @@
   },
   "hero": {
     "title": "Des soins qui viennent à vous.",
-    "titleAccent": "Infirmiers diplômés à Marrakech, 24h/24.",
-    "subtitle": "Soins aux personnes âgées, récupération post-chirurgicale et tourisme médical — assurés à domicile par des infirmiers diplômés d'État.",
+    "titleAccent": "Des infirmiers qualifiés, partout à Marrakech.",
+    "subtitle": "Soins aux personnes âgées, récupération post-opératoire et accompagnement du tourisme médical — à domicile, par des infirmiers qualifiés.",
     "bookBtn": "Réserver un Infirmier",
     "browseBtn": "Nos Services",
     "sendUsMessage": "Demander des Soins",
     "callUsToday": "Appelez pour Assistance",
     "usersCount": "La confiance des familles à Marrakech",
-    "ranking": "Service de soins infirmiers à domicile N°1",
-    "timing": "Support de soins 24h/24 et 7j/7",
+    "ranking": "Soins infirmiers à domicile à Marrakech",
+    "timing": "Équipe joignable 24h/24",
     "careBased": "Soins basés sur vos besoins",
     "safe": "Sûr et sécurisé",
     "availability": "Infirmiers disponibles",
-    "availabilityMeta": "Visite à domicile en moins de 60 min",
-    "whatsappNote": "Répond en moins de 5 minutes",
-    "ratingLabel": "La confiance de plus de 3 000 familles à Marrakech",
-    "photoAlt": "Une infirmière Sanad Care accompagne une patiente âgée à domicile à Marrakech",
+    "availabilityMeta": "Visite en moins de 2 heures pour les urgences",
+    "whatsappNote": "Réponse sur WhatsApp en moins de 30 minutes",
+    "ratingLabel": "La confiance des familles à Marrakech",
+    "photoAlt": "L'équipe Sanad Care arrive au domicile d'une patiente à Marrakech",
     "stats": {
-      "availability": { "value": "24h/24", "label": "Disponibilité" },
-      "response": { "value": "60 min", "label": "Délai moyen" },
-      "coverage": { "value": "Marrakech", "label": "Zone d'intervention" },
-      "licensed": { "value": "100%", "label": "Infirmiers diplômés d'État" }
+      "availability": {
+        "value": "24h/24",
+        "label": "Disponibilité"
+      },
+      "response": {
+        "value": "Moins de 2 h",
+        "label": "Visites urgentes"
+      },
+      "coverage": {
+        "value": "Marrakech",
+        "label": "Zone d'intervention"
+      },
+      "licensed": {
+        "value": "Qualifiés",
+        "label": "Infirmiers"
+      }
     },
     "cards": {
-      "response": { "title": "Visite en moins de 60 min", "meta": "Partout à Marrakech" },
-      "nurse": { "title": "Le même infirmier si possible", "meta": "Briefé sur votre dossier" },
-      "report": { "title": "Compte rendu WhatsApp", "meta": "Après chaque visite" }
+      "response": {
+        "title": "Visite urgente en moins de 2 heures",
+        "meta": "Partout à Marrakech"
+      },
+      "nurse": {
+        "title": "Le même infirmier si possible",
+        "meta": "Informé de votre dossier"
+      },
+      "report": {
+        "title": "Synthèse écrite chaque semaine",
+        "meta": "Pour la famille et le médecin"
+      }
     },
     "ticker": {
       "label": "Nos services de soins",
@@ -263,10 +289,10 @@
   "services": {
     "seo": {
       "title": "Services de soins infirmiers à domicile à Marrakech | Sanad Care",
-      "description": "Découvrez 26 services de soins infirmiers à domicile à Marrakech : soins aux personnes âgées, récupération post-opératoire, perfusions, pansements, injections, kinésithérapie et plus."
+      "description": "Découvrez nos services de soins infirmiers à domicile à Marrakech : personnes âgées, récupération post-opératoire, perfusions, pansements, injections, prises de sang et plus — sur prescription."
     },
-    "heading": "Nos services infirmiers professionnels",
-    "subheading": "Soins complets adaptés à vos besoins",
+    "heading": "Nos services à domicile, à Marrakech",
+    "subheading": "Des soins infirmiers à domicile, sur prescription",
     "detail": {
       "category": {
         "pillar": "Service pilier",
@@ -278,9 +304,9 @@
         "services": "Services"
       },
       "facts": {
-        "response": "Visite à domicile en moins de 60 min",
-        "availability": "Disponibles 24h/24, 7j/7",
-        "nurses": "Infirmiers diplômés d'État (IDE)",
+        "response": "Visite en moins de 2 heures pour les demandes urgentes",
+        "availability": "Équipe joignable 24h/24",
+        "nurses": "Infirmiers qualifiés",
         "languages": "Darija · Français · Anglais"
       },
       "highlights": {
@@ -290,20 +316,11 @@
       "included": {
         "title": "Ce qui est inclus",
         "includesLabel": "Compris",
-        "currency": "MAD",
         "excludesLabel": "Non compris"
       },
       "quote": {
-        "title": "Tarif sur évaluation",
-        "body": "Ce soin s'organise à l'heure : le tarif dépend de la durée de la présence et du rythme des visites. Décrivez-nous la situation et nous vous confirmons un tarif écrit avant la première visite, sans engagement."
-      },
-      "packs": {
-        "title": "Formules mensuelles",
-        "perMonth": "par mois",
-        "visitsPerMonth": "{count} visites / mois",
-        "featured": "Le plus choisi",
-        "note": "Les formules mensuelles sont disponibles pour ce soin. Les visites à l'unité restent possibles.",
-        "empty": "Renseignez-vous sur les visites régulières."
+        "title": "Tarif confirmé par écrit",
+        "body": "Ce soin s'organise à l'heure : le tarif dépend de la durée de la présence et du rythme des visites. Décrivez-nous la situation et nous vous confirmons le tarif par écrit avant la première visite, sans engagement."
       },
       "process": {
         "title": "Ce qui se passe après votre contact",
@@ -312,22 +329,22 @@
           "Un conseiller vous pose quelques questions sur le patient, l'adresse et l'ordonnance.",
           "Nous confirmons le tarif, l'infirmier et l'heure d'arrivée avant la visite.",
           "L'infirmier arrive avec le matériel, présente sa carte professionnelle, vérifie l'ordonnance, puis réalise les soins.",
-          "Vous recevez un compte rendu WhatsApp après la visite et le plan de la suivante."
+          "En suivi régulier, vous recevez une synthèse écrite chaque semaine pour la famille et le médecin."
         ]
       },
       "nurse": {
         "title": "Qui intervient à votre domicile",
-        "intro": "Chaque visite est assurée par un infirmier diplômé d'État (IDE), inscrit auprès de l'État marocain.",
-        "id": "L'infirmier présente sa carte professionnelle à son arrivée.",
-        "sameNurse": "Nous confions si possible le même infirmier ; son remplaçant est briefé sur le dossier.",
-        "oversight": "Un infirmier référent supervise le plan de soins.",
+        "intro": "Chaque visite est assurée par un infirmier qualifié.",
+        "id": "L'infirmier présente sa carte Sanad Care à son arrivée.",
+        "sameNurse": "Nous confions si possible le même infirmier ; son remplaçant est informé du dossier du patient.",
+        "oversight": "Un infirmier coordinateur suit le plan de soins de chaque patient.",
         "choose": "Vous pouvez demander un infirmier avec qui vous êtes à l'aise.",
         "change": "Vous pouvez demander à changer d'infirmier à tout moment.",
         "report": "Vous pouvez nous signaler un infirmier directement."
       },
       "coverage": {
         "title": "Zone d'intervention et délai",
-        "body": "Tous les quartiers de Marrakech, 24h/24.",
+        "body": "Tous les quartiers de Marrakech, jour et nuit.",
         "travel": "Les visites hors de la ville peuvent inclure un petit supplément de déplacement, confirmé avant la réservation.",
         "night": "Les visites de nuit et du week-end incluent un supplément, confirmé avant la réservation."
       },
@@ -344,10 +361,10 @@
       },
       "payment": {
         "title": "Paiement et justificatifs",
-        "methods": "Paiement en espèces, par chèque ou par virement. Le paiement en ligne n'est pas encore disponible.",
+        "methods": "Paiement en espèces ou par virement bancaire uniquement, avec une facture détaillée pour chaque visite.",
         "invoice": "Nous délivrons une facture détaillée pour chaque visite.",
         "insurance": "Nous ne sommes affiliés ni à l'AMO, ni à la CNSS, ni à aucune assurance, et ne pouvons pas confirmer un remboursement. Celui-ci dépend de votre couverture.",
-        "cancellation": "Aucun frais d'annulation — prévenez-nous simplement le plus tôt possible afin de libérer le créneau."
+        "cancellation": "L'annulation est gratuite si vous nous prévenez avant l'arrivée de l'infirmier ; après son arrivée, des frais de déplacement s'appliquent."
       },
       "faq": {
         "title": "Questions fréquentes",
@@ -358,11 +375,11 @@
           },
           {
             "q": "Combien cela coûte-t-il ?",
-            "a": "Nous confirmons un tarif écrit avant la première visite, quel que soit le soin. Les formules mensuelles commencent à 1 490 MAD par mois."
+            "a": "Le tarif vous est confirmé par écrit avant la première visite."
           },
           {
-            "q": "Peut-on payer par carte ?",
-            "a": "Pas encore. Nous acceptons les espèces, le chèque ou le virement, et délivrons une facture détaillée."
+            "q": "Comment puis-je payer ?",
+            "a": "En espèces ou par virement bancaire, avec une facture détaillée pour chaque visite."
           },
           {
             "q": "Quelles zones couvrez-vous ?",
@@ -379,45 +396,42 @@
       },
       "contact": {
         "title": "Réserver ce soin",
-        "body": "Un conseiller répond 24h/24 — sans formulaire, sans engagement. Décrivez la situation du patient et nous confirmons le tarif et l'heure d'arrivée.",
+        "body": "Un conseiller répond jour et nuit — sans formulaire, sans engagement. Décrivez la situation du patient et nous confirmons le tarif et l'heure d'arrivée.",
         "whatsappPrefill": "Bonjour Sanad Care, je souhaite des informations sur :",
-      "advisor": "Un conseiller répond 24h/24",
+        "advisor": "Un conseiller répond",
         "whatsapp": "Discuter sur WhatsApp",
-        "call": "Appeler 24h/24",
-        "hours": "7j/7 - 24h/24"
+        "call": "Appeler",
+        "hours": "Équipe joignable 24h/24",
+        "request": "Obtenir le tarif"
       },
       "nav": {
         "onThisPage": "Sur cette page",
         "included": "Soins et tarifs",
-        "plans": "Formules mensuelles",
         "process": "Déroulement",
         "safety": "Sécurité",
-      "nurse": "Votre infirmier",
+        "nurse": "Votre infirmier",
         "faq": "FAQ",
-        "contact": "Contact"
+        "contact": "Contact",
+        "areas": "Zones desservies"
+      },
+      "areas": {
+        "title": "Zones desservies à Marrakech",
+        "intro": "Nous assurons {service} partout à Marrakech — à domicile, à l'hôtel, au riad ou à la villa — notamment :",
+        "note": "Cette liste n'est pas exhaustive : nous intervenons dans tous les quartiers de Marrakech."
       }
     },
     "page": {
       "seeAll": "Voir tous nos services",
-      "badge": "Forfaits premium de soins a domicile",
+      "badge": "Soins infirmiers à domicile à Marrakech",
       "trustIndicators": [
-        "Infirmiers diplomes",
-        "Disponibles 24h/24",
+        "Infirmiers qualifiés",
+        "Équipe joignable 24h/24",
         "Visites a domicile a Marrakech"
       ],
-      "priceNote": "Le prix du service n'est pas fixe, il depend du temps que nous passerons avec vous.",
-      "pricing": {
-        "startingFrom": "A partir de",
-        "currency": "MAD"
-      },
-      "additional": {
-        "badge": "Frais supplémentaires",
-        "description": "Les frais supplémentaires dépendent du délai d'intervention d'urgence, des visites nocturnes, de la distance de déplacement de plus de 5 km et des tâches administratives telles que les rapports médicaux détaillés. Tous les prix sont en dirhams marocains (MAD)."
-      },
       "programs": {
-        "badge": "Programmes de soins",
-        "title": "Nos Programmes de soins Spécialisés",
-        "description": "Des solutions de suivi clinique et d'accompagnement à domicile conçues pour la convalescence et le confort à Marrakech.",
+        "badge": "Nos services",
+        "title": "Nos services de soins à domicile",
+        "description": "Nous exécutons la prescription de votre médecin à domicile — visite unique ou suivi régulier.",
         "button": "Découvrir le programme"
       },
       "card": {
@@ -426,15 +440,15 @@
         "subscriptionChip": "Formule mensuelle"
       },
       "proof": {
-        "nurses": "Infirmiers diplômés d'État",
-        "availability": "Disponibilité 24h/24",
-        "response": "Visite à domicile en moins de 60 min"
+        "nurses": "Infirmiers qualifiés",
+        "availability": "Équipe joignable 24h/24",
+        "response": "Visite urgente en moins de 2 heures"
       },
-      "subscriptionNote": "Les services affichant « Formule mensuelle » peuvent aussi être organisés en formule mensuelle ; tous restent disponibles à la séance.",
+      "subscriptionNote": "Les visites se font à l'unité ; un suivi régulier est aussi possible. Le tarif est confirmé par écrit avant la première visite.",
       "conditions": {
-        "badge": "Accompagnement Pathologies",
-        "title": "Soutien et Suivi pour Conditions Médicales",
-        "description": "Une surveillance et des soins infirmiers adaptés aux personnes souffrant de maladies chroniques.",
+        "badge": "Situations que nous accompagnons",
+        "title": "Situations que nous accompagnons",
+        "description": "Nous ne traitons pas la maladie : c'est le rôle du médecin. Notre rôle est d'exécuter ce qu'il prescrit, de surveiller à domicile et de l'alerter au moindre changement.",
         "button": "Découvrir le programme"
       },
       "trust": {
@@ -442,7 +456,7 @@
         "subtitle": "Une experience de soins sure, reactive et tres humaine des la premiere visite.",
         "cards": [
           {
-            "title": "Infirmiers certifies",
+            "title": "Infirmiers qualifiés",
             "description": "Chaque visite est assuree par des professionnels formes aux protocoles de soins a domicile."
           },
           {
@@ -450,31 +464,31 @@
             "description": "Des circuits de coordination prioritaires pour reagir vite en cas d'evolution clinique."
           },
           {
-            "title": "Compte rendu famille inclus",
-            "description": "Les proches recoivent des nouvelles claires et un vrai suivi apres chaque intervention."
+            "title": "Synthèse hebdomadaire pour la famille",
+            "description": "La famille et le médecin reçoivent une synthèse écrite chaque semaine, avec une alerte immédiate en cas d'anomalie."
           }
         ]
       },
       "faq": {
-        "kicker": "Accompagnement au choix du forfait",
-        "title": "Questions frequentes avant de souscrire",
-        "subtitle": "Des reponses claires pour choisir le niveau d'accompagnement adapte a votre proche.",
+        "kicker": "Questions pratiques",
+        "title": "Les questions que les familles nous posent",
+        "subtitle": "Des réponses claires sur les visites, le tarif et le suivi.",
         "items": [
           {
-            "question": "Comment choisir le bon forfait pour mon proche ?",
-            "answer": "Le plus simple est de commencer par une consultation. Notre equipe evalue l'etat du patient, le rythme des soins et les attentes de la famille avant de recommander la meilleure formule."
+            "question": "Comment cela se passe si j'ai besoin d'un infirmier ?",
+            "answer": "Écrivez-nous sur WhatsApp ou appelez. Nous répondons en moins de 30 minutes, vérifions l'ordonnance avec vous et confirmons le rendez-vous et le tarif par écrit."
           },
           {
-            "question": "Peut-on changer de forfait si les besoins evoluent ?",
-            "answer": "Oui. Il est possible de passer d'Essential a Suivi ou Intensif si la recuperation devient plus complexe ou demande davantage de supervision."
+            "question": "Combien cela coûte-t-il ?",
+            "answer": "Le tarif vous est confirmé par écrit avant la première visite."
           },
           {
-            "question": "Les interventions urgentes sont-elles incluses ?",
-            "answer": "Chaque forfait inclut une coordination de soins, avec une prise en charge prioritaire plus forte dans les offres Suivi, Intensif et VIP."
+            "question": "Prenez-vous en charge les demandes urgentes ?",
+            "answer": "Pour les demandes urgentes à Marrakech, la visite a lieu en moins de 2 heures. Nous ne sommes pas un service d'urgence vitale : en cas de danger, appelez le 141."
           },
           {
-            "question": "La famille recoit-elle des nouvelles apres les visites ?",
-            "answer": "Oui. Des notes de suivi sont prevues dans toutes les offres, avec un reporting plus detaille des le forfait Suivi."
+            "question": "Qui reçoit les nouvelles du patient ?",
+            "answer": "En suivi régulier, la famille et le médecin reçoivent une synthèse écrite chaque semaine, avec une alerte immédiate en cas d'anomalie. Il n'y a pas de compte rendu après une visite unique."
           }
         ]
       }
@@ -483,10 +497,10 @@
   "whyUs": {
     "seo": {
       "title": "Soins infirmiers à Domicile de confiance à Marrakech | Sanad Care",
-      "description": "Soins infirmiers à domicile de qualité à Marrakech. Infirmiers diplômés d'État, disponibles 24h/24, dans le respect des prescriptions et avec bienveillance.",
+      "description": "Des soins infirmiers à domicile à Marrakech par des infirmiers qualifiés : personnes âgées, post-opératoire, maladies chroniques. Synthèse écrite chaque semaine pour la famille et le médecin.",
       "keywords": [
         "Soins infirmiers à domicile Marrakech",
-        "Infirmiers diplômés Maroc",
+        "Infirmiers qualifiés Marrakech",
         "Soins médicaux à domicile",
         "Avis Sanad Care",
         "Agence de soins infirmiers Marrakech"
@@ -495,19 +509,19 @@
     },
     "badge": "Pourquoi Choisir Sanad Care",
     "heading": "Soins Médicaux de confiance à Marrakech",
-    "description": "Nous combinons l'expertise médicale avec une compassion authentique. Notre équipe d'infirmiers diplômés représente le plus haut standard de soins de santé à domicile à Marrakech.",
+    "description": "Nous allions expertise médicale et bienveillance. Notre équipe d'infirmiers qualifiés assure des soins à domicile à Marrakech.",
     "features": {
       "competence": {
         "title": "Équipe Infirmière Qualifiée",
-        "description": "Tous nos infirmiers sont des professionnels accrédités par l'État, avec une solide expérience en soins critiques et à domicile."
+        "description": "Tous nos infirmiers sont des professionnels qualifiés, expérimentés en soins cliniques et à domicile."
       },
       "availability": {
-        "title": "Disponibilité 24h/24 et 7j/7",
-        "description": "Nous sommes disponibles en permanence pour les urgences, les gardes de nuit et les soins du week-end."
+        "title": "Équipe joignable 24h/24",
+        "description": "Nous sommes disponibles pour les urgences, les gardes de nuit et les soins du week-end."
       },
       "trust": {
-        "title": "Vérifié et Sécurisé",
-        "description": "Vérifications rigoureuses des antécédents pour votre sécurité et votre tranquillité d'esprit."
+        "title": "Des soins sûrs et respectueux",
+        "description": "Des soins dans le respect du domicile et de l'intimité du patient."
       },
       "multilingual": {
         "title": "Personnel Anglophone",
@@ -538,39 +552,43 @@
       "details": {
         "h2": "Petits Détails. Grand Impact.",
         "subtitle": "Comment la vraie guérison se produit",
-      "description": "Nous avons découvert que la récupération s'améliore quand les petits éléments fonctionnent ensemble : Individuellement petits. Ensemble, puissants.",
-      "items": [
-        {
-          "title": "Organisation des médicaments",
-          "description": "Veiller à la prise des médicaments à l'heure, au bon dosage, en respectant pleinement les prescriptions médicales."
-        },
-        {
-          "title": "Qualité nutritionnelle",
-          "description": "Suivre et soutenir une alimentation équilibrée adaptée à l'état de santé et aux besoins médicaux du patient."
-        },
-        {
-          "title": "Surveillance des signes vitaux",
-          "description": "Mesure et suivi réguliers des signes vitaux pour détecter les changements précoces et prévenir les complications."
-        },
-        {
-          "title": "Soutien psychologique",
-          "description": "Apporter une réassurance émotionnelle, réduire l'anxiété et soutenir le bien-être mental du patient."
-        },
-        {
-          "title": "Communication claire et respectueuse",
-          "description": "Maintenir une communication transparente et respectueuse avec les patients et les familles à chaque étape des soins."
-        },
-        {
-          "title": "Se sentir en sécurité à la maison",
-          "description": "Créer un environnement sûr et supervisé qui favorise le confort, la confiance et la tranquillité d'esprit."
-        }
-      ]
+        "description": "Nous avons découvert que la récupération s'améliore quand les petits éléments fonctionnent ensemble : Individuellement petits. Ensemble, puissants.",
+        "items": [
+          {
+            "title": "Organisation des médicaments",
+            "description": "Veiller à la prise des médicaments à l'heure, au bon dosage, en respectant pleinement les prescriptions médicales."
+          },
+          {
+            "title": "Qualité nutritionnelle",
+            "description": "Suivre et soutenir une alimentation équilibrée adaptée à l'état de santé et aux besoins médicaux du patient."
+          },
+          {
+            "title": "Surveillance des signes vitaux",
+            "description": "Mesure et suivi réguliers des signes vitaux pour détecter les changements précoces et prévenir les complications."
+          },
+          {
+            "title": "Soutien psychologique",
+            "description": "Apporter une réassurance émotionnelle, réduire l'anxiété et soutenir le bien-être mental du patient."
+          },
+          {
+            "title": "Communication claire et respectueuse",
+            "description": "Maintenir une communication transparente et respectueuse avec les patients et les familles à chaque étape des soins."
+          },
+          {
+            "title": "Se sentir en sécurité à la maison",
+            "description": "Créer un environnement sûr et supervisé qui favorise le confort, la confiance et la tranquillité d'esprit."
+          }
+        ]
       },
       "global": {
         "h2": "Apprendre des meilleures pratiques mondiales",
         "subtitle": "Les soins à Domicile Sont un Système, Pas de l'Improvisation",
         "description": "Les modèles de santé internationaux prouvent une chose : les soins infirmiers à domicile fonctionnent quand ils sont structurés. Pour les patients chroniques et les personnes âgées, les résultats s'améliorent seulement si les soins sont systématiques, surveillés et mesurables. Les soins sans structure ne sont que des efforts. Les soins avec structure deviennent un impact.",
-        "list": ["Systématique", "Surveillé", "Mesurable"]
+        "list": [
+          "Systématique",
+          "Surveillé",
+          "Mesurable"
+        ]
       },
       "measurement": {
         "h2": "Transformer les soins en un Processus Mesurable",
@@ -578,11 +596,11 @@
         "description": "Nous avons appliqué cette approche dans la vie réelle. Rien n'a été laissé au hasard.",
         "list": [
           "Plan de soins personnalisé dirigé par un infirmier dédié",
-          "Suivi quotidien des signes vitaux avec analyse des tendances",
+          "Suivi régulier des signes vitaux avec analyse des tendances",
           "Réconciliation des médicaments et vérification de l'observance",
           "Détection précoce des signes d'alerte et des changements cliniques",
           "Appels vidéo infirmiers immédiats lors de situations urgentes",
-          "Guidance en temps réel aux familles pour prévenir la détérioration",
+          "Accompagnement des familles entre les visites",
           "Mises à jour structurées infirmier-famille avec explications claires",
           "Surveillance des capacités fonctionnelles et de la mobilité",
           "Évaluation de l'état mental et émotionnel",
@@ -616,7 +634,7 @@
   "tourism": {
     "seo": {
       "title": "Assistance médicale aux touristes à Marrakech | Sanad Care",
-      "description": "Un problème de santé à Marrakech ? Recevez une assistance médicale rapide dans votre hôtel ou riad. infirmiers anglophones et coordination médicale pour blessures, maladies ou suivi postopératoire.",
+      "description": "Un problème de santé à Marrakech ? Recevez des soins infirmiers à votre hôtel ou riad : pansements, injections, perfusions sur prescription et suivi post-opératoire. En français, anglais et arabe.",
       "keywords": [
         "Médecin pour touristes Marrakech",
         "Aide médicale hôtel Marrakech",
@@ -628,10 +646,10 @@
     },
     "heading": "Soins Médicaux Internationaux à Marrakech",
     "subheading": "Votre Partenaire Médical de Confiance au Maroc. Pour les Voyageurs et les Touristes Médicaux.",
-    "description": "Que vous soyez déjà à Marrakech et ayez besoin de soins urgents à votre hôtel, ou que vous planifiiez un voyage médical depuis l'étranger, notre équipe est là pour vous. Nous offrons les mêmes standards de qualité que chez vous, à une fraction du prix. Notre équipe multilingue (anglais, français, arabe) veille à ce que vous soyez compris et pris en charge à chaque étape.",
+    "description": "Que vous soyez déjà à Marrakech et ayez besoin de soins à votre hôtel, ou que vous prépariez un séjour médical depuis l'étranger, notre équipe est là pour vous. Notre équipe multilingue (anglais, français, arabe) veille à ce que vous soyez compris et accompagné à chaque étape.",
     "cta": "Obtenez de l'Aide à Votre Hôtel",
-    "badge": "Infirmiers diplômés, 5+ ans d'expérience",
-    "imageAlt": "Infirmière Sanadcare prodiguant des soins infirmiers à domicile à Marrakech",
+    "badge": "Infirmiers qualifiés",
+    "imageAlt": "Un infirmier de Sanad Care dispense des soins infirmiers à domicile à un touriste séjournant à l'hôtel ou en riad à Marrakech",
     "features": {
       "urgentTravelers": {
         "title": "Pour les Voyageurs en Urgence",
@@ -639,24 +657,24 @@
       },
       "medicalTravelers": {
         "title": "Pour les Touristes Médicaux",
-        "description": "Interventions planifiées, forfaits de convalescence et coordination complète avant même de réserver votre vol."
+        "description": "Des soins infirmiers planifiés et un suivi de convalescence avant même de réserver votre vol."
       },
       "multilingual": {
-        "title": "100 % Multilingue",
-        "description": "Des soignants parlant couramment anglais, français et arabe. Aucun malentendu dans votre prise en charge."
+        "title": "Équipe multilingue",
+        "description": "Des soignants qui parlent couramment anglais, français et arabe."
       },
       "value": {
-        "title": "Valeur Exceptionnelle",
-        "description": "Une qualité médicale aux standards occidentaux à prix marocains. Économisez jusqu'à 60 % sur les interventions."
+        "title": "Tarifs clairs",
+        "description": "Le tarif vous est confirmé par écrit avant la première visite."
       },
       "localExpertise": {
         "title": "Expertise Locale",
-        "description": "Nous connaissons Marrakech. Nous gérons la logistique, pour que vous puissiez vous concentrer sur votre guérison."
+        "description": "Nous connaissons Marrakech. Nous gérons la logistique, pour que vous puissiez vous concentrer sur votre rétablissement."
       }
     },
     "page": {
       "hero": {
-        "title": "Tourisme Médical Marrakech | Récupération Sûre et Confortable",
+        "title": "Tourisme médical à Marrakech : récupération sûre et confortable",
         "subtitle": "Vous êtes venu à Marrakech pour un traitement. Nous nous assurerons que votre récupération soit sûre, confortable et sans stress.",
         "cta": "Obtenez du Soutien Maintenant"
       },
@@ -670,15 +688,15 @@
           },
           "comfort": {
             "title": "Confort de Votre Séjour",
-            "description": "Évitez les séjours hospitaliers prolongés. Récupérez dans le luxe et l'intimité de votre hôtel, riad ou villa."
+            "description": "Récupérez dans le confort et l'intimité de votre hôtel, riad ou villa."
           },
           "followUp": {
             "title": "Suivi Professionnel",
-            "description": "Nous comblons le fossé entre la sortie de l'hôpital et votre retour chez vous avec une surveillance professionnelle."
+            "description": "Nous accompagnons la transition entre la sortie de l'hôpital et votre retour chez vous, avec un suivi infirmier professionnel."
           },
           "peaceOfMind": {
             "title": "Tranquillité d'Esprit pour la Famille",
-            "description": "Votre famille restée chez vous reçoit des mises à jour régulières et sait que vous êtes entre des mains sûres et professionnelles."
+            "description": "Votre famille reçoit une synthèse écrite chaque semaine et sait que vous êtes entre des mains professionnelles."
           }
         }
       },
@@ -692,11 +710,11 @@
           },
           "medication": {
             "title": "Médicaments et Thérapie IV",
-            "description": "Administration professionnelle des médicaments prescrits, injections et perfusions intraveineuses adaptées aux environnements hôteliers."
+            "description": "Administration des médicaments prescrits, injections et perfusions, sur prescription, adaptée à l'hôtel."
           },
           "assistance": {
-            "title": "Assistance Infirmière 24h/24 et 7j/7",
-            "description": "Support en permanence pour ceux nécessitant une surveillance constante ou de l'aide pour les activités quotidiennes."
+            "title": "Assistance infirmière à votre hôtel",
+            "description": "Aide pour les pansements, injections, perfusions et activités quotidiennes pendant votre séjour."
           },
           "equipment": {
             "title": "Équipement Médical",
@@ -708,14 +726,19 @@
           },
           "chronic": {
             "title": "Gestion des Maladies Chroniques",
-            "description": "Support de dialyse, gestion du diabète et soins de routine pendant que vous profitez de vos vacances."
+            "description": "Gestion du diabète et soins infirmiers de routine pendant votre séjour."
           }
         }
       },
       "locations": {
         "title": "Où Nous Fournissons des Soins",
         "description": "Nous venons à vous, où que vous séjourniez à Marrakech.",
-        "places": ["Hôtels et Resorts", "Riads Privés", "Villas et Airbnbs", "Résidences Privées"]
+        "places": [
+          "Hôtels et Resorts",
+          "Riads Privés",
+          "Villas et Airbnbs",
+          "Résidences Privées"
+        ]
       },
       "journey": {
         "title": "Votre Parcours de Soins",
@@ -735,7 +758,7 @@
           },
           {
             "title": "Les soins Commencent",
-            "description": "Le service commence le même jour ou selon le programme à votre emplacement."
+            "description": "Les soins commencent selon le programme convenu, à votre adresse."
           },
           {
             "title": "Coordination",
@@ -746,22 +769,22 @@
       "trust": {
         "title": "Pourquoi les Touristes Médicaux Nous Font confiance",
         "signals": [
-          "Infirmiers Agréés et Formés",
+          "Infirmiers qualifiés et formés",
           "Expérience avec les Patients Internationaux",
           "Personnel Multilingue (Anglais, Français, Arabe)",
-          "Ligne de Support 24h/24 et 7j/7",
-          "Partenariats avec les meilleures Cliniques",
-          "Support de Coordination d'Assurance"
+          "Ligne d'assistance tous les jours",
+          "Des soins à votre hôtel, riad ou villa",
+          "Facture détaillée pour votre assureur"
         ]
       },
       "pricing": {
-        "title": "Tarification Transparente",
-        "description": "Les prix varient selon le type de soins, la durée et la complexité. Chaque service comprend les soins infirmiers de base plus les traitements spécifiques. Nous offrons des devis clairs sans frais cachés de vacances.",
-        "cta": "Obtenez un Devis Personnalisé"
+        "title": "Tarif clair",
+        "description": "Le tarif dépend des soins et du temps nécessaire ; il vous est confirmé par écrit avant la première visite.",
+        "cta": "Obtenir un tarif écrit"
       },
       "cta": {
         "title": "Nous Sommes Là pour Vous",
-        "description": "Nous savons que récupérer loin de chez soi peut sembler isolant. Nos infirmiers ne fournissent pas seulement des soins médicaux — ils apportent du confort, du support linguistique et de la tranquillité d'esprit. Nous faisons cela parce que nous aimons aider les gens à guérir.",
+        "description": "Nous savons que se remettre loin de chez soi peut être déstabilisant. Nos infirmiers apportent des soins, un accompagnement linguistique et de la sérénité.",
         "button": "Réservez Votre Consultation"
       }
     }
@@ -812,7 +835,7 @@
           },
           {
             "before": "Observance du traitement incertaine",
-            "after": "Retour quotidien de l'infirmier et suivi de conformité"
+            "after": "Retour de l'infirmier et suivi de conformité"
           },
           {
             "before": "Surcharge administrative",
@@ -900,12 +923,12 @@
         "title": "Pourquoi les Médecins Nous Font confiance",
         "subtitle": "Parce que votre réputation dépend des soins que reçoivent vos patients.",
         "list": [
-          "Infirmiers Marocains Agréés",
+          "Infirmiers qualifiés",
           "Protocoles de soins Dirigés par le Médecin",
           "Standards de Rapportage Clinique",
           "Communication Multilingue",
           "Sensibilité Culturelle et Religieuse",
-          "Disponibilité Infirmière 24h/24 et 7j/7",
+          "Disponibilité des infirmiers jour et nuit",
           "Déploiement Rapide des Patients",
           "Collaboration Transparente"
         ]
@@ -945,7 +968,7 @@
   "family": {
     "seo": {
       "title": "Aide à Domicile pour Personnes Âgées et Familles à Marrakech | Sanad Care",
-      "description": "Épuisé par le rôle d'aidant ? Sanad Care propose des soins infirmiers professionnels à domicile à Marrakech. Comptes rendus quotidiens et gestion des médicaments.",
+      "description": "Vous vous occupez d'un parent ? Sanad Care propose des soins infirmiers professionnels à domicile à Marrakech : gestion des médicaments, personnes âgées, et une synthèse écrite chaque semaine.",
       "keywords": [
         "Soins aux personnes âgées Marrakech",
         "Aide-soignant pour parents Maroc",
@@ -957,9 +980,9 @@
     },
     "heading": "Soins de Confiance pour les Familles à Marrakech",
     "subheading": "Soins Infirmiers à Domicile pour Vos Parents Âgés à Marrakech",
-    "description": "Que vous viviez à Marrakech ou à des milliers de kilomètres, vos parents méritent des soins sûrs et professionnels. Nos infirmiers diplômés assurent la prise en charge des personnes âgées, la gestion des médicaments et l'assistance quotidienne à domicile — avec des mises à jour régulières qui rassurent toute la famille, même depuis l'étranger.",
+    "description": "Que vous viviez à Marrakech ou à des milliers de kilomètres, vos parents méritent des soins sûrs et professionnels. Nos infirmiers qualifiés assurent la prise en charge des personnes âgées, la gestion des médicaments et l'assistance à domicile — avec une synthèse écrite chaque semaine qui rassure toute la famille, même depuis l'étranger.",
     "cta": "Découvrir les Soins pour Familles",
-    "badge": "Mises à jour quotidiennes pour la famille",
+    "badge": "Synthèse écrite chaque semaine pour la famille",
     "imageAlt": "Infirmière Sanadcare prodiguant des soins à domicile à une personne âgée entourée de sa famille à Marrakech",
     "page": {
       "section1": {
@@ -979,7 +1002,7 @@
         "list": [
           {
             "before": "Nuits blanches à vous demander s'ils vont bien",
-            "after": "Mises à jour quotidiennes et surveillance professionnelle 24h/24"
+            "after": "Synthèse écrite chaque semaine et suivi professionnel"
           },
           {
             "before": "Jongler entre travail, vie et soins",
@@ -987,7 +1010,7 @@
           },
           {
             "before": "Peur de prendre de mauvaises décisions médicales",
-            "after": "Infirmiers agréés gérant correctement les soins cliniques"
+            "after": "Des infirmiers qualifiés assurant correctement les soins cliniques"
           },
           {
             "before": "Les regarder résister à aller à l'hôpital",
@@ -1022,7 +1045,7 @@
             "title": "Support de Vie Quotidienne",
             "items": [
               "Assistance à l'hygiène personnelle",
-              "Support de mobilité et prévention des chutes",
+              "Soutien à la mobilité pour réduire le risque de chute",
               "Supervision des repas et surveillance nutritionnelle",
               "Compagnie et présence émotionnelle",
               "Stimulation cognitive pour les personnes âgées"
@@ -1088,11 +1111,11 @@
         "title": "Pourquoi les Familles de Marrakech Nous Font confiance",
         "subtitle": "Parce que votre proche mérite rien de moins que le meilleur.",
         "list": [
-          "Infirmiers Marocains Agréés et Vérifiés",
+          "Infirmiers marocains qualifiés",
           "Respect Profond des Valeurs Culturelles et Religieuses",
           "Communication en Darija, Français et Anglais",
           "Soins Adaptés aux Dynamiques Familiales",
-          "Disponibilité d'Urgence 24h/24 et 7j/7",
+          "Disponibilité d'urgence jour et nuit",
           "Transparence Totale — Pas de Surprises",
           "Soins Personnalisés, Pas Standardisés",
           "Fait confiance par les Familles de Marrakech"
@@ -1111,18 +1134,17 @@
         "cta": "Commencez Leur Parcours de soins Aujourd'hui"
       }
     },
-
     "features": {
       "licensedNurses": {
-        "title": "Infirmiers Diplômés et Vérifiés",
-        "description": "Chaque infirmier est diplômé d'État, vérifié et formé aux soins à domicile des personnes âgées."
+        "title": "Infirmiers qualifiés et sélectionnés",
+        "description": "Chaque infirmier est qualifié et formé aux soins à domicile des personnes âgées."
       },
       "familyUpdates": {
-        "title": "Mises à Jour Régulières",
-        "description": "Notes de soins quotidiennes et rapports clairs, où que vous soyez dans le monde."
+        "title": "Une synthèse écrite chaque semaine",
+        "description": "Une synthèse écrite claire chaque semaine, où que vous soyez dans le monde."
       },
       "emergencyAvailability": {
-        "title": "Disponibilité d'Urgence 24h/24",
+        "title": "Disponibilité jour et nuit",
         "description": "Des infirmiers disponibles jour et nuit, avec une procédure claire en cas de changement."
       },
       "culturalRespect": {
@@ -1148,9 +1170,9 @@
     },
     "heading": "Votre Sécurité Avant Tout",
     "subheading": "Soins Infirmiers à Domicile Sûrs et Centrés sur le Patient à Marrakech",
-    "description": "Chaque patient mérite des soins sûrs, discrets et dignes. Nos infirmiers diplômés appliquent des protocoles d'hygiène stricts et construisent un plan de soins personnalisé autour de votre santé, de votre confort et de votre domicile — pour que vous puissiez vous concentrer sur votre rétablissement.",
+    "description": "Chaque patient mérite des soins sûrs, discrets et dignes. Nos infirmiers qualifiés appliquent des protocoles d'hygiène stricts et construisent un plan de soins personnalisé autour de votre santé, de votre confort et de votre domicile — pour que vous puissiez vous concentrer sur votre rétablissement.",
     "cta": "Découvrir les Soins aux Patients",
-    "badge": "Plan de soins personnalisé, revu chaque jour",
+    "badge": "Plan de soins personnalisé, revu avec le médecin",
     "imageAlt": "Infirmière Sanadcare appliquant le protocole d'hygiène pour des soins à domicile centrés sur le patient à Marrakech",
     "page": {
       "struggle": {
@@ -1230,7 +1252,7 @@
           "peace": {
             "title": "Pour Votre Tranquillité d'Esprit",
             "items": [
-              "Disponibilité 24h/24 et 7j/7",
+              "Disponibilité jour et nuit",
               "Coordination avec le médecin",
               "Installation d'équipement médical",
               "Support d'urgence"
@@ -1289,10 +1311,10 @@
         "title": "Pourquoi Vous Pouvez Nous Faire confiance",
         "signals": [
           "Nous Vous Voyons Comme une Personne",
-          "Infirmiers Agréés et Formés",
+          "Infirmiers qualifiés et formés",
           "Nous Respectons Votre Dignité",
           "Nous Parlons Votre Langue",
-          "Ligne de Support 24h/24 et 7j/7",
+          "Ligne d'assistance tous les jours",
           "Nous Vous Traitons Comme de la Famille"
         ]
       },
@@ -1329,7 +1351,7 @@
         "description": "Nous suivons les instructions de votre médecin et partageons des mises à jour claires avec votre équipe de soins."
       },
       "emergencySupport": {
-        "title": "Support d'Urgence 24h/24",
+        "title": "Joignables jour et nuit",
         "description": "En cas de changement, un infirmier est à un appel — jour et nuit."
       }
     }
@@ -1372,12 +1394,12 @@
   },
   "contact": {
     "seo": {
-      "title": "Contactez Sanad Care | Soins infirmiers 24/7 à Marrakech",
-      "description": "Contactez Sanad Care pour des soins infirmiers à domicile 24/7 à Marrakech. Appelez, écrivez sur WhatsApp ou envoyez un message — nous répondons rapidement."
+      "title": "Contactez Sanad Care | Soins infirmiers à domicile à Marrakech",
+      "description": "Contactez Sanad Care pour des soins infirmiers à domicile à Marrakech. Appelez, écrivez sur WhatsApp ou envoyez un message — nous répondons en français, en anglais ou en arabe."
     },
     "title": "Contactez-Nous",
-    "intro": "Besoin de soins infirmiers ? Contactez-nous aujourd'hui.",
-    "phoneLabel": "Ligne d'Urgence 24h/24 et 7j/7",
+    "intro": "Besoin de soins infirmiers ? Écrivez-nous.",
+    "phoneLabel": "Ligne d'assistance",
     "emailLabel": "Envoyez-Nous un Email",
     "socialLabel": "Réseaux Sociaux",
     "addressLabel": "Adresse",
@@ -1418,7 +1440,7 @@
       "items": [
         {
           "title": "Suivi du diabète",
-          "description": "Contrôle de la glycémie, aide à l'insuline, rappels de médicaments et soins infirmiers quotidiens pour les patients diabétiques à Marrakech."
+          "description": "Contrôle de la glycémie, aide à l'insuline, rappels de médicaments et visites infirmières régulières pour les patients diabétiques à Marrakech."
         },
         {
           "title": "Récupération après chirurgie",
@@ -1426,7 +1448,7 @@
         },
         {
           "title": "Soins aux personnes âgées",
-          "description": "Aide à domicile pour seniors à Marrakech avec suivi des médicaments, hygiène, mobilité et surveillance quotidienne."
+          "description": "Aide à domicile pour seniors à Marrakech : suivi des médicaments, hygiène, mobilité et surveillance régulière."
         },
         {
           "title": "Accompagnement après AVC",
@@ -1457,7 +1479,7 @@
     "howItWorks": {
       "eyebrow": "Processus simple",
       "title": "Comment réserver un infirmier à domicile à Marrakech",
-      "description": "Obtenir des soins infirmiers professionnels à domicile à Marrakech est simple. Contactez-nous, expliquez vos besoins, et nous vous orientons vers le professionnel adapté.",
+      "description": "Dites-nous ce dont vous avez besoin, nous vous confions un infirmier qualifié, et les soins se font chez vous — en moins de 2 heures pour les urgences.",
       "steps": [
         {
           "title": "Contactez notre équipe",
@@ -1469,7 +1491,7 @@
         },
         {
           "title": "Mise en relation",
-          "description": "Nous vous orientons vers un infirmier qualifié et expérimenté dans le soin demandé."
+          "description": "Nous vous confions un infirmier qualifié, expérimenté précisément dans ce soin, et confirmons l'heure d'arrivée."
         },
         {
           "title": "Soins à domicile",
@@ -1477,36 +1499,66 @@
         },
         {
           "title": "Suivi continu",
-          "description": "Nous restons disponibles pour adapter le service, répondre aux questions et accompagner la famille."
+          "description": "Une synthèse écrite chaque semaine pour la famille, et des ajustements simples — aussi longtemps que nécessaire."
         }
       ],
-      "trust": ["24h/24 · 7j/7", "Sans engagement", "Infirmiers diplômés"],
+      "trust": [
+        "Partout à Marrakech",
+        "Sans engagement",
+        "Infirmiers qualifiés"
+      ],
       "badges": {
         "step1": "Appel · WhatsApp · Formulaire",
         "step4": "Domicile · Hôtel · Riad",
-        "step5": "Mises à jour quotidiennes"
+        "step5": "Synthèse hebdomadaire"
       },
       "cta": {
         "primary": "Réserver un infirmier",
         "secondary": "+212 704 524 625",
         "inline": "Nous contacter",
-        "reassurance": "Gratuit · Sans engagement · Réponse en quelques minutes."
+        "reassurance": "Gratuit · Sans engagement · Réponse en moins de 30 minutes."
       }
     },
     "emergencyCta": {
-      "eyebrow": "Besoin d'aide aujourd'hui ?",
-      "titleLead": "Soins infirmiers à domicile 24h/24 et 7j/7",
+      "eyebrow": "Là, quand vous en avez besoin",
+      "titleLead": "Soins infirmiers à domicile disponibles",
       "titleAccent": "partout à Marrakech",
-      "description": "Un infirmier diplômé peut être chez vous, à votre hôtel ou riad dès aujourd'hui — soins urgents aux personnes âgées, suivi post-opératoire ou maladies chroniques.",
+      "description": "Un infirmier qualifié peut se rendre chez vous, à votre hôtel ou riad — pour les soins urgents aux personnes âgées, le suivi post-opératoire ou les maladies chroniques.",
       "stats": [
-        { "value": "24h/24", "label": "Disponibilité" },
-        { "value": "100%", "label": "Infirmiers diplômés" },
-        { "value": "EN · FR · AR", "label": "Langues parlées" }
+        {
+          "value": "24h/24",
+          "label": "Disponibilité"
+        },
+        {
+          "value": "Qualifiés",
+          "label": "Infirmiers"
+        },
+        {
+          "value": "EN · FR · AR",
+          "label": "Langues parlées"
+        }
       ],
-      "imageAlt": "Une infirmière Sanad Care auprès d'une patiente à domicile à Marrakech",
-      "primaryCta": "Appeler maintenant",
-      "secondaryCta": "Discuter sur WhatsApp",
-      "status": "Disponible maintenant · 7j/7"
+      "imageAlt": "Un infirmier Sanad Care accompagnant une personne âgée dans un riad à Marrakech",
+      "primaryCta": "Discuter sur WhatsApp",
+      "secondaryCta": "Appeler maintenant",
+      "status": "Nous répondons en moins de 30 minutes",
+      "trust": [
+        "Équipe joignable 24h/24",
+        "Infirmiers qualifiés",
+        "Darija · Français · Anglais"
+      ]
+    },
+    "iv": {
+      "eyebrow": "Nouveau",
+      "title": "Sanad Care IV : les perfusions de vitamines, sous supervision médicale",
+      "body1": "Le médecin prescrit la perfusion et un infirmier qualifié la pose, en restant auprès de vous jusqu'à la fin — à domicile, à l'hôtel ou au riad.",
+      "body2": "Uniquement sur prescription médicale, avec du matériel à usage unique.",
+      "steps": [
+        "Vous nous écrivez sur WhatsApp.",
+        "Une fois le rendez-vous confirmé, le médecin partenaire vous appelle.",
+        "L'infirmier arrive et reste jusqu'à la fin."
+      ],
+      "cta": "Découvrir Sanad Care IV"
     }
   },
   "faq": {
@@ -1515,10 +1567,9 @@
       "description": "Réponses aux questions fréquentes sur les soins infirmiers à domicile à Marrakech : services, tarifs, réservation, infirmiers, soins aux personnes âgées et post-opératoires, zones couvertes et urgences."
     },
     "heading": "Questions Fréquemment Posées",
-
     "generalQuestions": "Questions Générales",
     "generalQuestion1": "Qu'est-ce que Sanad Care ?",
-    "generalAnswer1": "Sanad Care est un service professionnel de soins infirmiers à domicile basé à Marrakech, au Maroc. Nous envoyons des infirmiers accrédités par l'État directement chez vous, à votre hôtel ou dans votre riad, pour assurer des soins médicaux : injections, perfusions intraveineuses, soins de plaies, suivi postopératoire, prise en charge des personnes âgées, gestion des maladies chroniques, et bien plus encore. Nous intervenons auprès des résidents, des expatriés, des familles et des touristes.",
+    "generalAnswer1": "Sanad Care est un service professionnel de soins infirmiers à domicile basé à Marrakech, au Maroc. Nous envoyons des infirmiers qualifiés chez vous, à votre hôtel ou dans votre riad, pour des soins médicaux sur prescription : injections, perfusions, pansements, suivi post-opératoire, soins aux personnes âgées, maladies chroniques, et bien plus encore. Nous intervenons auprès des résidents, des expatriés, des familles et des touristes.",
     "generalQuestion2": "Qui peut faire appel aux services de Sanad Care ?",
     "generalAnswer2": "Toute personne ayant besoin de soins infirmiers à domicile. Cela inclut les patients en convalescence après une opération, les personnes âgées nécessitant un accompagnement quotidien, les personnes atteintes de maladies chroniques (diabète, hypertension, etc.), les touristes tombés malades à Marrakech, les familles cherchant un accompagnement professionnel pour un proche, et les médecins souhaitant un suivi infirmier fiable pour leurs patients.",
     "generalQuestion3": "Ai-je besoin d'une ordonnance pour réserver un infirmier ?",
@@ -1527,11 +1578,10 @@
     "generalAnswer4": "Nous couvrons tout Marrakech : Guéliz, Hivernage, Médina, Palmeraie, Targa, Agdal, Amelkis, Route de l'Ourika, Route de Fès, Route d'Amizmiz et les environs. Pour les zones en dehors du grand Marrakech, contactez-nous pour vérifier la disponibilité et les éventuels frais de déplacement.",
     "generalQuestion5": "Quelles langues parlent vos infirmiers ?",
     "generalAnswer5": "Nos infirmiers parlent arabe, français, et beaucoup parlent également anglais. Nous veillons à une communication claire avec chaque patient, quelle que soit sa langue. Pour les touristes, nous privilégions systématiquement des infirmiers maîtrisant l'anglais ou le français.",
-    "generalQuestion6": "Sanad Care est-il disponible 24h/24 ?",
-    "generalAnswer6": "Oui. Nous proposons nos services en continu, 7 jours sur 7, y compris les week-ends et jours fériés. Les gardes de nuit et les veilles nocturnes sont disponibles pour les patients nécessitant une surveillance continue ou des soins postopératoires pendant la nuit.",
+    "generalQuestion6": "Sanad Care est-il joignable jour et nuit ?",
+    "generalAnswer6": "Oui. Notre équipe est joignable 24h/24, y compris les week-ends et jours fériés. Les gardes de nuit sont possibles pour les patients qui nécessitent une surveillance continue ou un suivi post-opératoire la nuit.",
     "generalQuestion7": "Quelle est la différence entre Sanad Care et un infirmier indépendant ?",
-    "generalAnswer7": "Avec Sanad Care, vous bénéficiez d'infirmiers vérifiés et accrédités par l'État, qui suivent des protocoles cliniques, utilisent du matériel médical adapté et rendent compte par des rapports structurés. Nous gérons la planification, le remplacement en cas d'indisponibilité, le contrôle qualité et la coordination avec votre médecin. Vous bénéficiez également d'une garantie de responsabilité — ce qu'un arrangement informel ne peut pas offrir.",
-
+    "generalAnswer7": "Avec Sanad Care, vous bénéficiez d'infirmiers qualifiés qui suivent des protocoles écrits, utilisent du matériel médical adapté et informent la famille : en suivi régulier, une synthèse écrite est transmise chaque semaine à la famille et au médecin. Nous gérons la planification, le remplacement en cas d'indisponibilité, le contrôle qualité et la coordination avec votre médecin.",
     "servicesAndTreatments": "Services & Soins",
     "servicesQuestion1": "Quels soins vos infirmiers assurent-ils ?",
     "servicesAnswer1": "Nos services comprennent : injections intramusculaires et sous-cutanées, perfusions intraveineuses et hydratation, soins de plaies et changements de pansements, surveillance postopératoire et gestion des drains, mesure de la tension artérielle et de la glycémie, soins de sonde (urinaire et autres), administration et gestion des médicaments, assistance à l'oxygénothérapie, prévention et traitement des escarres, aide à l'hygiène personnelle (toilette, habillage), aide à la mobilité et prévention des chutes, soins palliatifs et de confort, alimentation par sonde nasogastrique, soins de stomie, et accompagnement des patients isolés ou âgés.",
@@ -1549,7 +1599,6 @@
     "servicesAnswer7": "Nous offrons des soins infirmiers à domicile pour les enfants nécessitant un suivi post-hospitalisation, une administration de médicaments ou une surveillance. Chaque situation est évaluée au cas par cas, et nous travaillons toujours sous la direction du pédiatre de l'enfant.",
     "servicesQuestion8": "Pouvez-vous installer du matériel médical à domicile ?",
     "servicesAnswer8": "Nos infirmiers maîtrisent l'utilisation du matériel médical à domicile : concentrateurs d'oxygène, lits médicalisés, aspirateurs de mucosités, nébuliseurs et dispositifs de surveillance. Nous pouvons vous conseiller sur la location de matériel à Marrakech et assurer une installation correcte ainsi que la formation du patient.",
-
     "bookingAndScheduling": "Réservation & Planification",
     "bookingQuestion1": "Comment réserver un infirmier ?",
     "bookingAnswer1": "Vous pouvez réserver via notre formulaire de contact sur le site web, par téléphone ou par message WhatsApp. Indiquez-nous le type de soins nécessaire, l'état du patient, votre adresse et votre planning souhaité. Nous confirmons généralement et assignons un infirmier dans les heures qui suivent.",
@@ -1557,13 +1606,12 @@
     "bookingAnswer2": "Pour les demandes urgentes, nous pouvons souvent envoyer un infirmier sous 1 à 3 heures selon la disponibilité et votre localisation à Marrakech. Pour les soins planifiés, nous recommandons de réserver au moins 24 heures à l'avance pour garantir la meilleure adéquation infirmier-patient.",
     "bookingQuestion3": "Puis-je réserver un infirmier pour une seule visite ?",
     "bookingAnswer3": "Oui. Nous proposons des réservations à la visite pour un besoin ponctuel : une injection, un changement de pansement ou un bilan de santé. Aucun engagement de long terme n'est requis.",
-    "bookingQuestion4": "Puis-je réserver des visites régulières quotidiennes ou hebdomadaires ?",
-    "bookingAnswer4": "Bien sûr. Beaucoup de nos clients — notamment les familles ayant des parents âgés ou des patients chroniques — réservent des visites récurrentes quotidiennes, plusieurs fois par semaine ou hebdomadaires. Nous établissons un planning régulier et essayons d'assigner le même infirmier pour assurer la continuité des soins.",
+    "bookingQuestion4": "Puis-je réserver des visites régulières ?",
+    "bookingAnswer4": "Oui. Beaucoup de nos clients — notamment les familles ayant des parents âgés ou des patients chroniques — réservent des visites récurrentes, plusieurs fois par semaine ou hebdomadaires. Nous établissons un planning régulier et essayons d'assigner le même infirmier pour assurer la continuité des soins. En suivi régulier, la famille et le médecin reçoivent une synthèse écrite chaque semaine.",
     "bookingQuestion5": "Puis-je demander un infirmier en particulier ?",
     "bookingAnswer5": "Oui. Si vous avez eu une bonne expérience avec un infirmier, vous pouvez le demander pour les visites suivantes. Nous faisons notre possible pour respecter vos préférences, car la continuité est essentielle à la confiance et à la qualité des soins.",
     "bookingQuestion6": "Que se passe-t-il si je dois annuler ou reporter ?",
     "bookingAnswer6": "Nous comprenons que les plans peuvent changer. Nous demandons un préavis d'au moins 6 heures pour les annulations ou les reports. Les annulations tardives ou les absences peuvent entraîner des frais. Contactez-nous le plus tôt possible et nous ferons de notre mieux pour nous adapter.",
-
     "pricingAndPayment": "Tarifs & Paiement",
     "pricingQuestion1": "Combien coûtent vos services ?",
     "pricingAnswer1": "Les tarifs varient selon le type de soin, la durée, la fréquence et l'horaire. Une visite pour une injection est tarifée différemment d'une garde de 8 heures pour une personne âgée ou d'une surveillance postopératoire de nuit. Contactez-nous avec vos besoins précis et nous vous fournirons un devis clair, sans frais cachés.",
@@ -1573,12 +1621,11 @@
     "pricingAnswer3": "Nous acceptons les espèces, les virements bancaires et les paiements mobiles. Le règlement est généralement dû au moment du soin pour les visites ponctuelles, ou selon un calendrier convenu pour les plans de soins continus. Nous fournissons un reçu pour chaque transaction.",
     "pricingQuestion4": "L'assurance couvre-t-elle vos services ?",
     "pricingAnswer4": "Certaines assurances privées et mutuelles au Maroc peuvent couvrir partiellement les soins infirmiers à domicile lorsqu'ils sont prescrits par un médecin. Nous fournissons des factures détaillées et des comptes rendus de soins que vous pouvez soumettre à votre assureur. Nous vous recommandons de vérifier les conditions de couverture auprès de votre organisme d'assurance.",
-    "pricingQuestion5": "Proposez-vous des forfaits ou des réductions pour les soins de longue durée ?",
-    "pricingAnswer5": "Oui. Pour les soins continus quotidiens ou hebdomadaires — accompagnement de personnes âgées, gestion de maladies chroniques, convalescence prolongée — nous proposons des forfaits à tarif réduit. Contactez-nous pour définir un plan adapté à vos besoins et à votre budget.",
-
+    "pricingQuestion5": "Proposez-vous des formules pour les soins de longue durée ?",
+    "pricingAnswer5": "Pour un suivi régulier — plusieurs visites par semaine ou une convalescence prolongée — décrivez-nous la situation et nous confirmons le tarif par écrit avant la première visite.",
     "nursesAndQualifications": "Nos infirmiers & Qualifications",
-    "nursesQuestion1": "Vos infirmiers sont-ils diplômés et autorisés à exercer ?",
-    "nursesAnswer1": "Oui. Chaque infirmier de l'équipe Sanad Care est un infirmier diplômé d'État autorisé à exercer au Maroc. Nous vérifions les diplômes, le statut d'inscription à l'ordre et les références professionnelles avant toute intégration.",
+    "nursesQuestion1": "Vos infirmiers sont-ils qualifiés et formés ?",
+    "nursesAnswer1": "Oui. Chaque infirmier de l'équipe Sanad Care est un infirmier qualifié, formé aux soins à domicile. Nous sélectionnons nos infirmiers avec soin et supervisons le plan de soins.",
     "nursesQuestion2": "Quelle formation vos infirmiers reçoivent-ils ?",
     "nursesAnswer2": "Au-delà de leur formation initiale en soins infirmiers, nos infirmiers bénéficient de formations complémentaires en protocoles de soins à domicile, contrôle des infections, communication avec le patient, bonnes pratiques gériatriques, gestion des urgences et soins palliatifs. Nous procédons à des évaluations et mises à jour régulières des compétences.",
     "nursesQuestion3": "Vos infirmiers ont-ils de l'expérience avec des pathologies spécifiques ?",
@@ -1586,11 +1633,10 @@
     "nursesQuestion4": "Aurai-je toujours le même infirmier ?",
     "nursesAnswer4": "Nous privilégions la continuité et essayons d'assigner le même infirmier pour les soins réguliers. Toutefois, en raison du planning, des jours de repos ou d'une maladie, un remplaçant peut être nécessaire. Dans ce cas, l'infirmier remplaçant sera pleinement informé du plan de soins et de l'historique du patient.",
     "nursesQuestion5": "Comment garantissez-vous la qualité des soins ?",
-    "nursesAnswer5": "Nous assurons la qualité par une sélection rigoureuse des infirmiers, des protocoles de soins structurés, une supervision régulière, la collecte des retours patients et des rapports de soins détaillés après chaque visite. En cas d'insatisfaction, nous traitons les préoccupations immédiatement et pouvons réassigner un infirmier si nécessaire.",
-
+    "nursesAnswer5": "Nous assurons la qualité par une sélection rigoureuse des infirmiers, des protocoles de soins écrits et une supervision régulière. En suivi régulier, la famille et le médecin reçoivent une synthèse écrite chaque semaine. En cas d'insatisfaction, nous traitons les préoccupations immédiatement et pouvons réassigner un infirmier si nécessaire.",
     "elderlyAndChronicCare": "Soins aux Personnes Âgées & Maladies Chroniques",
     "elderlyQuestion1": "Quels services proposez-vous pour les personnes âgées ?",
-    "elderlyAnswer1": "Nous proposons une prise en charge complète à domicile : aide à l'hygiène quotidienne (toilette, habillage, soins corporels), rappels et administration des médicaments, surveillance des constantes vitales, aide à la mobilité et prévention des chutes, prévention des escarres, rappels pour les repas, accompagnement pour rompre l'isolement, activités de stimulation cognitive, et coordination avec le médecin traitant.",
+    "elderlyAnswer1": "Nous proposons une prise en charge complète à domicile : aide à l'hygiène (toilette, habillage, soins corporels), rappels et administration des médicaments, surveillance des constantes vitales, aide à la mobilité pour réduire le risque de chute, prévention des escarres, rappels pour les repas, accompagnement pour rompre l'isolement, activités de stimulation cognitive, et coordination avec le médecin traitant.",
     "elderlyQuestion2": "Vos infirmiers peuvent-ils prendre en charge des patients atteints d'Alzheimer ou de démence ?",
     "elderlyAnswer2": "Oui. Nous avons des infirmiers expérimentés dans l'accompagnement des patients atteints de la maladie d'Alzheimer et d'autres formes de démence. Ils sont formés à la gestion du risque d'errance, aux techniques de communication avec les patients confus, au maintien des routines, à la gestion de l'agitation, et à la création d'un environnement calme et sécurisé.",
     "elderlyQuestion3": "Proposez-vous des gardes de jour, de nuit ou une présence continue ?",
@@ -1601,17 +1647,15 @@
     "elderlyAnswer5": "Absolument. La mauvaise gestion des médicaments est un risque majeur chez les personnes âgées. Nos infirmiers organisent les médicaments, établissent un plan de prise, administrent les traitements aux heures prévues, surveillent les effets secondaires et les interactions, et tiennent un journal de médication partageable avec la famille et le médecin.",
     "elderlyQuestion6": "Proposez-vous des soins palliatifs ou de fin de vie ?",
     "elderlyAnswer6": "Oui. Nous offrons des soins palliatifs empreints de bienveillance, axés sur le confort, la gestion de la douleur, la dignité et le soutien émotionnel du patient et de sa famille. Nos infirmiers collaborent étroitement avec le médecin traitant pour assurer un contrôle optimal des symptômes et un accompagnement paisible dans les dernières étapes de la vie.",
-
     "postSurgeryAndRecovery": "Suivi Postopératoire & Convalescence",
     "postSurgeryQuestion1": "Quels soins postopératoires proposez-vous ?",
     "postSurgeryAnswer1": "Après une intervention chirurgicale, nos infirmiers peuvent assurer : soins de plaies et changements de pansements, surveillance et gestion des drains, évaluation de la douleur et administration des antalgiques, surveillance des constantes vitales, détection des infections, aide à la mobilité et mobilisation précoce, soins de sonde, et conseils nutritionnels et de convalescence — le tout dans le confort de votre domicile.",
     "postSurgeryQuestion2": "Coordonnez-vous avec mon chirurgien ?",
-    "postSurgeryAnswer2": "Oui. Nous communiquons activement avec votre chirurgien ou médecin traitant. Après chaque visite, nous fournissons un rapport de soins détaillé. Si nous observons quoi que ce soit de préoccupant — gonflement inhabituel, signes d'infection, constantes anormales — nous contactons le médecin immédiatement et suivons ses consignes.",
+    "postSurgeryAnswer2": "Oui. Nous communiquons avec votre chirurgien ou médecin traitant. En suivi régulier, nous transmettons une synthèse écrite chaque semaine. Si nous observons quoi que ce soit de préoccupant — gonflement inhabituel, signes d'infection, constantes anormales — nous contactons le médecin immédiatement et suivons ses instructions.",
     "postSurgeryQuestion3": "Quand dois-je commencer les soins infirmiers à domicile après une opération ?",
     "postSurgeryAnswer3": "Idéalement, les soins à domicile doivent débuter le jour de votre sortie de l'hôpital. De nombreux chirurgiens à Marrakech recommandent d'organiser les soins infirmiers avant l'intervention pour assurer une transition fluide de l'hôpital au domicile. Contactez-nous avant votre opération et tout sera prêt.",
     "postSurgeryQuestion4": "J'ai subi une chirurgie esthétique à Marrakech. Pouvez-vous m'aider pour la convalescence ?",
     "postSurgeryAnswer4": "Oui. Marrakech est une destination prisée pour le tourisme médical et esthétique. Nous assurons les soins infirmiers postopératoires pour les patients ayant subi une rhinoplastie, un lifting, une liposuccion, une chirurgie mammaire, des soins dentaires ou d'autres interventions esthétiques. Nos infirmiers veillent au soin des plaies, à la gestion des vêtements de contention, au respect du traitement et au suivi de la convalescence dans votre hôtel ou riad.",
-
     "touristAndVisitorCare": "Soins pour Touristes & Visiteurs",
     "touristQuestion1": "Je suis touriste et je suis malade. Pouvez-vous m'aider ?",
     "touristAnswer1": "Absolument. Tomber malade loin de chez soi est stressant. Nous envoyons rapidement un infirmier dans votre hôtel ou riad pour évaluer votre état, prodiguer les soins nécessaires et, si besoin, coordonner avec un médecin local pour le diagnostic et les prescriptions. Nous nous occupons de tout pour que vous puissiez vous concentrer sur votre rétablissement.",
@@ -1625,33 +1669,30 @@
     "touristAnswer5": "Oui. Beaucoup de nos clients sont des membres de la famille en visite depuis l'étranger qui constatent que leur parent ou proche à Marrakech a besoin de soins professionnels. Nous pouvons mettre en place un plan de soins rapidement, assurer des visites régulières même après votre départ, et vous envoyer des nouvelles régulières sur l'état de votre proche.",
     "touristQuestion6": "Accompagnez-vous les patients en tourisme médical ?",
     "touristAnswer6": "Oui. Si vous vous rendez à Marrakech pour une intervention médicale — chirurgie esthétique, soins dentaires, chirurgie orthopédique, traitements de fertilité ou autres — nous assurons les soins infirmiers pré- et postopératoires dans votre hébergement. Nous coordonnons avec votre clinique et votre chirurgien pour une continuité sans faille.",
-
     "forDoctorsAndPartners": "Pour les Médecins & Partenaires",
     "doctorQuestion1": "Comment les médecins peuvent-ils collaborer avec Sanad Care ?",
     "doctorAnswer1": "Les médecins peuvent nous adresser des patients nécessitant un suivi infirmier à domicile après une consultation, une intervention ou une sortie d'hôpital. Nous exécutons votre plan de soins prescrit, administrons les traitements, surveillons le patient et vous envoyons des comptes rendus structurés. Cela prolonge votre pratique sans alourdir votre emploi du temps.",
     "doctorQuestion2": "Suivez-vous le plan de soins du médecin prescripteur ?",
     "doctorAnswer2": "Toujours. Nos infirmiers exercent sous la directive médicale du médecin traitant. Nous n'administrons que ce qui est prescrit, respectons les protocoles indiqués et ne modifions jamais un plan de soins sans l'accord du médecin. Votre autorité sur le traitement de votre patient est pleinement respectée.",
     "doctorQuestion3": "Comment rendez-vous compte au médecin référent ?",
-    "doctorAnswer3": "Après chaque visite, nous préparons un rapport de soins comprenant les constantes relevées, les traitements administrés, l'état de la plaie, les observations cliniques et toute préoccupation. Ce rapport peut être envoyé par email, WhatsApp ou par tout canal sécurisé de votre choix. En cas de constat urgent, nous appelons immédiatement.",
+    "doctorAnswer3": "En suivi régulier, nous préparons une synthèse écrite chaque semaine comprenant les constantes relevées, les traitements administrés, l'état de la plaie, les observations cliniques et toute préoccupation. Elle peut être envoyée par email, WhatsApp ou tout canal sécurisé de votre choix. En cas de constat urgent, nous appelons immédiatement.",
     "doctorQuestion4": "Pouvez-vous administrer des traitements prescrits par un médecin à l'étranger ?",
     "doctorAnswer4": "Dans la plupart des cas, oui, à condition que le traitement relève du champ de compétence infirmier au Maroc et soit accompagné d'une documentation valide. Pour les patients internationaux, nous recommandons de faire valider ou renouveler l'ordonnance étrangère par un médecin marocain afin de garantir la conformité légale.",
     "doctorQuestion5": "Les cliniques ou hôpitaux peuvent-ils nous adresser des patients pour le suivi post-sortie ?",
     "doctorAnswer5": "Oui. Nous collaborons avec des cliniques, hôpitaux et centres de chirurgie ambulatoire à Marrakech pour accueillir les patients à leur sortie. Nous pouvons commencer les soins le jour même, garantissant l'absence de rupture dans la surveillance, les soins de plaie ou l'administration des médicaments. Les établissements peuvent nous contacter directement pour mettre en place un circuit d'adressage.",
-
     "forFamilyMembers": "Pour les Familles",
     "familyQuestion1": "Je vis à l'étranger et mon parent à Marrakech a besoin de soins. Pouvez-vous aider ?",
     "familyAnswer1": "C'est l'une des situations que nous gérons le plus fréquemment. Nous mettons en place un plan de soins pour votre parent, assignons un infirmier de confiance, débutons les visites selon le planning convenu et vous envoyons des nouvelles régulières — rapports écrits et, si vous le souhaitez, photos ou appels vidéo — pour que vous sachiez toujours comment se porte votre proche.",
     "familyQuestion2": "Me tiendrez-vous informé de l'état de mon proche ?",
-    "familyAnswer2": "Oui. La transparence est au cœur de notre service. Après chaque visite, vous recevez un résumé de soins détaillant les constantes, les soins effectués, l'humeur et l'état du patient, les éventuelles préoccupations et les recommandations. Vous pouvez choisir de recevoir ces mises à jour par WhatsApp, email ou appel téléphonique.",
+    "familyAnswer2": "Oui. La transparence est au cœur de notre service. En suivi régulier, vous recevez une synthèse écrite chaque semaine détaillant les constantes, les soins effectués, l'humeur et l'état du patient, les éventuelles préoccupations et les recommandations. Vous pouvez choisir de recevoir ces informations par WhatsApp, email ou téléphone. Il n'y a pas de compte rendu après une visite unique.",
     "familyQuestion3": "Puis-je ajuster le plan de soins au fil du temps ?",
     "familyAnswer3": "Bien sûr. Les besoins évoluent. Vous pouvez augmenter ou réduire la fréquence des visites, ajouter de nouveaux services, modifier les horaires ou demander un autre infirmier à tout moment. Nous adaptons le plan de soins à mesure que l'état de votre proche évolue.",
     "familyQuestion4": "Et si mon proche refuse d'avoir un infirmier ?",
     "familyAnswer4": "C'est très fréquent, surtout chez les personnes âgées attachées à leur indépendance. Nos infirmiers sont formés pour être doux, patients et respectueux. Nous commençons progressivement, instaurons la confiance par l'accompagnement et laissons le patient garder le sentiment de contrôle. La plupart des patients finissent par apprécier et même attendre avec plaisir les visites de leur infirmier.",
     "familyQuestion5": "Comment puis-je savoir que l'infirmier est digne de confiance ?",
-    "familyAnswer5": "Chaque infirmier Sanad Care est vérifié par validation des diplômes, contrôle des références et entretien personnel. Nous assignons les infirmiers en fonction de la compatibilité avec le patient. Vous avez une visibilité totale grâce aux rapports de soins et pouvez nous contacter à tout moment pour toute question. La sécurité de votre famille est notre priorité absolue.",
+    "familyAnswer5": "Chaque infirmier Sanad Care est qualifié et formé aux soins à domicile, et nous sélectionnons nos infirmiers avec soin. Nous les assignons selon la compatibilité avec le patient. Vous avez une visibilité totale grâce à la synthèse écrite hebdomadaire et pouvez nous contacter à tout moment.",
     "familyQuestion6": "Pouvez-vous coordonner avec le médecin de mon parent à Marrakech ?",
     "familyAnswer6": "Oui. Nous communiquons régulièrement avec les médecins traitants de vos proches à Marrakech. Nous partageons les rapports, signalons tout changement de santé, accompagnons les patients à leurs rendez-vous si nécessaire et veillons au bon suivi des ordonnances. Vous n'avez pas à gérer cela à distance — nous nous en chargeons.",
-
     "safetyAndEmergencies": "Sécurité & Urgences",
     "safetyQuestion1": "Que se passe-t-il en cas d'urgence médicale pendant la visite d'un infirmier ?",
     "safetyAnswer1": "Nos infirmiers sont formés aux gestes d'urgence de base. En cas de situation mettant la vie en danger, l'infirmier stabilise le patient dans la mesure du possible, appelle les secours (SAMU - 141) et prévient immédiatement la famille et le médecin traitant. Nous ne remplaçons pas les services d'urgence, mais nous garantissons que le patient n'est jamais seul en situation de crise.",
@@ -1661,7 +1702,6 @@
     "safetyAnswer3": "Oui. Nos infirmiers arrivent équipés du matériel essentiel : gants, pansements stériles, antiseptiques, seringues, tensiomètre, glucomètre, thermomètre et autres instruments adaptés aux soins prévus. Pour les médicaments ou fournitures spécifiques prescrits au patient, nous vous indiquons ce qui doit être disponible à domicile.",
     "safetyQuestion4": "Quelles mesures de contrôle des infections appliquez-vous ?",
     "safetyAnswer4": "Nous respectons des protocoles stricts d'hygiène et de contrôle des infections : désinfection des mains, utilisation de gants et masques jetables, technique stérile pour les soins de plaie et les injections, élimination réglementaire des déchets médicaux (conteneurs à aiguilles, sacs de déchets biologiques) et désinfection du matériel. La protection du patient contre les infections est non négociable.",
-
     "privacyAndConfidentiality": "Confidentialité & Vie Privée",
     "privacyQuestion1": "Mes informations médicales sont-elles confidentielles ?",
     "privacyAnswer1": "Absolument. Toutes les informations du patient — antécédents médicaux, détails des traitements, données personnelles — sont traitées dans la plus stricte confidentialité. Nos infirmiers respectent le secret médical tel qu'exigé par la loi marocaine et la déontologie infirmière. Les informations ne sont partagées qu'avec le patient, ses contacts familiaux autorisés et son médecin traitant.",
@@ -1669,7 +1709,6 @@
     "privacyAnswer2": "Les rapports de soins ne sont communiqués qu'au patient (ou à son représentant légal), au contact familial désigné et au médecin référent ou traitant — sauf autorisation explicite de votre part pour d'autres destinataires. Nous ne partageons vos informations avec aucun tiers sans votre consentement.",
     "privacyQuestion3": "Puis-je demander que certaines informations ne soient pas partagées avec ma famille ?",
     "privacyAnswer3": "Oui. Si vous êtes le patient et que vous avez des préférences spécifiques en matière de confidentialité — par exemple, certains détails que vous ne souhaitez pas communiquer à votre famille — nous respecterons vos volontés intégralement. L'autonomie et le consentement du patient régissent toutes nos communications.",
-
     "coverageAndAreas": "Zones de Couverture",
     "coverageQuestion1": "Intervenez-vous uniquement à Marrakech ?",
     "coverageAnswer1": "Actuellement, notre zone d'intervention principale est Marrakech et sa région. Cela inclut tous les quartiers de la ville ainsi que les zones le long des grands axes (Route de l'Ourika, Route de Fès, Route d'Amizmiz, Palmeraie, etc.). Nous étudions une expansion vers d'autres villes marocaines — contactez-nous pour en savoir plus.",
@@ -1680,19 +1719,19 @@
   },
   "venipuncture": {
     "meta": {
-      "title": "Prise de sang à domicile à Marrakech | Sanad Care",
-      "description": "Infirmier diplômé d'État pour prise de sang à domicile à Marrakech. Service. Partenaire salles de sport (-20%). Service touristes hôtel. Résultats 24-48h.",
-      "ogTitle": "Prise de Sang à Domicile Marrakech — Partenaire Gym & Tourism",
-      "ogDescription": "Prélèvement sanguin professionnel à domicile ou à l'hôtel à Marrakech. Réduction 20% pour les sportifs. Service disponible en français, arabe et anglais."
+      "title": "Prise de sang à domicile à Marrakech | Infirmier qualifié",
+      "description": "Infirmier qualifié pour la prise de sang à domicile à Marrakech. Pour patients, sportifs et touristes. Domicile et hôtel ; résultats en 24-48h.",
+      "ogTitle": "Prise de sang à domicile à Marrakech — Domicile & hôtel",
+      "ogDescription": "Prélèvement sanguin professionnel à domicile ou à l'hôtel à Marrakech, en français, arabe et anglais."
     },
     "schema": {
-      "businessName": "Prise de Sang à Domicile Marrakech — Infirmier Diplômé d'État",
+      "businessName": "Prise de Sang à Domicile Marrakech — Infirmier qualifié",
       "serviceName": "Prise de Sang à Domicile Marrakech",
       "testComplete": "Bilan sanguin complet",
       "testSports": "Bilan sportif",
-      "offerGymName": "Réduction 20% Salles de Sport",
-      "offerGymDesc": "20% de réduction pour les membres des salles de sport partenaires à Marrakech.",
-      "offerGymPriceDesc": "20% de réduction appliquée sur la prestation de prise de sang",
+      "offerGymName": "Membres des salles partenaires",
+      "offerGymDesc": "Tarif préférentiel pour les membres des salles partenaires à Marrakech, confirmé par écrit.",
+      "offerGymPriceDesc": "Confirmé par écrit avant la visite.",
       "offerTouristName": "Service Touriste Hôtel",
       "offerTouristDesc": "Intervention à domicile et dans les hôtels de Marrakech pour les touristes.",
       "bloodTestName": "Prélèvement sanguin à domicile",
@@ -1710,21 +1749,21 @@
       "serviceTypeHomeVisit": "Visite à domicile",
       "contactTypeBooking": "Réservation",
       "contactTypeWhatsapp": "Réservation WhatsApp",
-      "paymentAccepted": "Espèces, Carte bancaire, Virement",
+      "paymentAccepted": "Espèces, Virement bancaire",
       "offerCatalogName": "Services de Prise de Sang"
     },
     "hero": {
       "badge": "Prise de Sang à Domicile Marrakech",
-      "title": "Prise de Sang à Domicile Marrakech — Infirmier Diplômé d'État 24h/24",
-      "subtitle": "Service pour patients locaux, sportifs (-20% salles partenaires) et touristes. Intervention à domicile et à l'hôtel. Résultats en 24-48h.",
+      "title": "Prise de sang à domicile à Marrakech — Infirmier qualifié",
+      "subtitle": "Pour les patients, les sportifs et les touristes. Intervention à domicile et à l'hôtel à Marrakech ; résultats en 24-48h.",
       "ctaWhatsapp": "Réserver par WhatsApp",
       "ctaPhone": "Appeler maintenant",
       "badges": {
         "hours": "7j/7 — 7h à 22h",
-        "gym": "-20% Salles de Sport",
+        "gym": "Salles partenaires",
         "tourism": "Service Touristes Hôtel"
       },
-      "trustText": "Plus de 500 prises de sang réalisées à Marrakech"
+      "trustText": "Des prises de sang à domicile dans tout Marrakech"
     },
     "whyUs": {
       "badge": "Nos Engagements",
@@ -1732,12 +1771,12 @@
       "description": "Un service médical professionnel, humain et adapté à tous les profils à Marrakech.",
       "features": {
         "certified": {
-          "title": "Infirmier Diplômé d'État",
-          "description": "Professionnel de santé certifié avec matériel stérile à usage unique."
+          "title": "Infirmier qualifié",
+          "description": "Professionnel qualifié avec matériel stérile à usage unique et protocoles d'hygiène stricts."
         },
         "hours": {
-          "title": "Disponible 24h/24",
-          "description": "Intervention 7j/7 de 7h à 22h. Urgences et week-end possibles."
+          "title": "Horaires étendus",
+          "description": "7j/7, de 7h à 22h. Rendez-vous le week-end possible."
         },
         "multilingual": {
           "title": "Service Trilingue",
@@ -1748,20 +1787,20 @@
           "description": "Nous nous déplaçons chez vous, à votre hôtel ou à votre bureau."
         },
         "gym": {
-          "title": "-20% Salles de Sport",
-          "description": "Partenaire officiel des salles de sport de Marrakech. Réduction exclusive."
+          "title": "Salles partenaires",
+          "description": "Partenaire des salles de sport de Marrakech : tarif préférentiel pour les membres, confirmé par écrit."
         },
         "results": {
           "title": "Résultats 24-48h",
-          "description": "Transmission sécurisée par email ou WhatsApp. Confidentialité garantie."
+          "description": "Transmission sécurisée par email ou WhatsApp."
         }
       }
     },
     "gym": {
       "badge": "Programme Sport & Performance",
-      "heading": "Partenaire Officiel des Salles de Sport de Marrakech",
-      "description": "Vous vous entraînez sérieusement ? Optimisez vos performances avec un bilan biologique adapté et bénéficiez de -20% en tant que membre d'une salle partenaire.",
-      "discountBadge": "🎉 -20% pour les membres de salles partenaires",
+      "heading": "Partenaire des salles de sport de Marrakech",
+      "description": "Vous vous entraînez sérieusement ? Faites un bilan biologique adapté à vos objectifs, avec un tarif préférentiel pour les membres d'une salle partenaire — confirmé par écrit.",
+      "discountBadge": "Tarif préférentiel pour les membres des salles partenaires",
       "panelsHeading": "Bilans Sanguins Recommandés pour les Sportifs",
       "panelsSub": "Analyses clés pour surveiller votre santé et maximiser vos performances.",
       "panels": {
@@ -1772,7 +1811,7 @@
         },
         "vitd": {
           "title": "Vitamine D",
-          "desc": "Force osseuse, immunité et prévention",
+          "desc": "Force osseuse et suivi préventif",
           "freq": "Tous les 6 mois"
         },
         "hormones": {
@@ -1802,13 +1841,16 @@
           "title": "Présentez votre carte",
           "desc": "Montrez votre carte de membre d'une salle partenaire."
         },
-        "book": { "title": "Réservez", "desc": "Contactez-nous par téléphone ou WhatsApp." },
+        "book": {
+          "title": "Réservez",
+          "desc": "Contactez-nous par téléphone ou WhatsApp."
+        },
         "save": {
-          "title": "-20% appliqué",
-          "desc": "La réduction est automatique sur votre prise de sang."
+          "title": "Tarif préférentiel appliqué",
+          "desc": "Le tarif préférentiel est confirmé par écrit pour votre prise de sang."
         }
       },
-      "cta": "Réserver avec réduction"
+      "cta": "Réserver"
     },
     "tourism": {
       "badge": "Tourisme médical",
@@ -1824,7 +1866,7 @@
         "visa": "Exigences médicales pour visa ou assurance voyage"
       },
       "cta": "Réserver en tant que touriste",
-      "imageAlt": "Infirmier assistant un touriste lors d'un soin médical dans un hôtel à Marrakech"
+      "imageAlt": "Un infirmier de Sanad Care dispense des soins infirmiers à domicile à un touriste séjournant à l'hôtel ou en riad à Marrakech"
     },
     "profiles": {
       "heading": "Pour Qui ? — Nos Services de Prélèvement",
@@ -1839,7 +1881,7 @@
       },
       "athletes": {
         "title": "Sportifs & Athlètes",
-        "description": "Bilans sportifs avec -20% pour les membres de salles partenaires à Marrakech."
+        "description": "Bilans sportifs avec tarif préférentiel pour les membres des salles partenaires à Marrakech."
       },
       "tourists": {
         "title": "Touristes & Voyageurs",
@@ -1873,26 +1915,26 @@
       }
     },
     "pricing": {
-      "heading": "Tarifs Transparents",
-      "description": "Aucun frais caché. Prix fixes pour les zones centrales de Marrakech.",
-      "tableHeading": "Nos Tarifs",
+      "heading": "Tarif",
+      "description": "Le tarif dépend de la prestation et de la zone ; il vous est confirmé par écrit avant la visite.",
+      "tableHeading": "Ce qu'il faut savoir",
       "services": {
         "simple": "Prise de sang simple",
         "complete": "Bilan sanguin complet",
         "sport": "Bilan sportif avancé",
         "prenatal": "Bilan prénatal"
       },
-      "note": "Déplacement inclus dans Guéliz, Hivernage, Ménara. Majoration pour Palmeraie et périphérie.",
-      "includesHeading": "Tous nos forfaits incluent",
+      "note": "Le déplacement est précisé avec le tarif, confirmé avant la visite.",
+      "includesHeading": "Ce qui est inclus",
       "includes": {
         "travel": "Déplacement infirmier",
         "equipment": "Matériel stérile à usage unique",
         "results": "Transmission résultats 24-48h",
-        "languages": "Service",
+        "languages": "Service en français, arabe et anglais",
         "hotel": "Intervention hôtel possible"
       },
       "cta": "Réserver maintenant",
-      "disclaimer": "Les frais d'analyse de laboratoire sont à votre charge et dépendent du labo choisi. Paiement possible en espèces, carte ou virement."
+      "disclaimer": "Les frais d'analyse de laboratoire sont à votre charge et dépendent du labo choisi. Paiement en espèces ou par virement bancaire."
     },
     "areas": {
       "heading": "Zones d'Intervention à Marrakech",
@@ -1912,11 +1954,11 @@
     "faq": {
       "heading": "Questions Fréquentes",
       "q1": "Combien coûte une prise de sang à domicile à Marrakech ?",
-      "a1": "Nos tarifs commencent à 200 MAD pour les membres de salles partenaires (250 MAD tarif standard). Le déplacement est inclus dans Guéliz et Hivernage.",
+      "a1": "Le tarif dépend de la prestation et de la zone ; il vous est confirmé par écrit avant la visite, y compris pour les membres de salles partenaires.",
       "q2": "Faut-il une ordonnance ?",
       "a2": "Oui, une ordonnance médicale est obligatoire pour tout prélèvement sanguin au Maroc. Elle garantit la légalité et le remboursement.",
-      "q3": "Comment obtenir la réduction de 20% ?",
-      "a3": "Présentez votre carte de membre d'une salle de sport partenaire lors de la réservation. La réduction s'applique automatiquement.",
+      "q3": "Comment obtenir le tarif préférentiel des salles partenaires ?",
+      "a3": "Présentez votre carte de membre d'une salle partenaire lors de la réservation ; le tarif préférentiel est confirmé par écrit.",
       "q4": "Intervenez-vous dans les hôtels ?",
       "a4": "Absolument. Nous proposons un service dédié aux touristes dans les hôtels et riads de Marrakech. Service disponible en anglais.",
       "q5": "Dans quel délai reçois-je mes résultats ?",
@@ -1927,6 +1969,97 @@
       "a7": "Les soins à domicile peuvent être pris en charge partiellement selon votre mutuelle. Nous fournissons une feuille de soins détaillée.",
       "q8": "Quels laboratoires analysez-vous ?",
       "a8": "Nous acheminons vos échantillons vers le laboratoire de votre choix à Marrakech ou vers nos laboratoires partenaires de confiance."
+    }
+  },
+  "request": {
+    "seo": {
+      "title": "Demandez vos soins et obtenez un tarif | Sanad Care",
+      "description": "Remplissez le formulaire en une minute et recevez votre tarif écrit sur WhatsApp en moins d'une heure."
+    },
+    "title": "Demandez vos soins et obtenez un tarif",
+    "subtitle": "Remplissez le formulaire en une minute et recevez votre tarif écrit sur WhatsApp en moins d'une heure.",
+    "info": {
+      "heading": "Vos coordonnées",
+      "name": "Nom complet",
+      "phone": "Numéro WhatsApp",
+      "forWhom": "Pour qui est la demande ?",
+      "forWhomOptions": {
+        "me": "Pour moi",
+        "parent": "Un de mes parents",
+        "relative": "Un autre membre de la famille",
+        "guest": "Un proche en hôtel ou riad"
+      },
+      "age": "Âge du patient",
+      "area": "Quartier à Marrakech, ou nom de l'hôtel"
+    },
+    "care": {
+      "heading": "Les soins demandés",
+      "type": "Type de soin",
+      "typeOptions": {
+        "injection": "Injection",
+        "wound": "Pansement",
+        "iv": "Perfusion",
+        "blood": "Prise de sang",
+        "postop": "Soins post-opératoires",
+        "elderly": "Soins aux personnes âgées",
+        "iv4": "Sanad Care IV",
+        "night": "Garde",
+        "other": "Autre"
+      },
+      "when": "Pour quand ?",
+      "whenOptions": {
+        "asap": "Au plus tôt",
+        "today": "Aujourd'hui",
+        "date": "Une date précise"
+      },
+      "frequency": "À quelle fréquence ?",
+      "frequencyOptions": {
+        "single": "Une visite",
+        "several": "Plusieurs visites",
+        "regular": "Suivi régulier"
+      },
+      "hours": "Combien d'heures ? (garde uniquement)",
+      "hoursOptions": {
+        "half": "Demi-journée (4 ou 6 heures)",
+        "day": "12 heures, de jour",
+        "night": "12 heures, de nuit",
+        "full": "24 heures"
+      },
+      "prescription": "Avez-vous une ordonnance ?",
+      "prescriptionOptions": {
+        "yes": "Oui",
+        "no": "Non",
+        "send": "Je l'enverrai sur WhatsApp"
+      },
+      "note": "Note (facultatif)"
+    },
+    "consent": {
+      "heading": "Consentement",
+      "text": "J'accepte que ces informations soient utilisées uniquement pour organiser les soins et le tarif."
+    },
+    "submit": "Envoyer et obtenir le tarif",
+    "emergencyNote": "Nous ne sommes pas un service d'urgence. En cas de danger, appelez le 141.",
+    "successTitle": "WhatsApp ouvert",
+    "successMessage": "Envoyez le message pré-rempli pour recevoir votre tarif écrit.",
+    "popupBlocked": "Autorisez les pop-ups pour ouvrir WhatsApp automatiquement, ou utilisez le bouton ci-dessous.",
+    "copyLink": "Copier le lien",
+    "openWhatsapp": "Ouvrir WhatsApp",
+    "copied": "Lien copié",
+    "invalid": "Veuillez vérifier les champs du formulaire et réessayer.",
+    "required": "Ce champ est obligatoire",
+    "whatsappIntro": "Demande de soins depuis le site :",
+    "labels": {
+      "name": "Nom complet",
+      "phone": "Numéro WhatsApp",
+      "forWhom": "Bénéficiaire",
+      "age": "Âge du patient",
+      "area": "Quartier / hôtel",
+      "type": "Type de soin",
+      "when": "Quand",
+      "frequency": "Fréquence",
+      "hours": "Heures",
+      "prescription": "Ordonnance",
+      "note": "Note"
     }
   }
 }
