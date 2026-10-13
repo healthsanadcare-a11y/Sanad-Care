@@ -13,8 +13,8 @@ export default function Loading() {
       aria-live="polite"
     >
       <Spinner size="8" />
-      <Text size="4" color="b" low>
-        Loading…
+      <Text size="4" color="b" low className="H-sr">
+        Loading
       </Text>
     </Flex>
   );

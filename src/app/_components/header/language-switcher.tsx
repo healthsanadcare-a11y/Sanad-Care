@@ -50,7 +50,12 @@ const LanguageMenu = ({ language }: LanguageProps) => {
       <DropdownMenu.Trigger asChild>
         <button type="button" className="language--trigger">
           <Flex as="span" items="center" gap="3" className="menu-button--item">
-            <Image width="22" height="15" src={`/flags/${locale}.svg`} alt={`${locale} Flag`} />
+            <Image
+              width="22"
+              height="15"
+              src={`/flags/${locale}.svg`}
+              alt={language[locale as LocaleKey]}
+            />
             <Text className="language-txt" as="span" size="3" weight="5">
               {language[locale as LocaleKey]}
             </Text>
@@ -70,7 +75,7 @@ const LanguageMenu = ({ language }: LanguageProps) => {
                   gap="2"
                   className="menu-button--item"
                 >
-                  <Image width="22" height="15" src={`/flags/${lang}.svg`} alt={`${lang} Flag`} />
+                  <Image width="22" height="15" src={`/flags/${lang}.svg`} alt={language[lang]} />
                   <Text size="3" weight="5">
                     {language[lang]}
                   </Text>

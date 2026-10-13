@@ -4,18 +4,19 @@ import Logo from "@/app/logo";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
 import { Link } from "@/i18n/navigation";
 
-import { useMenuLinks } from "../header/header.data";
+import { useFormLinks, useMenuLinks } from "../header/header.data";
 import SocialMedia from "../socialMedia";
 
 const Footer = () => {
   const t = useTranslations("footer");
   const Menu = useMenuLinks();
+  const FormLinks = useFormLinks();
 
   return (
     <footer className="footer">
       <Grid
         gap="6"
-        cols={{ default: "1fr", sm: "1fr 1fr", md: "1fr 1fr 1fr" }}
+        cols={{ default: "1fr", sm: "1fr 1fr", md: "1fr 1fr 1fr 1fr" }}
         className="footer-main"
       >
         <Flex gap="6" direction="col">
@@ -25,7 +26,7 @@ const Footer = () => {
 
           <div className="address">
             <Text size="3" color="b" low>
-              {PERSONAL_INFO.information.address}
+              {t("address")}
             </Text>
             <Text size="4" color="b" low>
               <span dir="ltr">{PERSONAL_INFO.phone}</span>
@@ -54,6 +55,22 @@ const Footer = () => {
         {/* Contact Section */}
         <Paper flow="5">
           <Heading size="4" as="h2">
+            {t("sections.formsTitle")}
+          </Heading>
+
+          <Flex direction="col" gap="2" as="ul" className="link_list">
+            {FormLinks.map((item) => (
+              <Text size="3" color="b" low as="li" key={item.href}>
+                <Link href={item.href} className="link">
+                  {item.label}
+                </Link>
+              </Text>
+            ))}
+          </Flex>
+        </Paper>
+
+        <Paper flow="5">
+          <Heading size="4" as="h2">
             {t("sections.contactTitle")}
           </Heading>
 
@@ -62,7 +79,7 @@ const Footer = () => {
               <Text size="3" color="b" low>
                 {t("workingDays")}
               </Text>
-              <Text size="4">{PERSONAL_INFO.information.workingHours}</Text>
+              <Text size="4">{t("hours")}</Text>
             </Paper>
 
             <Paper flow="1">
