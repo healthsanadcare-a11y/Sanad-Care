@@ -24,7 +24,6 @@ const CLIENT_MESSAGE_NAMESPACES = [
   "contact",
   "document",
   "family",
-  "venipuncture",
   "whyUs",
   "request",
   "errorPage",
@@ -70,12 +69,13 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
   const clientMessages = Object.fromEntries(
     CLIENT_MESSAGE_NAMESPACES.map((namespace) => [namespace, messages[namespace]]),
   );
+  const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
     <html suppressHydrationWarning lang={locale} dir={dir}>
       <body suppressHydrationWarning>
         <NextIntlClientProvider messages={clientMessages}>{children}</NextIntlClientProvider>
-        <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID as string} />
+        {gaId ? <GoogleAnalytics gaId={gaId} /> : null}
       </body>
     </html>
   );

@@ -1,8 +1,8 @@
 /* =========================================================================
    Shared hero primitives
    `.hero-content`, `.hero-actions`, `.hero-action`, `.hero-badges` and
-   `.hero-animation` are still consumed by the venipuncture hero, so they stay
-   global. Everything new for the home hero is namespaced under `.hero__*`.
+   `.hero-animation` remain global primitives, kept for standalone hero
+   layouts. Everything new for the home hero is namespaced under `.hero__*`.
    ========================================================================= */
 
 .hero {

@@ -79,7 +79,7 @@ const Services = () => {
           <Chips color="p" size="4">
             {t("conditions.badge")}
           </Chips>
-          <Heading as="h2" size="7" weight="7" leading="1">
+          <Heading id="services-conditions" as="h2" size="7" weight="7" leading="1">
             {t("conditions.title")}
           </Heading>
           <span className="services-pricing__rule" aria-hidden="true" />

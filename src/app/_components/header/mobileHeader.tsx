@@ -20,7 +20,7 @@ export const HeaderMenu = ({ closeMenu }: { closeMenu: () => void }) => {
   const LINKS = useHeaderLinks();
 
   return (
-    <Paper flow="6" as="nav" className="mobile-menu">
+    <Paper flow="6" as="nav" className="mobile-menu" aria-label={t("header.navigation")}>
       <Flex justify="between" items="center">
         <Link className="header-logo" href="/" aria-label={t("header.homePage")}>
           <Logo width="140" />
@@ -29,8 +29,8 @@ export const HeaderMenu = ({ closeMenu }: { closeMenu: () => void }) => {
       </Flex>
       <ul>
         {LINKS.map(({ href, label, icon }) => {
-          const result = pathname.split("/").slice(2).join("/");
-          const isActive = `/${result}` === href;
+          const currentPath = `/${pathname.split("/").slice(2).join("/")}`;
+          const isActive = currentPath === href || currentPath.startsWith(`${href}/`);
           return (
             <li className="sidebar--nav-item" key={href}>
               <Flex
@@ -40,6 +40,7 @@ export const HeaderMenu = ({ closeMenu }: { closeMenu: () => void }) => {
                 href={href}
                 onClick={closeMenu}
                 aria-label={label}
+                aria-current={isActive ? "page" : undefined}
               >
                 {icon}
                 {label}

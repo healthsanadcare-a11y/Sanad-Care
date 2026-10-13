@@ -1,14 +1,15 @@
 {
   "privacyPage": {
+    "metaTitle": "Privacy Policy: How We Use & Protect Your Data | Sanad Care",
     "title": "Privacy policy",
     "updated": "Last updated: October 2026",
-    "metaDescription": "How Sanad Care collects, uses, and protects your personal information when you use sanadcare.ma or contact us.",
+    "metaDescription": "How Sanad Care collects, uses and protects your personal information when you use sanadcare.ma or contact us. Read our privacy policy to learn more.",
     "intro": "Sanad Care is a home nursing provider based in Marrakech, Morocco. This policy explains what we do with personal information when you use sanadcare.ma or contact us.",
     "sections": [
       {
         "title": "What we collect",
         "body": [
-          "What you send through the contact form: your name, email address, phone number and message.",
+          "What you send through the contact form: your name, email address, subject and message.",
           "What you tell us on WhatsApp or by phone when arranging care, including information about the patient's health and needs.",
           "Basic technical information about how the site is used, collected through Google Analytics."
         ]
@@ -91,16 +92,37 @@
     "disclosure": "Reviews are shown as published on Google, in the order they appear there, and are not edited by us."
   },
   "seo": {
-    "metaTitle": "Home Nursing in Marrakech | Sanad Care",
-    "metaDescription": "Home nursing in Marrakech, on prescription: dressings, infusions, blood tests and elderly care. A written summary every week for the family and the doctor.",
-    "ogTitle": "Home Nursing in Marrakech | Sanad Care",
-    "ogDescription": "Nursing care at home, at your hotel or riad in Marrakech — on prescription. Elderly care, post-surgery recovery and medical assistance for tourists.",
-    "ogImageAlt": "Sanad Care Home Nursing Services in Marrakech"
+    "metaTitle": "Home Nursing in Marrakech on Prescription | Sanad Care",
+    "metaDescription": "Home nursing in Marrakech on prescription: dressings, infusions, blood tests and elderly care. A weekly written summary for family and doctor. Book a visit.",
+    "ogTitle": "Home Nursing in Marrakech on Prescription | Sanad Care",
+    "ogDescription": "Home nursing in Marrakech on prescription: dressings, infusions, blood tests and elderly care. A weekly written summary for family and doctor. Book a visit.",
+    "ogImageAlt": "Sanad Care Home Nursing Services in Marrakech",
+    "schemaWebsiteDescription": "Home nursing and medical care in Marrakech",
+    "schemaOrganizationDescription": "Home nursing and medical care provider in Marrakech, Morocco. Serving locals and international tourists with professional healthcare at home, hotel, or private residence.",
+    "schemaBusinessName": "Sanad Care - Home Nursing Marrakech",
+    "schemaBusinessDescription": "Sanad Care provides professional home nursing services in Marrakech, Morocco. Our qualified nurses deliver medical care on prescription, including elderly care, post-surgery recovery, infusions, wound care, blood tests and injections. Specialized medical assistance for tourists in hotels and riads.",
+    "schemaAlternateNames": [
+      "Sanad Care",
+      "Private Nurse Marrakech",
+      "Home Nurse Marrakech",
+      "English Speaking Nurse Marrakech"
+    ],
+    "schemaOfferCatalogName": "Home Nursing & Medical Services",
+    "schemaBookingActionName": "Book a Nurse",
+    "schemaBookingResultName": "Home Nursing Appointment",
+    "schemaAreas": [
+      "Medina, Marrakech",
+      "Hivernage, Marrakech",
+      "Gueliz, Marrakech",
+      "Palmeraie, Marrakech",
+      "Agdal, Marrakech"
+    ]
   },
   "common": {
     "before": "Before",
     "after": "After",
-    "skipToContent": "Skip to content"
+    "skipToContent": "Skip to content",
+    "loading": "Loading"
   },
   "notFoundPage": {
     "title": "Page not found",
@@ -205,17 +227,21 @@
       "faq": "FAQ"
     },
     "workingDays": "Every day",
-    "copyright": "Sanad Care SARL AU. All rights reserved.",
+    "copyright": "Sanad Care SARL. All rights reserved.",
     "developedBy": "Developed by",
     "privacy": "Privacy policy",
-    "address": "No. 3, Palmier Building 104, Iguider 2, Rouidate, Marrakech",
+    "address": "No. 3, Palmier Building 104, Lotissement Iguider 2, Rouidate, Marrakech",
     "hours": "Our team is reachable every day, day and night"
   },
   "header": {
     "openMenu": "Open Menu Bar",
     "closeMenu": "Close Menu Bar",
     "menu": "Menu",
-    "homePage": "Home Page"
+    "homePage": "Home Page",
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode",
+    "changeLanguage": "Change language",
+    "navigation": "Main navigation"
   },
   "language": {
     "en": "English",
@@ -398,7 +424,7 @@
       },
       "report": {
         "title": "Weekly written summary",
-        "meta": "For the family and the doctor"
+        "meta": "For the family and the doctor — regular follow-up"
       }
     },
     "ticker": {
@@ -417,7 +443,7 @@
   },
   "services": {
     "seo": {
-      "title": "Home Nursing Services in Marrakech | Sanad Care",
+      "title": "Home Nursing Services in Marrakech, Morocco | Sanad Care",
       "description": "Explore our home nursing services in Marrakech: elderly care, post-surgery recovery, infusions, wound care, injections, blood tests and more — on prescription."
     },
     "heading": "Our services at home, in Marrakech",
@@ -492,8 +518,8 @@
         "title": "Payment and paperwork",
         "methods": "Payment in cash or by bank transfer only, with a detailed invoice for every visit.",
         "invoice": "We issue a detailed invoice for every visit.",
-        "insurance": "We are not affiliated with AMO, CNSS or any insurer and cannot confirm reimbursement. Reimbursement depends on your own cover.",
-        "cancellation": "Cancellation is free if you tell us before the nurse arrives; once the nurse has arrived, travel fees apply."
+        "insurance": "We are not affiliated with AMO, CNSS or any insurer and cannot guarantee reimbursement — coverage depends on your own plan. Some private insurance plans and mutual funds may partially cover prescribed home nursing; check with your insurer. We provide detailed invoices to support claims.",
+        "cancellation": "Cancellation is free if you tell us before the nurse is dispatched; if the nurse is already on the way or has arrived, a travel fee applies. We appreciate as much notice as possible — ideally 6 hours or more."
       },
       "faq": {
         "title": "Frequently asked questions",
@@ -594,7 +620,7 @@
           },
           {
             "title": "Weekly summary for the family",
-            "description": "The family and the doctor receive a written summary every week, with an immediate alert if anything changes."
+            "description": "For regular follow-up, the family and the doctor receive a written summary every week, with an immediate alert if anything changes."
           }
         ]
       },
@@ -626,7 +652,7 @@
   "whyUs": {
     "seo": {
       "title": "Trusted Home Nursing Services in Marrakech | Sanad Care",
-      "description": "Home nursing in Marrakech by qualified nurses: elderly care, post-surgery recovery, chronic conditions. A written summary every week for the family and the doctor.",
+      "description": "Home nursing in Marrakech by qualified nurses: elderly care, post-surgery recovery, chronic conditions and a weekly written summary for family and doctor.",
       "keywords": [
         "Home nursing Marrakech",
         "Qualified nurses Marrakech",
@@ -646,7 +672,7 @@
       },
       "availability": {
         "title": "Team reachable 24h/24",
-        "description": "We are available for emergencies, night shifts and weekend care."
+        "description": "Available for urgent visits, night shifts and weekend care. We are not an emergency service — for a life-threatening emergency, call SAMU 141."
       },
       "trust": {
         "title": "Safe & respectful care",
@@ -661,7 +687,7 @@
       "story": {
         "titleLine1": "Trusted Medical Care",
         "titleLine2": "in Marrakech",
-        "cta": "Meet our care team",
+        "cta": "Contact our team",
         "quote": "Can care be better?",
         "quoteSource": "The question that started everything",
         "h2": "Our Story",
@@ -763,7 +789,7 @@
   "tourism": {
     "seo": {
       "title": "Medical Assistance for Tourists in Marrakech | Sanad Care",
-      "description": "Unwell in Marrakech? Get nursing care at your hotel or riad: dressings, injections, infusions on prescription, and follow-up after surgery. English, French and Arabic.",
+      "description": "Unwell in Marrakech? Nursing care at your hotel or riad: dressings, injections, infusions on prescription, post-surgery follow-up. English, French, Arabic.",
       "keywords": [
         "Tourist doctor Marrakech",
         "Medical help Marrakech hotel",
@@ -825,7 +851,7 @@
           },
           "peaceOfMind": {
             "title": "Family Peace of Mind",
-            "description": "Your family back home gets a written summary every week and knows you are in professional hands."
+            "description": "During regular follow-up, your family back home gets a written summary every week and knows you are in professional hands."
           }
         }
       },
@@ -918,186 +944,10 @@
       }
     }
   },
-  "doctor": {
-    "seo": {
-      "title": "Doctor Home Visit Support & Nursing Partnership Marrakech | Sanad Care",
-      "description": "Extend your medical practice with professional home nursing support. We handle follow-ups, injections, and monitoring for your patients in Marrakech.",
-      "keywords": [
-        "Doctor home visit Marrakech",
-        "Nursing partnership Marrakech",
-        "Remote patient monitoring Morocco",
-        "Medical referral Marrakech",
-        "Clinical home care"
-      ],
-      "og_title": "Partner With Sanad Care for Reliable Patient Follow-Up in Marrakech"
-    },
-    "heading": "Doctor Home Visits",
-    "description": "Need a physician? We organize professional doctor home visits in Marrakech. Skip the waiting room and get treated in safety and comfort.",
-    "organization": "Coordinated Care: We handle the scheduling and follow-up with trusted local doctors.",
-    "page": {
-      "section1": {
-        "title": "The Invisible Weight of Being a Doctor",
-        "subtitle": "You heal others. But the system is exhausting you.",
-        "description": "Overflowing clinics. Endless follow-ups. Patients who need care but can't come to the hospital. Administrative chaos. You're carrying medical responsibility, logistics, and emotional load—often alone."
-      },
-      "section2": {
-        "title": "You Shouldn't Have to Do This Alone",
-        "subtitle": "Delegation isn't loss of control. It's better care.",
-        "description": "You don't need to personally handle every injection, dressing, or follow-up. Working with qualified remote nurses allows you to focus on diagnosis and decisions—while your patients receive continuous, professional care at home.",
-        "cta": "Partner With Our Nursing Team"
-      },
-      "section3": {
-        "title": "What We Take Off Your Plate",
-        "subtitle": "Clinical Support Without the Overhead",
-        "list": [
-          {
-            "before": "Patients calling you for basic nursing tasks",
-            "after": "Our nurses handle in-home care under your protocol"
-          },
-          {
-            "before": "Lost follow-ups after consultation",
-            "after": "Structured nurse-led follow-up and reporting"
-          },
-          {
-            "before": "Patients refusing hospitalization",
-            "after": "Safe, monitored home care solutions"
-          },
-          {
-            "before": "Unclear treatment adherence",
-            "after": "Nurse feedback and compliance tracking"
-          },
-          {
-            "before": "Administrative overload",
-            "after": "We coordinate scheduling and care logistics"
-          },
-          {
-            "before": "Limited capacity to take new patients",
-            "after": "Expanded reach through remote nursing care"
-          }
-        ]
-      },
-      "section4": {
-        "title": "How We Support Your Medical Practice",
-        "subtitle": "Your extension outside the clinic walls",
-        "categories": {
-          "homeCare": {
-            "title": "Home-Based Patient Care",
-            "items": [
-              "Medication administration",
-              "Injections & IV therapy",
-              "Wound care & dressings",
-              "Post-surgery follow-up",
-              "Chronic patient monitoring",
-              "Elderly care supervision"
-            ]
-          },
-          "remote": {
-            "title": "Remote Collaboration",
-            "items": [
-              "Care plans executed under your guidance",
-              "Regular nurse reports",
-              "Emergency escalation protocols",
-              "Patient education & reassurance",
-              "Compliance and symptom tracking"
-            ]
-          },
-          "practice": {
-            "title": "Practice Optimization",
-            "items": [
-              "Reduced no-shows",
-              "Better patient outcomes",
-              "Improved continuity of care",
-              "Higher patient satisfaction",
-              "Scalable care without hiring staff"
-            ]
-          }
-        }
-      },
-      "section5": {
-        "title": "How Our Collaboration Works",
-        "subtitle": "Simple. Professional. Respectful of Your Authority.",
-        "steps": [
-          {
-            "title": "Initial Discussion",
-            "description": "We understand your specialty, workflow, and patient types."
-          },
-          {
-            "title": "Care Protocol Alignment",
-            "description": "We follow your medical instructions strictly."
-          },
-          {
-            "title": "Patient Assignment",
-            "description": "You refer patients who need home or remote care."
-          },
-          {
-            "title": "Ongoing Reporting",
-            "description": "Clear, structured nurse feedback."
-          },
-          {
-            "title": "Flexible Adjustment",
-            "description": "Care adapts to patient evolution and your guidance."
-          }
-        ]
-      },
-      "section6": {
-        "title": "What Doctors Say",
-        "subtitle": "Better care, less chaos.",
-        "testimonials": [
-          "My patients are safer at home, and I finally have breathing room.",
-          "I can now focus on diagnosis instead of chasing follow-ups.",
-          "This partnership changed how I practice medicine."
-        ]
-      },
-      "section7": {
-        "title": "Why Doctors Trust Us",
-        "subtitle": "Because your reputation depends on the care your patients receive.",
-        "list": [
-          "Qualified nurses",
-          "Doctor-Led Care Protocols",
-          "Clinical Reporting Standards",
-          "Multilingual Communication",
-          "Cultural & Religious Sensitivity",
-          "Nurse availability day and night",
-          "Fast Patient Deployment",
-          "Transparent Collaboration"
-        ]
-      },
-      "section8": {
-        "title": "A Partnership That Makes Sense",
-        "subtitle": "No hiring. No management headaches.",
-        "description": "You gain a qualified nursing team without payroll, contracts, or supervision burden. You stay in control medically—we handle execution.",
-        "cta": "Explore Collaboration Models"
-      },
-      "section9": {
-        "title": "Practice Medicine Without Burnout",
-        "subtitle": "Let us handle the care execution. You focus on healing.",
-        "description": "Expand your reach. Improve outcomes. Protect your time and energy.",
-        "cta": "Let's Connect"
-      }
-    },
-    "benefits": {
-      "noTransportation": {
-        "title": "Zero Travel Burden",
-        "description": "Avoid the physical strain, exhaustion, and risks of ambulance or car transit, while completely skipping crowded clinic waiting rooms."
-      },
-      "timeSavings": {
-        "title": "Significant Time Savings",
-        "description": "Eliminate travel logistics and long clinic delays. Care fits seamlessly into your schedule without disrupting your day."
-      },
-      "painManagement": {
-        "title": "Immediate Comfort & Pain Relief",
-        "description": "Prevent the aggravation of pain, nausea, or dizziness caused by movement and transport. Rest comfortably while the doctor comes to you."
-      },
-      "familiarEnvironment": {
-        "title": "Care in a Familiar Space",
-        "description": "Receive a comprehensive medical assessment in the safety and psychological comfort of your own home, reducing stress and anxiety."
-      }
-    }
-  },
   "family": {
     "seo": {
       "title": "Elderly & Family Home Care Support in Marrakech | Sanad Care",
-      "description": "Caring for a parent? Sanad Care provides professional home nursing in Marrakech: medication management, elderly care, and a written summary every week.",
+      "description": "Caring for a parent? Sanad Care provides home nursing in Marrakech: medication management, elderly care and a weekly written summary for regular follow-up.",
       "keywords": [
         "Elderly care Marrakech",
         "Caregiver for parents Morocco",
@@ -1109,10 +959,10 @@
     },
     "heading": "Trusted Family Care in Marrakech",
     "subheading": "Home Nursing & Elderly Care for Your Parents in Marrakech",
-    "description": "Whether you live in Marrakech or thousands of kilometers away, your parents deserve safe, professional care. Our qualified nurses provide elderly care, medication management, and support at home — with a written summary every week that keeps the whole family informed, even from abroad.",
+    "description": "Whether you live in Marrakech or thousands of kilometers away, your parents deserve safe, professional care. Our qualified nurses provide elderly care, medication management, and support at home, with a weekly written summary for regular follow-up that keeps the whole family informed, even from abroad.",
     "cta": "Discover Family Care",
-    "badge": "Weekly written summary for the family",
-    "imageAlt": "Sanadcare nurse providing elderly care and home nursing for a senior with family in Marrakech",
+    "badge": "Weekly written summary for the family — regular follow-up",
+    "imageAlt": "Sanad Care nurse providing elderly care and home nursing for a senior with family in Marrakech",
     "page": {
       "section1": {
         "title": "The Weight of Loving Someone Who Needs Care",
@@ -1220,21 +1070,7 @@
       },
       "section6": {
         "title": "Families Like Yours Found Peace",
-        "subtitle": "Their words, not ours.",
-        "testimonials": [
-          {
-            "quote": "I finally sleep at night knowing Mama is cared for properly.",
-            "source": "Fatima, Marrakech"
-          },
-          {
-            "quote": "They treated my father like their own family. I will never forget that.",
-            "source": "Youssef, living abroad"
-          },
-          {
-            "quote": "I was drowning trying to do everything alone. They gave me my life back.",
-            "source": "Khadija, working mother"
-          }
-        ]
+        "subtitle": "Their words, not ours."
       },
       "section7": {
         "title": "Why Families in Marrakech Trust Us",
@@ -1269,8 +1105,8 @@
         "description": "Every nurse is qualified and trained in elderly and home care."
       },
       "familyUpdates": {
-        "title": "A written summary every week",
-        "description": "A clear written summary every week, wherever you are in the world."
+        "title": "A weekly written summary for regular follow-up",
+        "description": "For regular follow-up care: a clear written summary every week, wherever you are in the world."
       },
       "emergencyAvailability": {
         "title": "Availability day and night",
@@ -1302,7 +1138,7 @@
     "description": "Every patient deserves care that feels safe, private, and dignified. Our qualified nurses follow strict hygiene protocols and build a personalized care plan around your health, your comfort, and your home — so you can focus on recovery, not worry.",
     "cta": "Discover Patient Care",
     "badge": "Personalized care plan, reviewed with the doctor",
-    "imageAlt": "Sanadcare nurse following hygiene protocol for patient-centered home care in Marrakech",
+    "imageAlt": "Sanad Care nurse following hygiene protocol for patient-centered home care in Marrakech",
     "page": {
       "struggle": {
         "title": "You Deserve More Than Just Medicine",
@@ -1410,10 +1246,6 @@
           }
         }
       },
-      "testimonials": {
-        "title": "What Patients Tell Us",
-        "subtitle": "Real Stories of Transformation"
-      },
       "trust": {
         "title": "Why You Can Trust Us",
         "signals": [
@@ -1463,14 +1295,10 @@
       }
     }
   },
-  "testimonials": {
-    "heading": "What Our Patients Say",
-    "badge": "Testimonials"
-  },
   "contact": {
     "seo": {
-      "title": "Contact Sanad Care | Home Nursing in Marrakech",
-      "description": "Contact Sanad Care for home nursing in Marrakech. Call, WhatsApp, or send a message — we reply in English, French, or Arabic."
+      "title": "Contact Us for Home Nursing in Marrakech | Sanad Care",
+      "description": "Contact Sanad Care for home nursing in Marrakech. Call, WhatsApp or send a message and our team replies in English, French or Arabic. We are here to help."
     },
     "title": "Contact Us",
     "intro": "Need nursing care? Write to us.",
@@ -1479,6 +1307,7 @@
     "socialLabel": "Social Media",
     "addressLabel": "Address",
     "form": {
+      "privacyNote": "By sending this form you accept our privacy policy.",
       "name": "Name",
       "email": "Email",
       "subject": "Subject",
@@ -1500,7 +1329,7 @@
     "social": {
       "facebook": "Go to Facebook",
       "instagram": "Go to Instagram",
-      "whatsapp": "Go to Whatsapp",
+      "whatsapp": "Go to WhatsApp",
       "twitter": "Go to Twitter",
       "google": "Read our reviews on Google"
     },
@@ -1509,7 +1338,7 @@
   },
   "faq": {
     "seo": {
-      "title": "Frequently Asked Questions | Sanad Care",
+      "title": "Home Nursing in Marrakech: Your FAQs Answered | Sanad Care",
       "description": "Answers to common questions about home nursing in Marrakech: services, pricing, booking, nurses, elderly and post-surgery care, coverage, and emergencies."
     },
     "heading": "Frequently Asked Questions",
@@ -1549,7 +1378,7 @@
     "bookingQuestion1": "How do I book a nurse?",
     "bookingAnswer1": "You can book through our website contact form, by calling us directly, or by sending a WhatsApp message. Tell us what type of care you need, the patient's condition, your location, and your preferred schedule. We typically confirm and assign a nurse within a few hours.",
     "bookingQuestion2": "How quickly can a nurse arrive?",
-    "bookingAnswer2": "For urgent requests, we can often dispatch a nurse within 1–3 hours depending on availability and your location in Marrakech. For planned care, we recommend booking at least 24 hours in advance to ensure the best nurse match for your needs.",
+    "bookingAnswer2": "For urgent requests, we dispatch a nurse in under 2 hours depending on availability and your location in Marrakech. For planned care, we recommend booking at least 24 hours in advance to ensure the best nurse match for your needs.",
     "bookingQuestion3": "Can I book a nurse for just one visit?",
     "bookingAnswer3": "Yes. We offer single-visit bookings for one-time needs like an injection, a wound dressing change, or a health check. There is no obligation to commit to a long-term plan.",
     "bookingQuestion4": "Can I book regular visits?",
@@ -1557,16 +1386,16 @@
     "bookingQuestion5": "Can I request a specific nurse?",
     "bookingAnswer5": "Yes. If you've had a positive experience with a particular nurse, you can request them for future visits. We do our best to accommodate preferences, as continuity is important for trust and quality care.",
     "bookingQuestion6": "What if I need to cancel or reschedule?",
-    "bookingAnswer6": "We understand plans change. We ask for at least 6 hours' notice for cancellations or reschedules. Late cancellations or no-shows may incur a fee. Contact us as early as possible and we will do our best to accommodate changes.",
+    "bookingAnswer6": "We understand plans change. Cancellation is free if you tell us before the nurse is dispatched; if the nurse is already on the way or has arrived, a travel fee applies. We appreciate as much notice as possible — ideally 6 hours or more.",
     "pricingAndPayment": "Pricing & Payment",
     "pricingQuestion1": "How much do your services cost?",
     "pricingAnswer1": "Pricing depends on the type of service, duration, frequency, and time of day. A single injection visit is priced differently from an 8-hour elderly care shift or overnight post-surgical monitoring. Contact us with your specific needs and we will provide a clear, upfront quote with no hidden fees.",
     "pricingQuestion2": "Do you charge extra for nights, weekends, or holidays?",
     "pricingAnswer2": "Night shifts (after 8 PM), weekend visits, and public holiday visits may carry a modest surcharge to reflect the unsociable hours. We always inform you of any surcharge before confirming the booking.",
     "pricingQuestion3": "What payment methods do you accept?",
-    "pricingAnswer3": "We accept cash, bank transfer, and mobile payment options. Payment is typically due at the time of service for single visits, or on an agreed schedule for ongoing care plans. We provide receipts for all transactions.",
+    "pricingAnswer3": "We accept cash or bank transfer only. Payment is typically due at the time of service for single visits, or on an agreed schedule for ongoing care plans. We provide receipts for all transactions.",
     "pricingQuestion4": "Does insurance cover your services?",
-    "pricingAnswer4": "Some private insurance plans and mutual health funds in Morocco may partially cover home nursing services when prescribed by a doctor. We provide detailed invoices and care reports that you can submit to your insurer. We recommend checking with your insurance provider for your specific coverage terms.",
+    "pricingAnswer4": "We are not affiliated with AMO, CNSS or any insurer and cannot guarantee reimbursement — coverage depends on your own plan. Some private insurance plans and mutual health funds in Morocco may partially cover home nursing services when prescribed by a doctor. We provide detailed invoices and care reports to support your claim. Check with your insurer for your specific coverage terms.",
     "pricingQuestion5": "Do you offer plans for long-term care?",
     "pricingAnswer5": "For regular follow-up — several visits a week, or extended post-surgical recovery — tell us the situation and we confirm the price in writing before the first visit.",
     "nursesAndQualifications": "Our Nurses & Qualifications",
@@ -1663,264 +1492,10 @@
     "coverageQuestion3": "Do you serve hotels and riads in the Medina?",
     "coverageAnswer3": "Yes. We are very familiar with navigating the Medina and regularly visit patients in riads and hotels within the old city. We coordinate arrival logistics so the nurse reaches you efficiently, even in areas inaccessible by car."
   },
-  "venipuncture": {
-    "meta": {
-      "title": "At-Home Blood Test in Marrakech | Qualified Nurse",
-      "description": "Qualified nurse for blood tests at home in Marrakech. For patients, gym members and tourists. Home and hotel visits; results in 24-48h.",
-      "ogTitle": "At-Home Blood Test in Marrakech — Home & Hotel Visits",
-      "ogDescription": "Professional blood draw at home or at your hotel in Marrakech, available in English, Arabic and French."
-    },
-    "schema": {
-      "businessName": "At-Home Blood Test Marrakech — Qualified Nurse",
-      "serviceName": "Home Blood Draw Service Marrakech",
-      "testComplete": "Complete Blood Panel",
-      "testSports": "Sports Blood Panel",
-      "offerGymName": "Partner gym members",
-      "offerGymDesc": "Preferred rate for partner gym members in Marrakech, confirmed in writing.",
-      "offerGymPriceDesc": "Confirmed in writing before the visit.",
-      "offerTouristName": "Tourist Hotel Service",
-      "offerTouristDesc": "Home and hotel visits in Marrakech for tourists.",
-      "bloodTestName": "Home Blood Draw",
-      "bloodTestDesc": "Professional blood draw performed at home, hotel, or office in Marrakech.",
-      "prepPrescription": "Medical prescription required",
-      "prepFasting": "Fasting may be required depending on tests",
-      "normalRange": "Results within 24-48h",
-      "breadcrumbHome": "Home",
-      "breadcrumbPage": "Home Blood Test",
-      "eligibleGymMember": "Gym Member",
-      "eligibleTourist": "Tourist",
-      "validForGyms": "Partner Gyms in Marrakech",
-      "availableAtHotels": "Hotels and Riads in Marrakech",
-      "specialtyPhlebotomy": "Phlebotomy",
-      "serviceTypeHomeVisit": "Home Visit",
-      "contactTypeBooking": "Booking",
-      "contactTypeWhatsapp": "WhatsApp Booking",
-      "paymentAccepted": "Cash, Bank transfer",
-      "offerCatalogName": "Blood Draw Services"
-    },
-    "hero": {
-      "badge": "Home Blood Test Marrakech",
-      "title": "At-Home Blood Test in Marrakech | Qualified Nurse",
-      "subtitle": "For patients, gym members and tourists. Home and hotel visits in Marrakech; results in 24-48h.",
-      "ctaWhatsapp": "Book via WhatsApp",
-      "ctaPhone": "Call Now",
-      "badges": {
-        "hours": "7 Days/Week — 7am to 10pm",
-        "gym": "Partner gyms",
-        "tourism": "Hotel Visits for Tourists"
-      },
-      "trustText": "Blood tests at home across Marrakech"
-    },
-    "whyUs": {
-      "badge": "Why Choose Us",
-      "heading": "Excellence in Home Blood Collection",
-      "description": "A professional, human-centered blood draw service adapted to every patient profile in Marrakech.",
-      "features": {
-        "certified": {
-          "title": "Qualified Nurse",
-          "description": "Qualified professional with single-use sterile equipment and strict hygiene protocols."
-        },
-        "hours": {
-          "title": "Extended hours",
-          "description": "7 days a week, 7am to 10pm. Weekend appointments available."
-        },
-        "multilingual": {
-          "title": "Trilingual Service",
-          "description": "English, French and Arabic. Perfect for expats, tourists and international patients."
-        },
-        "hotel": {
-          "title": "Home & Hotel Visits",
-          "description": "We come to your home, hotel, riad or office anywhere in Marrakech."
-        },
-        "gym": {
-          "title": "Partner gyms",
-          "description": "Partner of gyms in Marrakech: members get a preferred rate, confirmed in writing."
-        },
-        "results": {
-          "title": "Results in 24-48h",
-          "description": "Secure delivery by email or WhatsApp."
-        }
-      }
-    },
-    "gym": {
-      "badge": "Sports & Performance Program",
-      "heading": "Partner of Marrakech gyms",
-      "description": "Do you train seriously? Get a blood panel suited to your goals, with a preferred rate for members of a partner gym — confirmed in writing.",
-      "discountBadge": "Preferred rate for partner gym members",
-      "panelsHeading": "Recommended Blood Panels for Athletes",
-      "panelsSub": "Key analyses to monitor your health and maximize your performance.",
-      "panels": {
-        "nfs": {
-          "title": "CBC + Ferritin",
-          "desc": "Anemia, fatigue and endurance capacity",
-          "freq": "Every 6 months"
-        },
-        "vitd": {
-          "title": "Vitamin D",
-          "desc": "Bone strength and prevention follow-up",
-          "freq": "Every 6 months"
-        },
-        "hormones": {
-          "title": "Testosterone / Cortisol",
-          "desc": "Hormonal balance and overtraining",
-          "freq": "Every 3-6 months"
-        },
-        "crp": {
-          "title": "CRP + CK",
-          "desc": "Inflammation and muscle recovery",
-          "freq": "Post-competition"
-        },
-        "lipids": {
-          "title": "Lipid Profile",
-          "desc": "Cardiovascular health",
-          "freq": "Annual"
-        },
-        "liver": {
-          "title": "Liver Panel",
-          "desc": "Supplement tolerance and organ function",
-          "freq": "Annual"
-        }
-      },
-      "howItWorks": "How the Gym Discount Works",
-      "steps": {
-        "show": {
-          "title": "Show your card",
-          "desc": "Present your partner gym membership card."
-        },
-        "book": {
-          "title": "Book",
-          "desc": "Contact us by phone or WhatsApp to schedule."
-        },
-        "save": {
-          "title": "Preferred rate applied",
-          "desc": "The preferred rate is confirmed in writing for your blood test."
-        }
-      },
-      "cta": "Book now"
-    },
-    "tourism": {
-      "badge": "Medical Tourism",
-      "heading": "Blood Test for Tourists in Marrakech",
-      "subheading": "Don't waste your vacation in a lab queue. We come to your hotel.",
-      "description": "Professional home blood draw service for tourists staying in Marrakech. English-speaking nurse, sterile equipment, results in 24-48h delivered to your email. We visit all hotels and riads.",
-      "reasons": {
-        "preTravel": "Pre-travel health check before a long trip",
-        "postTravel": "Post-travel screening after rural or desert visits",
-        "extended": "Routine monitoring during extended stay",
-        "medication": "Medication level checks (thyroid, anticoagulants)",
-        "illness": "Food poisoning or illness follow-up",
-        "visa": "Visa or travel insurance medical requirements"
-      },
-      "cta": "Book as a Tourist",
-      "imageAlt": "Sanad Care nurse at a hotel or riad in Marrakech providing home nursing care to a tourist during their stay"
-    },
-    "profiles": {
-      "heading": "Who Is This For? — Our Blood Draw Services",
-      "description": "A service tailored to every patient, from seniors to athletes, pregnant women and tourists.",
-      "seniors": {
-        "title": "Home Patients & Seniors",
-        "description": "Post-operative blood draws, diabetes and cholesterol monitoring. No more waiting rooms."
-      },
-      "pregnant": {
-        "title": "Pregnant Women",
-        "description": "Prenatal blood monitoring at home in a calm, safe environment."
-      },
-      "athletes": {
-        "title": "Athletes & Gym Members",
-        "description": "Sports panels with a preferred rate for partner gym members in Marrakech."
-      },
-      "tourists": {
-        "title": "Tourists & Travelers",
-        "description": "English service at your hotel or riad. Results by email for your doctor back home."
-      },
-      "busy": {
-        "title": "Professionals & Expats",
-        "description": "Flexible hours, discreet service. Early morning, evening or weekend appointments."
-      }
-    },
-    "howItWorks": {
-      "heading": "How It Works",
-      "description": "Your home blood test in Marrakech in 4 simple steps.",
-      "steps": {
-        "step1": {
-          "title": "Book",
-          "description": "By phone, WhatsApp or online form. Available 7 days a week."
-        },
-        "step2": {
-          "title": "Prepare",
-          "description": "Have your prescription and ID ready. Fast if required (we guide you)."
-        },
-        "step3": {
-          "title": "Nurse Arrives",
-          "description": "On time, in professional uniform, with single-use sterile equipment."
-        },
-        "step4": {
-          "title": "Results",
-          "description": "Samples transported to the lab. Results by email/WhatsApp within 24-48h."
-        }
-      }
-    },
-    "pricing": {
-      "heading": "Pricing",
-      "description": "The price depends on the service and the area; it is confirmed in writing before the visit.",
-      "tableHeading": "What to expect",
-      "services": {
-        "simple": "Simple Blood Draw (1-2 tubes)",
-        "complete": "Complete Blood Panel",
-        "sport": "Advanced Sports Panel",
-        "prenatal": "Prenatal Blood Panel"
-      },
-      "note": "Travel is arranged with the price, confirmed before the visit.",
-      "includesHeading": "What's included",
-      "includes": {
-        "travel": "Nurse travel to your location",
-        "equipment": "Single-use sterile equipment",
-        "results": "Results delivery within 24-48h",
-        "languages": "Service in French, Arabic and English",
-        "hotel": "Hotel visit option available"
-      },
-      "cta": "Book Now",
-      "disclaimer": "Laboratory analysis fees are yours and depend on the chosen lab. Payment in cash or by bank transfer."
-    },
-    "areas": {
-      "heading": "Service Areas in Marrakech",
-      "description": "We cover all neighborhoods of Marrakech and surrounding areas.",
-      "gueliz": "Gueliz",
-      "hivernage": "Hivernage",
-      "menara": "Menara",
-      "sidiGhanem": "Sidi Ghanem",
-      "palmeraie": "Palmeraie",
-      "targa": "Targa",
-      "massira": "Massira",
-      "daoudiate": "Daoudiate",
-      "medina": "Medina",
-      "kasbah": "Kasbah",
-      "hotelNote": "We also visit all hotels and riads in Marrakech on request."
-    },
-    "faq": {
-      "heading": "Frequently Asked Questions",
-      "q1": "How much does an at-home blood test cost in Marrakech?",
-      "a1": "The price depends on the service and the area; it is confirmed in writing before the visit, for gym members too.",
-      "q2": "Do I need a prescription for a blood test in Morocco?",
-      "a2": "Yes, a medical prescription is mandatory for all blood draws in Morocco. It ensures the legality of the procedure and facilitates insurance reimbursement.",
-      "q3": "How do partner gym members get the preferred rate?",
-      "a3": "Show your partner gym membership card when booking; the preferred rate is confirmed in writing.",
-      "q4": "Do you visit hotels in Marrakech?",
-      "a4": "Absolutely. We offer a dedicated service for tourists in hotels and riads across Marrakech. Available in English, French and Arabic.",
-      "q5": "How quickly will I receive my results?",
-      "a5": "Results are generally available within 24 to 48 business hours. We send them by email or WhatsApp according to your preference.",
-      "q6": "Does the nurse speak English?",
-      "a6": "Yes, our service is trilingual: English, French and Arabic. Ideal for expats and tourists in Marrakech.",
-      "q7": "Is the home blood test reimbursable?",
-      "a7": "In Morocco, home nursing care may be partially covered depending on your insurance. We provide a detailed care sheet for reimbursement. Tourists receive an invoice for travel insurance claims.",
-      "q8": "Which laboratories do you work with?",
-      "a8": "We transport your samples to the laboratory of your choice in Marrakech or to our trusted partner laboratories."
-    }
-  },
   "request": {
     "seo": {
-      "title": "Request Care and Get a Price | Sanad Care",
-      "description": "Fill in the form in a minute and receive your written price on WhatsApp in under an hour."
+      "title": "Request Home Nursing Care & Get a Price | Sanad Care",
+      "description": "Fill in the form in a minute and receive your written price on WhatsApp in under an hour. Tell us what you need and we will get back to you quickly."
     },
     "title": "Request care and get a price",
     "subtitle": "Fill in the form in a minute and receive your written price on WhatsApp in under an hour.",
@@ -1988,6 +1563,7 @@
     "successTitle": "WhatsApp opened",
     "successMessage": "Send the pre-filled message to receive your written price.",
     "popupBlocked": "Allow pop-ups to open WhatsApp automatically, or use the button below.",
+    "popupBlockedTitle": "WhatsApp was blocked",
     "copyLink": "Copy link",
     "openWhatsapp": "Open WhatsApp",
     "copied": "Link copied",

@@ -4,7 +4,7 @@ import { Flex, Text } from "@pillar-ui/core";
 import { ChevronDown } from "@pillar-ui/icons";
 import Image from "next/image";
 import { useParams } from "next/navigation";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { DropdownMenu } from "radix-ui";
 import { useTransition } from "react";
 import { LOCALES } from "@/constants/locale";
@@ -27,6 +27,7 @@ const LanguageMenu = ({ language }: LanguageProps) => {
   const pathname = usePathname();
   const params = useParams<{ locale: LocaleKey }>();
   const locale = useLocale();
+  const t = useTranslations("header");
 
   function onSelectChange(locale: LocaleKey) {
     const query =
@@ -48,18 +49,13 @@ const LanguageMenu = ({ language }: LanguageProps) => {
   return (
     <DropdownMenu.Root>
       <DropdownMenu.Trigger asChild>
-        <button type="button" className="language--trigger">
+        <button type="button" className="language--trigger" aria-label={t("changeLanguage")}>
           <Flex as="span" items="center" gap="3" className="menu-button--item">
-            <Image
-              width="22"
-              height="15"
-              src={`/flags/${locale}.svg`}
-              alt={language[locale as LocaleKey]}
-            />
+            <Image width="22" height="15" src={`/flags/${locale}.svg`} alt="" aria-hidden="true" />
             <Text className="language-txt" as="span" size="3" weight="5">
               {language[locale as LocaleKey]}
             </Text>
-            <ChevronDown width={16} />
+            <ChevronDown width={16} aria-hidden="true" focusable="false" />
           </Flex>
         </button>
       </DropdownMenu.Trigger>
@@ -75,7 +71,13 @@ const LanguageMenu = ({ language }: LanguageProps) => {
                   gap="2"
                   className="menu-button--item"
                 >
-                  <Image width="22" height="15" src={`/flags/${lang}.svg`} alt={language[lang]} />
+                  <Image
+                    width="22"
+                    height="15"
+                    src={`/flags/${lang}.svg`}
+                    alt=""
+                    aria-hidden="true"
+                  />
                   <Text size="3" weight="5">
                     {language[lang]}
                   </Text>

@@ -28,14 +28,16 @@ export const useHeaderLinks = () => {
   return links.filter(({ href }) => href !== IV_PAGE_HREF);
 };
 
-/** Forms column in the footer: care request + healthcare document. */
+/** Forms column in the footer: care request + healthcare document + FAQ. */
 export const useFormLinks = () => {
   const t = useTranslations("nav");
+  const tFooter = useTranslations("footer");
   const locale = useLocale();
   const requestHref = locale === "en" ? "/request" : "/demande";
 
   return [
     { href: requestHref, label: t("request") },
     { href: "/document", label: t("document") },
+    { href: "/faq", label: tFooter("links.faq") },
   ];
 };

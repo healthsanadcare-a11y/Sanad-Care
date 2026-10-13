@@ -3,10 +3,12 @@
 import { IconButton, Spinner } from "@pillar-ui/core";
 import { useBool } from "@pillar-ui/hooks";
 import { Moon, Sun } from "@pillar-ui/icons";
+import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
 import { useEffect } from "react";
 
 export const Switcher = () => {
+  const t = useTranslations("header");
   const { value: mounted, setTrue } = useBool(false);
   const { resolvedTheme, setTheme } = useTheme();
 
@@ -32,7 +34,7 @@ export const Switcher = () => {
       size="4"
       onClick={() => setTheme(nextMode)}
       icon={!mounted ? <Spinner /> : icon}
-      title={`Switch to ${nextMode} Mode`}
+      title={nextMode === "dark" ? t("switchToDark") : t("switchToLight")}
     />
   );
 };

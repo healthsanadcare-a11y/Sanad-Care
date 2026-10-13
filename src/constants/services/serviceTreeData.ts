@@ -98,8 +98,8 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "الطبيب يصف لك المحلول المناسب، ويركّبه ممرض مؤهل يبقى بجانبك من البداية إلى النهاية، في المنزل أو الفندق أو الرياض.",
     },
     metaTitle: {
-      en: "IV Vitamin Therapy in Marrakech, on Prescription | Sanad Care IV",
-      fr: "Vitaminothérapie à Marrakech sur prescription | Sanad Care IV",
+      en: "IV Vitamin Therapy at Home in Marrakech | Sanad Care IV",
+      fr: "Vitaminothérapie IV à Marrakech sur prescription | Sanad Care",
       ar: "العلاج بالفيتامينات في مراكش بوصفة طبية | Sanad Care IV",
     },
     metaDescription: {
@@ -1043,8 +1043,8 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
           a: "Nos infirmiers s'occupent des injections, perfusions, pansements simples et complexes, prises de sang, et du suivi des constantes.",
         },
         {
-          q: "Proposez-vous des interventions d'urgence à Marrakech ?",
-          a: "Oui, nos équipes peuvent intervenir à domicile ou à l'hôtel pour des soins prescrits ou des évaluations cliniques.",
+          q: "Avez-vous des infirmiers anglophones pour les touristes ?",
+          a: "Oui, nos infirmiers sont multilingues — anglais, français et arabe — pour accompagner les résidents et les touristes de passage à Marrakech.",
         },
       ],
       ar: [
@@ -1377,13 +1377,13 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "ممرض مؤهل يأتيك بوصفة طبيبك، ويبقى معك دقائق بعد الحقنة للتأكد أن كل شيء بخير.",
     },
     metaTitle: {
-      en: "Injections at Home in Marrakech, on Prescription | Sanad Care",
-      fr: "Injections à domicile à Marrakech, sur prescription | Sanad Care",
+      en: "Injections at Home in Marrakech on Prescription | Sanad Care",
+      fr: "Injections à domicile ou à l'hôtel à Marrakech | Sanad Care",
       ar: "الحقن في المنزل بمراكش، بوصفة طبية | سند كير",
     },
     metaDescription: {
       en: "A qualified nurse comes to your home or hotel in Marrakech for a prescribed injection: intramuscular, subcutaneous or IV, on your doctor's prescription.",
-      fr: "Un infirmier qualifié se déplace à votre domicile ou hôtel à Marrakech pour une injection prescrite : intramusculaire, sous-cutanée ou intraveineuse, sur ordonnance.",
+      fr: "Un infirmier qualifié se déplace à votre domicile ou hôtel à Marrakech pour une injection prescrite : intramusculaire, sous-cutanée ou intraveineuse.",
       ar: "ممرض مؤهل يأتيك إلى البيت أو الفندق في مراكش لحقنة موصوفة: عضلي، تحت الجلد أو وريدي، حسب وصفة طبيبك.",
     },
     keywords: {
@@ -1837,13 +1837,13 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "متابعة تمريضية في البيت بعد الخروج من المستشفى، بتنسيق مع الطبيب المعالج.",
     },
     metaTitle: {
-      en: "Post-Hospital Follow-Up in Marrakech | Home Nursing After Discharge",
+      en: "Post-Hospital Follow-Up in Marrakech | Home Nursing Care",
       fr: "Suivi après sortie d'hôpital à Marrakech | Soins à domicile",
       ar: "المتابعة بعد الخروج من المستشفى بمراكش | تمريض منزلي",
     },
     metaDescription: {
       en: "Nursing follow-up at home in Marrakech after a hospital stay: dressing changes, injections, monitoring and weekly written summary for the family and the doctor.",
-      fr: "Suivi infirmier à domicile à Marrakech après une hospitalisation : pansements, injections, surveillance et synthèse écrite chaque semaine pour la famille et le médecin.",
+      fr: "Suivi infirmier à domicile à Marrakech après hospitalisation : pansements, injections, surveillance et synthèse hebdomadaire pour la famille et le médecin.",
       ar: "متابعة تمريضية في البيت بمراكش بعد الخروج من المستشفى: غيار الجروح، الحقن، مراقبة الحالة، وملخص مكتوب كل أسبوع للعائلة وللطبيب.",
     },
     keywords: {
@@ -2791,8 +2791,8 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
       ar: "مساعدة طبية للسياح مراكش | ممرض فندق مراكش",
     },
     metaDescription: {
-      en: "Medical assistance for tourists in Marrakech: qualified English-speaking nurses visit your hotel or riad for dressings, injections and IV hydration, on prescription.",
-      fr: "Assistance médicale pour touristes à Marrakech : un infirmier qualifié se déplace à votre hôtel ou riad pour pansements, injections et réhydratation, sur prescription.",
+      en: "Medical assistance for tourists in Marrakech: English-speaking nurses visit your hotel or riad for dressings, injections and IV hydration, on prescription.",
+      fr: "Assistance médicale pour touristes à Marrakech : infirmier à votre hôtel ou riad pour pansements, injections et réhydratation, sur prescription.",
       ar: "مساعدة طبية للسياح في مراكش: ممرض مؤهل يتحدث الإنجليزية يزورك في الفندق أو الرياض لغيار الجروح والحقن وتعويض السوائل، بوصفة طبية.",
     },
     keywords: {

@@ -5,9 +5,7 @@ import { Reveal } from "@/app/_components/reveal";
 
 const TourismHero = () => {
   const t = useTranslations();
-  const [titleLead, titleAccent] = t("tourism.page.hero.title")
-    .split("|")
-    .map((part) => part.trim());
+  const title = t("tourism.page.hero.title");
 
   return (
     <section className="tourism-hero" aria-labelledby="tourism-hero-title">
@@ -27,13 +25,7 @@ const TourismHero = () => {
               className="tourism-hero__title"
               id="tourism-hero-title"
             >
-              {titleLead}
-              {titleAccent ? (
-                <>
-                  {" "}
-                  <span className="tourism-hero__accent">{titleAccent}</span>
-                </>
-              ) : null}
+              {title}
             </Heading>
           </Reveal>
 

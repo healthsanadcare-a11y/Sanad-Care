@@ -1,5 +1,6 @@
 import { Button, Flex, Heading, Paper, Text } from "@pillar-ui/core";
 import { ArrowRight, CircleCheck } from "@pillar-ui/icons";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 
@@ -52,12 +53,12 @@ export const ServiceCard = ({
   return (
     <Paper corner="3" border className="delivery-feature service-card">
       <div className="service-card__media">
-        <img
+        <Image
           src={imageSrc}
           alt={title}
-          loading="lazy"
-          decoding="async"
-          style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          style={{ objectFit: "cover" }}
         />
         {hasMonthlyPlan ? (
           <span className="service-card__chip">{t("subscriptionChip")}</span>

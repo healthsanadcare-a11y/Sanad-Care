@@ -1,12 +1,13 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { SERVICE_TREE } from "@/constants/services/serviceTreeData";
 import ServiceDetail from "@/app/_components/pages/serviceDetail";
 import type { LocaleKey } from "@/types/localeProps.interface";
 import { BASE_URL } from "@/constants/domain";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
 import { buildPageMetadata } from "@/lib/page-metadata";
+import { buildMedicalBusinessNode } from "@/lib/business-schema";
 
 interface PageProps {
   params: Promise<{
@@ -16,6 +17,9 @@ interface PageProps {
 }
 
 const LOCALES: LocaleKey[] = ["en", "fr", "ar"];
+
+const getService = (slug: string) =>
+  Object.hasOwn(SERVICE_TREE, slug) ? SERVICE_TREE[slug] : undefined;
 
 export async function generateStaticParams() {
   const paramsList: { locale: string; slug: string }[] = [];
@@ -32,7 +36,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale, slug } = await params;
-  const item = SERVICE_TREE[slug];
+  const item = getService(slug);
 
   if (!item) {
     notFound();
@@ -51,6 +55,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   });
 }
 
+interface BuildGraphInput {
+  sharedFaqs: Array<{ q: string; a: string }>;
+  breadcrumbs: { home: string; services: string };
+  business: { name: string; description: string };
+}
+
 /**
  * Structured data for the service page.
  *
@@ -61,8 +71,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
  * Deliberately absent: `aggregateRating` and `review`. They would be
  * self-serving for our own business and Google ignores them there.
  */
-const buildGraph = (slug: string, loc: LocaleKey) => {
-  const item = SERVICE_TREE[slug];
+const buildGraph = (slug: string, loc: LocaleKey, input: BuildGraphInput) => {
+  const item = getService(slug)!;
   const title = item.title[loc] || item.title.en;
   const description = item.description[loc] || item.description.en;
   const pageUrl = `${BASE_URL}/${loc}/services/${slug}`;
@@ -83,11 +93,16 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
       "@type": "BreadcrumbList",
       "@id": `${pageUrl}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${BASE_URL}/${loc}` },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: input.breadcrumbs.home,
+          item: `${BASE_URL}/${loc}`,
+        },
         {
           "@type": "ListItem",
           position: 2,
-          name: "Services",
+          name: input.breadcrumbs.services,
           item: `${BASE_URL}/${loc}/services`,
         },
         { "@type": "ListItem", position: 3, name: item.shortTitle[loc] || item.shortTitle.en },
@@ -99,7 +114,7 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
       name: title,
       alternateName: item.shortTitle[loc] || item.shortTitle.en,
       description,
-      serviceType: "Home nursing",
+      serviceType: item.shortTitle[loc] || item.shortTitle.en,
       provider: { "@id": businessId },
       areaServed: [
         {
@@ -123,7 +138,7 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
         availableLanguage: ["fr", "en", "ar"],
         servicePhone: {
           "@type": "ContactPoint",
-          telephone: PERSONAL_INFO.phone,
+          telephone: PERSONAL_INFO.phoneE164,
           contactType: "customer service",
           availableLanguage: ["fr", "en", "ar"],
         },
@@ -133,24 +148,15 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
         : {}),
     },
     {
-      "@type": "MedicalBusiness",
-      "@id": businessId,
-      name: PERSONAL_INFO.name,
-      url: PERSONAL_INFO.domain,
-      telephone: PERSONAL_INFO.phone,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: PERSONAL_INFO.information.address,
-        addressLocality: "Marrakech",
-        addressCountry: "MA",
-      },
-      areaServed: { "@type": "City", name: "Marrakech" },
-      medicalSpecialty: "Nursing",
-      availableLanguage: ["fr", "en", "ar"],
+      ...buildMedicalBusinessNode({
+        name: input.business.name,
+        description: input.business.description,
+        areas: (item.areas[loc] || item.areas.en).map((area) => `${area}, Marrakech`),
+      }),
     },
   ];
 
-  const faqs = item.faqs[loc] || item.faqs.en;
+  const faqs = [...(item.faqs[loc] || item.faqs.en), ...input.sharedFaqs];
   if (faqs.length) {
     graph.push({
       "@type": "FAQPage",
@@ -168,7 +174,7 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
 
 export default async function Page({ params }: PageProps) {
   const { locale, slug } = await params;
-  const item = SERVICE_TREE[slug];
+  const item = getService(slug);
 
   if (!item) {
     notFound();
@@ -176,7 +182,22 @@ export default async function Page({ params }: PageProps) {
 
   setRequestLocale(locale);
   const loc = locale as LocaleKey;
-  const jsonLd = JSON.stringify(buildGraph(slug, loc)).replace(/</g, "\\u003c");
+  const t = await getTranslations({ locale, namespace: "services.detail" });
+  const tSeo = await getTranslations({ locale, namespace: "seo" });
+  const sharedFaqs = t.raw("faq.shared") as Array<{ q: string; a: string }>;
+  const jsonLd = JSON.stringify(
+    buildGraph(slug, loc, {
+      sharedFaqs,
+      breadcrumbs: {
+        home: t("breadcrumbs.home"),
+        services: t("breadcrumbs.services"),
+      },
+      business: {
+        name: tSeo("schemaBusinessName"),
+        description: tSeo("schemaBusinessDescription"),
+      },
+    }),
+  ).replace(/</g, "\\u003c");
 
   return (
     <>

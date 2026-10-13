@@ -11,8 +11,14 @@ const accordions = ({ faq }: FaqProps) => {
     <Accordion collapsible separate corner="4">
       {faq.map(({ key, question, answer, title }) => (
         <AccordionItem key={key} value={title}>
-          <AccordionButton className="faq--button">{question}</AccordionButton>
-          <AccordionPanel className="faq--answer">{answer}</AccordionPanel>
+          <h3 className="faq--question">
+            <AccordionButton id={`faq-${key}`} className="faq--button">
+              {question}
+            </AccordionButton>
+          </h3>
+          <AccordionPanel id={`faq-${key}`} className="faq--answer">
+            {answer}
+          </AccordionPanel>
         </AccordionItem>
       ))}
     </Accordion>

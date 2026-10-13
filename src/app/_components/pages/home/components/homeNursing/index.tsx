@@ -4,10 +4,10 @@ import type { CSSProperties } from "react";
 import { Link } from "@/i18n/navigation";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
 import { useLocale, useTranslations } from "next-intl";
-import { ServiceCard } from "@/app/_components/service-card";
 import { Reveal } from "@/app/_components/reveal";
+import { ServiceCard } from "@/app/_components/service-card";
 import { SERVICE_TREE } from "@/constants/services/serviceTreeData";
-import { LocaleKey } from "@/types/localeProps.interface";
+import type { LocaleKey } from "@/types/localeProps.interface";
 
 type CareCard = {
   title: string;
@@ -52,7 +52,7 @@ export function HomeNursingSeoSections() {
               .filter((item) => item.category === "pillar" || item.category === "service")
               .slice(0, 6)
               .map((item, i) => (
-                <Reveal key={i} variant="item" index={i}>
+                <Reveal key={item.slug} variant="item" index={i}>
                   <ServiceCard
                     title={item.title[locale] || item.title.en}
                     description={item.description[locale] || item.description.en}

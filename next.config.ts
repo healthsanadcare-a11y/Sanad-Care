@@ -1,9 +1,21 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
+const SCRIPT_SRC = [
+  "'self'",
+  "'unsafe-inline'",
+  "https://challenges.cloudflare.com",
+  "https://www.googletagmanager.com",
+  "https://www.google-analytics.com",
+];
+
+if (process.env.NODE_ENV === "development") {
+  SCRIPT_SRC.push("'unsafe-eval'");
+}
+
 const CONTENT_SECURITY_POLICY = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://www.googletagmanager.com https://www.google-analytics.com",
+  `script-src ${SCRIPT_SRC.join(" ")}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://www.google-analytics.com https://www.googletagmanager.com",
   "font-src 'self' data:",
@@ -39,6 +51,16 @@ const nextConfig: NextConfig = {
       {
         source: "/contact",
         destination: "/contact-us",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|fr|ar)/contact",
+        destination: "/:locale/contact-us",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|fr|ar)/venipuncture",
+        destination: "/:locale/services/blood-test-at-home-marrakech",
         permanent: true,
       },
       {

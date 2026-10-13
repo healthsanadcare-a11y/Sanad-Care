@@ -12,7 +12,6 @@ const STATIC_ROUTES = [
   "/privacy",
   "/services",
   "/tourism",
-  "/venipuncture",
   "/why-us",
 ];
 
@@ -33,12 +32,9 @@ const alternatesFor = (path: string) => ({
 });
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const lastModified = new Date();
-
   const staticEntries = STATIC_ROUTES.flatMap((route) => {
     return LOCALES.map((locale) => ({
       url: `${BASE_URL}/${locale}${route}`,
-      lastModified,
       changeFrequency: "weekly" as const,
       priority: route === "" ? 1 : 0.8,
       alternates: alternatesFor(route),
@@ -48,7 +44,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const serviceEntries = Object.values(SERVICE_TREE).flatMap((item) =>
     LOCALES.map((locale) => ({
       url: `${BASE_URL}/${locale}/services/${item.slug}`,
-      lastModified,
       changeFrequency: "monthly" as const,
       priority: item.category === "pillar" ? 0.9 : 0.7,
       alternates: alternatesFor(`/services/${item.slug}`),
@@ -57,7 +52,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const requestEntries = LOCALES.map((locale) => ({
     url: `${BASE_URL}/${locale}${REQUEST_PATHS[locale]}`,
-    lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.8,
     alternates: {

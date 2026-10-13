@@ -11,8 +11,14 @@ export function ServiceFaq({ items }: { items: Array<{ id: string; q: string; a:
     <Accordion collapsible separate corner="4">
       {items.map(({ id, q, a }) => (
         <AccordionItem key={id} value={id}>
-          <AccordionButton className="faq--button">{q}</AccordionButton>
-          <AccordionPanel className="faq--answer">{a}</AccordionPanel>
+          <h3 className="faq--question">
+            <AccordionButton id={`faq-${id}`} className="faq--button">
+              {q}
+            </AccordionButton>
+          </h3>
+          <AccordionPanel id={`faq-${id}`} className="faq--answer">
+            {a}
+          </AccordionPanel>
         </AccordionItem>
       ))}
     </Accordion>

@@ -9,7 +9,7 @@ const DocumentPage = ({ questions }: { questions: string[] }) => {
   const t = useTranslations("document");
 
   return (
-    <main className="section document-page">
+    <section className="section document-page">
       <div className="document-page__container">
         <Paper as="header" flow="4" p="5" corner="4" className="document-page__header">
           <Chips color="p" size="4">
@@ -25,7 +25,7 @@ const DocumentPage = ({ questions }: { questions: string[] }) => {
 
         <DocumentForm questions={questions} />
       </div>
-    </main>
+    </section>
   );
 };
 

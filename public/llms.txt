@@ -1,36 +1,35 @@
 # Sanad Care
 
-> Sanad Care is a home nursing and home healthcare provider based in Marrakech, Morocco. State-registered nurses (IDE) deliver medical care at home, in hotels, and in riads: elderly care, post-surgery recovery, IV therapy, injections, wound care, physiotherapy, chronic disease monitoring, and medical assistance for tourists. Available 24/7.
+> Sanad Care is a home nursing and home healthcare provider based in Marrakech, Morocco. State-registered nurses (IDE) deliver medical care at home, in hotels, and in riads: elderly care, post-surgery recovery, IV therapy, injections, wound care, physiotherapy, chronic disease monitoring, and medical assistance for tourists. Reachable 24/7.
 
 ## Services
 
 - **Home Nursing** (`/en/services`, `/fr/services`, `/ar/services`): 26 services including elderly care, post-operative care, injections and IV therapy at home, wound and pressure ulcer care, chronic disease monitoring, palliative care, newborn and postpartum care.
-- **Medical Tourism** (`/en/tourism`): medical assistance for tourists at their hotel or riad, including illness and injury follow-up and coordination with doctors.
-- **Blood Tests at Home** (`/en/venipuncture`): venipuncture service for patients, pregnant women, athletes (partner gym discounts), and tourists.
-- **Pre-Travel Health Questionnaire** (`/en/document`): form for visitors to share health details before arrival.
+- **Medical Tourism** (`/en/tourism`, `/fr/tourism`, `/ar/tourism`): medical assistance for tourists at their hotel or riad, including illness and injury follow-up and coordination with doctors.
+- **Blood Tests at Home** (https://www.sanadcare.ma/en/services/blood-test-at-home-marrakech): blood draw service for patients, athletes and tourists, at home or at the hotel.
+- **Care Request** (`/en/request`, `/fr/demande`, `/ar/demande`): request form; price confirmed in writing on WhatsApp.
 
-## Navigation
+## Pages
 
-- **Home**: `/` - Home nursing in Marrakech, 24/7.
-- **Services**: `/services` - All home nursing services and care programs.
-- **Tourism**: `/tourism` - Medical assistance for visitors.
-- **Venipuncture**: `/venipuncture` - Blood tests at home or hotel.
-- **Why Us**: `/why-us` - Standards, nurses, and coverage.
-- **Family**: `/family` - Guidance for families arranging care for a relative.
-- **Patient**: `/patient` - Patient-centered care approach.
-- **FAQ**: `/faq` - Answers about services, pricing, booking, and coverage.
-- **Contact**: `/contact-us` - Phone, WhatsApp, email, and message form.
-- **Privacy**: `/privacy` - Privacy policy.
+- **Home**: https://www.sanadcare.ma/fr (x-default), /en, /ar — home nursing in Marrakech, 24/7.
+- **Services**: https://www.sanadcare.ma/fr/services — all home nursing services and care programs.
+- **Why Us**: https://www.sanadcare.ma/fr/why-us — standards, nurses, and coverage.
+- **Family**: https://www.sanadcare.ma/fr/family — guidance for families arranging care for a relative.
+- **Patient**: https://www.sanadcare.ma/fr/patient — patient-centered care approach.
+- **Tourism**: https://www.sanadcare.ma/fr/tourism — medical assistance for visitors.
+- **FAQ**: https://www.sanadcare.ma/fr/faq — answers about services, pricing, booking, and coverage.
+- **Contact**: https://www.sanadcare.ma/fr/contact-us — phone, WhatsApp, email, and message form.
+- **Privacy**: https://www.sanadcare.ma/fr/privacy — privacy policy.
 
 ## Contact
 
 - Phone: +212 704 524 625 (24/7)
 - Email: health.sanadcare@gmail.com
 - WhatsApp: https://wa.me/212704524625
-- Address: N° 3 Immeuble Palmier 104, Lotissement Iguider 2, Rouidate, Marrakech, Morocco
+- Address: N° 3, Immeuble Palmier 104, Lotissement Iguider 2, Rouidate, Marrakech, Morocco
 
 ## Notes
 
-- Multilingual: English (`/en`), French (`/fr`), Arabic (`/ar`).
+- Locales: French (`/fr`, default and x-default), English (`/en`), Arabic (`/ar`).
 - Coverage area: Marrakech and surrounding areas; home visits within the city and to hotels and riads.
-- Pricing: per-session and monthly care programs; conditions described on each service page.
+- Pricing: confirmed in writing before the first visit; payment in cash or by bank transfer.

@@ -314,3 +314,15 @@
     transform: translateX(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-down-animation {
+    animation: none;
+  }
+
+  .menu-mobile-animation,
+  .mobile-menu-header,
+  .nested-list {
+    transition: none;
+  }
+}

@@ -16,7 +16,7 @@ export async function generateMetadata({
   return buildPageMetadata({
     locale,
     path: "/privacy",
-    title: `${t("title")} | Sanad Care`,
+    title: t("metaTitle"),
     description: t("metaDescription"),
   });
 }
@@ -60,6 +60,9 @@ const PrivacyPage = async ({ params }: { params: Promise<{ locale: string }> }) 
       ))}
 
       <Flex gap="4" wrap className="privacy__contact">
+        <Text as="p" size="4">
+          {PERSONAL_INFO.information.address}
+        </Text>
         <Text as="p" size="4">
           <a className="privacy__link" href={PERSONAL_INFO.contact.email}>
             {PERSONAL_INFO.email}

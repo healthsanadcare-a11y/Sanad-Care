@@ -72,8 +72,10 @@ const RequestForm = () => {
   const t = useTranslations("request");
   const [values, setValues] = useState<RequestValues>(EMPTY);
   const [showErrors, setShowErrors] = useState(false);
-  const [sent, setSent] = useState<string | null>(null);
+  const [sent, setSent] = useState<{ url: string; opened: boolean } | null>(null);
   const [copied, setCopied] = useState(false);
+  const today = new Date().toISOString().slice(0, 10);
+  const phoneDigits = values.phone.replace(/\D/g, "");
 
   const set = <K extends keyof RequestValues>(key: K, value: RequestValues[K]) =>
     setValues((current) => ({ ...current, [key]: value }));
@@ -116,14 +118,15 @@ const RequestForm = () => {
 
   const isValid =
     values.name.trim() !== "" &&
-    values.phone.trim() !== "" &&
+    phoneDigits.length >= 8 &&
     values.forWhom !== "" &&
     values.age.trim() !== "" &&
     values.area.trim() !== "" &&
     values.type !== "" &&
     values.when !== "" &&
-    (values.when !== "date" || values.date !== "") &&
+    (values.when !== "date" || values.date >= today) &&
     values.frequency !== "" &&
+    (values.type !== "night" || values.hours !== "") &&
     values.prescription !== "" &&
     values.consent;
 
@@ -137,15 +140,15 @@ const RequestForm = () => {
 
     setShowErrors(false);
     const url = `${PERSONAL_INFO.contact.whatsapp}?text=${encodeURIComponent(message)}`;
-    window.open(url, "_blank", "noopener,noreferrer");
-    setSent(url);
+    const opened = window.open(url, "_blank", "noopener,noreferrer");
+    setSent({ url, opened: Boolean(opened) });
     setCopied(false);
   };
 
   const onCopy = async () => {
     if (!sent) return;
     try {
-      await navigator.clipboard.writeText(sent);
+      await navigator.clipboard.writeText(sent.url);
       setCopied(true);
     } catch {
       setCopied(false);
@@ -170,7 +173,13 @@ const RequestForm = () => {
           <Alert color="d" title={t("required")} message={t("invalid")} />
         ) : null}
 
-        {sent ? <Alert color="su" title={t("successTitle")} message={t("successMessage")} /> : null}
+        {sent ? (
+          sent.opened ? (
+            <Alert color="su" title={t("successTitle")} message={t("successMessage")} />
+          ) : (
+            <Alert color="d" title={t("popupBlockedTitle")} message={t("popupBlocked")} />
+          )
+        ) : null}
 
         <Paper flow="4" as="section" aria-labelledby="request-info">
           <Heading as="h2" size="5" weight="6" id="request-info">
@@ -196,7 +205,7 @@ const RequestForm = () => {
                 autoComplete="tel"
                 maxLength={30}
                 dir="ltr"
-                isInvalid={invalid(values.phone.trim() !== "")}
+                isInvalid={invalid(phoneDigits.length >= 8)}
               />
             </FormController>
             <FormController label={t("info.forWhom")} required>
@@ -284,9 +293,10 @@ const RequestForm = () => {
                 <Input
                   name="date"
                   type="date"
+                  min={today}
                   value={values.date}
                   onChange={(e) => set("date", e.target.value)}
-                  isInvalid={invalid(values.date !== "")}
+                  isInvalid={invalid(values.date !== "" && values.date >= today)}
                 />
               </FormController>
             ) : null}
@@ -364,7 +374,7 @@ const RequestForm = () => {
               name="consent"
               checked={values.consent}
               onChange={(e) => set("consent", e.target.checked)}
-              aria-describedby="request-consent-text"
+              aria-label={t("consent.text")}
             />
             <Text as="p" size="3" color="b" low id="request-consent-text">
               {t("consent.text")}
@@ -386,7 +396,7 @@ const RequestForm = () => {
               <>
                 <Button
                   as="a"
-                  href={sent}
+                  href={sent.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   variant="soft"

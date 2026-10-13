@@ -6,6 +6,7 @@ import { Envelop, Message, Send, User } from "@pillar-ui/icons";
 import { useLocale, useTranslations } from "next-intl";
 import React, { useActionState, useEffect, useRef } from "react";
 import { sendMail } from "@/app/_components/pages/contactUs/action/contact";
+import { Link } from "@/i18n/navigation";
 import type { LocaleKey } from "@/types/localeProps.interface";
 import type { FormState, StatusProps } from "./contact.type";
 
@@ -169,6 +170,12 @@ const ContactForm = () => {
       >
         {t("send")}
       </Button>
+
+      <Text as="p" size="2" color="b" low className="contact-form__privacy">
+        <Link href="/privacy" className="link">
+          {t("privacyNote")}
+        </Link>
+      </Text>
     </form>
   );
 };

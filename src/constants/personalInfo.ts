@@ -1,6 +1,7 @@
 export const PERSONAL_INFO = {
   name: "Sanad Care",
   phone: "+212 704 524 625",
+  phoneE164: "+212704524625",
   personal: "+212 627 207 633",
   email: "health.sanadcare@gmail.com",
   domain: "https://www.sanadcare.ma",

@@ -6,14 +6,22 @@ import { Link } from "@/i18n/navigation";
 
 import Logo from "../../logo";
 import { LINKS } from "./qr-code.data";
+import { BASE_URL } from "@/constants/domain";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
 
-export const metadata: Metadata = {
-  title: "Sanad Care | Quick Links",
-  description:
-    "Quick links to contact Sanad Care: website, WhatsApp, phone, social media, and email.",
-  robots: { index: false, follow: false },
-};
+export async function generateMetadata({
+  params,
+}: PageProps<"/[locale]/qr-code">): Promise<Metadata> {
+  const { locale } = await params;
+
+  return {
+    title: "Sanad Care | Quick Links",
+    description:
+      "Quick links to contact Sanad Care: website, WhatsApp, phone, social media, and email.",
+    alternates: { canonical: `${BASE_URL}/${locale}/qr-code` },
+    robots: { index: false, follow: false },
+  };
+}
 
 const LOCALIZED_TITLES: Record<string, string> = {
   site: "site",

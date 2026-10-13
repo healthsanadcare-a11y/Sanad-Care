@@ -8,7 +8,7 @@ const IvPromo = () => {
   const t = useTranslations("home.iv");
 
   return (
-    <Paper as="section" flow="3" className="tourism-iv-promo">
+    <Paper as="section" flow="3" className="tourism-container tourism-iv-promo">
       <Flex justify="between" items="center" gap="4" wrap>
         <Paper flow="1">
           <Chips color="p" size="4">

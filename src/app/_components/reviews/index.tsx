@@ -11,33 +11,45 @@ import {
 } from "@pillar-ui/core";
 import { Google, Star } from "@pillar-ui/icons";
 import { useTranslations } from "next-intl";
+import type { Review } from "@/constants/reviews";
 import { GOOGLE_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_URL, REVIEWS } from "@/constants/reviews";
 
-/** Google shows relative dates, which rot; show the month instead. */
-// const formatReviewDate = (iso: string, locale: LocaleKey) => {
-//   const date = new Date(`${iso}T12:00:00Z`);
-//   if (Number.isNaN(date.getTime())) return iso;
-//   return new Intl.DateTimeFormat(locale, {
-//     month: "long",
-//     year: "numeric",
-//     timeZone: "UTC",
-//   }).format(date);
-// };
+/**
+ * A single verbatim Google review card: author, rating, source link.
+ * Shared by the home reviews section and the family testimonials section.
+ */
+export const ReviewCard = ({ review }: { review: Review }) => {
+  const t = useTranslations("reviews");
 
-// const Stars = ({ rating, label }: { rating: number; label: string }) => (
-//   <span className="reviews__stars" role="img" aria-label={label}>
-//     {[1, 2, 3, 4, 5].map((step) => (
-//       <Star
-//         key={step}
-//         width={15}
-//         strokeWidth={0}
-//         fill="currentColor"
-//         aria-hidden="true"
-//         className={step <= Math.round(rating) ? "reviews__star is-on" : "reviews__star"}
-//       />
-//     ))}
-//   </span>
-// );
+  return (
+    <Paper as="article" flow="4" p="5" corner="3" border className="reviews__card">
+      <Text as="blockquote" size="4" truncate="5" className="reviews__text">
+        {review.text}
+      </Text>
+      <Flex as="footer" justify="between" items="center" gap="3" className="reviews__meta">
+        <Flex direction="col" gap="1">
+          <Text as="span" weight="5" size="3">
+            {review.author}
+          </Text>
+          <Rating size="1" title={`(${review.rating})`} rating={review.rating} />
+        </Flex>
+
+        <IconButton
+          as="a"
+          href={review.link}
+          variant="mixed"
+          target="_blank"
+          rel="noopener noreferrer"
+          icon={<Google width="20" strokeWidth="3" aria-hidden="true" />}
+          title={t("viewOnGoogle")}
+        />
+      </Flex>
+      <Text as="p" size="2" color="b" low className="reviews__language">
+        {t("writtenIn", { language: t(`languages.${review.language}`) })}
+      </Text>
+    </Paper>
+  );
+};
 
 /**
  * Reviews published on the Sanad Care Google Business Profile.
@@ -47,12 +59,6 @@ import { GOOGLE_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_URL, REVIEWS } from "@
  * are unedited. No rating is shown unless the real profile figure is set — the
  * average of the few reviews displayed here is not the profile's rating.
  */
-// const formatRating = (value: number, locale: LocaleKey) =>
-//   new Intl.NumberFormat(locale, {
-//     minimumFractionDigits: 1,
-//     maximumFractionDigits: 1,
-//   }).format(value);
-
 const Reviews = () => {
   const t = useTranslations("reviews");
 
@@ -85,44 +91,7 @@ const Reviews = () => {
       {REVIEWS.length > 0 ? (
         <Grid cols={{ default: "1fr", sm: "1fr 1fr" }} gap="5">
           {REVIEWS.map((review) => (
-            <Paper
-              as="article"
-              key={review.id}
-              flow="4"
-              p="5"
-              corner="3"
-              border
-              className="reviews__card"
-            >
-              <Text as="blockquote" size="4" truncate="5" className="reviews__text">
-                {review.text}
-              </Text>
-              <Flex as="footer" justify="between" items="center" gap="3" className="reviews__meta">
-                <Flex direction="col" gap="1">
-                  <Text as="span" weight="5" size="3">
-                    {review.author}
-                  </Text>
-                  {/* <Stars rating={review.rating} label={`${review.rating} / 5`} />
-                  <Text as="span" size="2" color="b" low>
-                    {formatReviewDate(review.date, locale)}
-                  </Text> */}
-                  <Rating size="1" title={`(${review.rating})`} rating={review.rating} />
-                </Flex>
-
-                <IconButton
-                  as="a"
-                  href={review.link}
-                  variant="mixed"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  icon={<Google width="20" strokeWidth="3" aria-hidden="true" />}
-                  title={t("viewOnGoogle")}
-                />
-              </Flex>
-              <Text as="p" size="2" color="b" low className="reviews__language">
-                {t("writtenIn", { language: t(`languages.${review.language}`) })}
-              </Text>
-            </Paper>
+            <ReviewCard key={review.id} review={review} />
           ))}
         </Grid>
       ) : (
