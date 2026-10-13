@@ -10,9 +10,8 @@ import {
   Text,
 } from "@pillar-ui/core";
 import { Google, Star } from "@pillar-ui/icons";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { GOOGLE_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_URL, REVIEWS } from "@/constants/reviews";
-import type { LocaleKey } from "@/types/localeProps.interface";
 
 /** Google shows relative dates, which rot; show the month instead. */
 // const formatReviewDate = (iso: string, locale: LocaleKey) => {
@@ -56,7 +55,6 @@ import type { LocaleKey } from "@/types/localeProps.interface";
 
 const Reviews = () => {
   const t = useTranslations("reviews");
-  const locale = useLocale() as LocaleKey;
 
   if (REVIEWS.length === 0 && !GOOGLE_RATING) {
     return null;
