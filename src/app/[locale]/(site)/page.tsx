@@ -22,16 +22,16 @@ const CATALOG_SLUGS = [
   "nurse-at-home-marrakech",
   "post-surgery-care-marrakech",
   "elderly-care-marrakech",
-  "hospitalization-at-home-marrakech",
+  "post-hospital-follow-up-marrakech",
   "medical-assistance-tourists-marrakech",
-  "iv-therapy-marrakech",
+  "vitamin-therapy-marrakech",
 ];
 
 const PROCEDURE_SLUGS = [
   "blood-test-at-home-marrakech",
   "injection-at-home-marrakech",
   "wound-care-marrakech",
-  "iv-therapy-marrakech",
+  "vitamin-therapy-marrakech",
 ];
 
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -91,7 +91,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         url: BASE_URL,
         name: "Sanad Care",
         alternateName: "Sanad Care Morocco",
-        description: "24/7 Home Nursing and Medical Care in Marrakech",
+        description: "Home nursing and medical care in Marrakech",
         publisher: { "@id": `${BASE_URL}/#organization` },
         inLanguage: ["en", "fr", "ar"],
       },
@@ -111,7 +111,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         },
         image: `${BASE_URL}/og-image.jpg`,
         description:
-          "Leading home nursing and medical care provider in Marrakech, Morocco. Serving locals and international tourists with 24/7 professional healthcare at home, hotel, or private residence.",
+          "Home nursing and medical care provider in Marrakech, Morocco. Serving locals and international tourists with professional healthcare at home, hotel, or private residence.",
         foundingDate: "2026",
         numberOfEmployees: {
           "@type": "QuantitativeValue",
@@ -153,13 +153,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         ],
         image: [`${BASE_URL}/og-image.jpg`, `${BASE_URL}/images/hero/hero-care-portrait-9x16.avif`],
         description:
-          "Sanad Care provides professional home nursing services in Marrakech, Morocco. Our registered nurses deliver 24/7 medical care including elderly care, post-surgery recovery, IV therapy, wound care, blood tests, injections, and doctor home visits. Specialized medical assistance for tourists in hotels and riads.",
+          "Sanad Care provides professional home nursing services in Marrakech, Morocco. Our qualified nurses deliver medical care on prescription, including elderly care, post-surgery recovery, infusions, wound care, blood tests and injections. Specialized medical assistance for tourists in hotels and riads.",
         url: BASE_URL,
         telephone: PERSONAL_INFO.phone,
         email: PERSONAL_INFO.email,
-        priceRange: "$$",
-        currenciesAccepted: "MAD",
-        paymentAccepted: ["Cash", "Cheque", "Bank Transfer"],
+        paymentAccepted: ["Cash", "Bank Transfer"],
         isAcceptingNewPatients: true,
         sameAs: [GOOGLE_PROFILE_URL],
         medicalSpecialty: {
@@ -207,7 +205,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         availableService: PROCEDURE_SLUGS.map((slug) => {
           const item = SERVICE_TREE[slug];
           return {
-            "@type": slug === "iv-therapy-marrakech" ? "MedicalTherapy" : "MedicalProcedure",
+            "@type": slug === "vitamin-therapy-marrakech" ? "MedicalTherapy" : "MedicalProcedure",
             name: item.title[loc] || item.title.en,
             description: item.description[loc] || item.description.en,
           };

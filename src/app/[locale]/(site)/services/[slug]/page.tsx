@@ -2,11 +2,11 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { SERVICE_TREE } from "@/constants/services/serviceTreeData";
-import { getPacks } from "@/constants/services/packs";
 import ServiceDetail from "@/app/_components/pages/serviceDetail";
 import type { LocaleKey } from "@/types/localeProps.interface";
 import { BASE_URL } from "@/constants/domain";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
+import { buildPageMetadata } from "@/lib/page-metadata";
 
 interface PageProps {
   params: Promise<{
@@ -16,13 +16,6 @@ interface PageProps {
 }
 
 const LOCALES: LocaleKey[] = ["en", "fr", "ar"];
-
-/** schema.org expects full locale tags, not bare language codes. */
-const OG_LOCALES: Record<LocaleKey, string> = {
-  en: "en_US",
-  fr: "fr_FR",
-  ar: "ar_MA",
-};
 
 export async function generateStaticParams() {
   const paramsList: { locale: string; slug: string }[] = [];
@@ -48,51 +41,22 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const loc = locale as LocaleKey;
   const title = item.metaTitle[loc] || item.metaTitle.en;
   const description = item.metaDescription[loc] || item.metaDescription.en;
-  const canonicalUrl = `${BASE_URL}/${locale}/services/${slug}`;
 
-  return {
+  return buildPageMetadata({
+    locale,
+    path: `/services/${slug}`,
     title,
     description,
-    alternates: {
-      canonical: canonicalUrl,
-      languages: {
-        en: `${BASE_URL}/en/services/${slug}`,
-        fr: `${BASE_URL}/fr/services/${slug}`,
-        ar: `${BASE_URL}/ar/services/${slug}`,
-        "x-default": `${BASE_URL}/en/services/${slug}`,
-      },
-    },
-    openGraph: {
-      title,
-      description,
-      url: canonicalUrl,
-      images: [
-        {
-          url: "/og-image.jpg",
-          width: 1200,
-          height: 630,
-          alt: title,
-        },
-      ],
-      type: "website",
-      locale: OG_LOCALES[loc],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: ["/og-image.jpg"],
-    },
-  };
+    imageAlt: title,
+  });
 }
 
 /**
  * Structured data for the service page.
  *
  * All 26 pages are a `Service`; condition pages add an `about: MedicalCondition`
- * rather than claiming to BE a medical condition. Monthly plans are modelled as
- * `Offer` with a `UnitPriceSpecification` billing duration so the recurring
- * nature is machine-readable.
+ * rather than claiming to BE a medical condition. No prices are published, so
+ * the Service deliberately carries no `offers`.
  *
  * Deliberately absent: `aggregateRating` and `review`. They would be
  * self-serving for our own business and Google ignores them there.
@@ -103,8 +67,6 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
   const description = item.description[loc] || item.description.en;
   const pageUrl = `${BASE_URL}/${loc}/services/${slug}`;
   const businessId = `${BASE_URL}/#business`;
-
-  const packs = getPacks(item.packs);
 
   const graph: Record<string, unknown>[] = [
     {
@@ -139,11 +101,22 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
       description,
       serviceType: "Home nursing",
       provider: { "@id": businessId },
-      areaServed: {
-        "@type": "City",
-        name: "Marrakech",
-        containedInPlace: { "@type": "Country", name: "Morocco" },
-      },
+      areaServed: [
+        {
+          "@type": "City",
+          name: "Marrakech",
+          containedInPlace: { "@type": "Country", name: "Morocco" },
+        },
+        ...(item.areas[loc] || item.areas.en).map((area) => ({
+          "@type": "Place",
+          name: `${area}, Marrakech`,
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Marrakech",
+            addressCountry: "MA",
+          },
+        })),
+      ],
       availableChannel: {
         "@type": "ServiceChannel",
         serviceType: "Home visit",
@@ -155,24 +128,6 @@ const buildGraph = (slug: string, loc: LocaleKey) => {
           availableLanguage: ["fr", "en", "ar"],
         },
       },
-      ...(packs.length
-        ? {
-            offers: packs.map((pack) => ({
-              "@type": "Offer",
-              "@id": `${pageUrl}#pack-${pack.id}`,
-              name: pack.name[loc] || pack.name.en,
-              price: pack.priceMad,
-              priceCurrency: "MAD",
-              priceSpecification: {
-                "@type": "UnitPriceSpecification",
-                price: pack.priceMad,
-                priceCurrency: "MAD",
-                billingDuration: "P1M",
-              },
-              offeredBy: { "@id": businessId },
-            })),
-          }
-        : {}),
       ...(item.category === "condition"
         ? { about: { "@type": "MedicalCondition", name: title } }
         : {}),

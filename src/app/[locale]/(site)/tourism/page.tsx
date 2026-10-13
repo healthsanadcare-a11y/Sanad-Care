@@ -12,7 +12,6 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/tourism"
     path: "/tourism",
     title: t("title"),
     description: t("description"),
-    ogTitle: t("og_title"),
   });
 }
 const page = async ({ params }: PageProps<"/[locale]/tourism">) => {

@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { BASE_URL } from "@/constants/domain";
-import { LOCALES } from "@/constants/locale";
 
 const OG_LOCALES: Record<string, string> = {
-  en: "en_US",
-  fr: "fr_FR",
+  en: "en",
+  fr: "fr_MA",
   ar: "ar_MA",
 };
 
@@ -39,8 +38,12 @@ export function buildPageMetadata({
     alternates: {
       canonical,
       languages: {
-        ...Object.fromEntries(LOCALES.map((l) => [l, `${BASE_URL}/${l}${path}`])),
-        "x-default": `${BASE_URL}/en${path}`,
+        // Reciprocated x-default block: fr-MA / ar-MA / en, with the French
+        // version as x-default (main market).
+        en: `${BASE_URL}/en${path}`,
+        "fr-MA": `${BASE_URL}/fr${path}`,
+        "ar-MA": `${BASE_URL}/ar${path}`,
+        "x-default": `${BASE_URL}/fr${path}`,
       },
     },
     openGraph: {

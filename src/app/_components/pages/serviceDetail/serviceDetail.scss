@@ -23,14 +23,6 @@
   max-width: var(--sd-measure);
 }
 
-.sd__eyebrow {
-  margin: 0;
-  color: var(--P11);
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
 .sd__title {
   margin: 0;
   text-wrap: balance;
@@ -225,6 +217,16 @@
   color: var(--B10);
 }
 
+.sd-checks--areas {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .sd-checks--areas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 .sd-check__dash {
   flex: none;
   width: 0.6rem;
@@ -261,15 +263,6 @@
   gap: 0.5rem;
 }
 
-.sd-procedure__price {
-  margin: 0;
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--B12);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
 .sd-quote {
   display: grid;
   gap: 0.4rem;
@@ -277,48 +270,6 @@
   border: 1px dashed var(--B7);
   border-radius: 0.9rem;
   background: var(--B2);
-}
-
-/* --- Monthly plans ------------------------------------------------------ */
-
-.sd-packs {
-  margin-block-start: 0.35rem;
-}
-
-.sd-pack {
-  position: relative;
-  background: var(--B2);
-}
-
-.sd-pack--featured {
-  border-color: var(--P8);
-}
-
-.sd-pack__badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  width: fit-content;
-  padding: 0.2rem 0.55rem;
-  border-radius: 999px;
-  background: var(--P3);
-  color: var(--P12);
-  font-size: 0.72rem;
-  font-weight: 600;
-}
-
-.sd-pack__price {
-  margin: 0;
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: var(--B12);
-  font-variant-numeric: tabular-nums;
-
-  span {
-    font-size: 0.85rem;
-    font-weight: 500;
-    color: var(--B10);
-  }
 }
 
 /* --- Process steps ------------------------------------------------------ */
@@ -425,17 +376,9 @@
 /* --- RTL ---------------------------------------------------------------- */
 
 /* Arabic needs more vertical room and no letter tracking. */
-[dir="rtl"] .sd__eyebrow {
-  letter-spacing: 0;
-}
 
 [dir="rtl"] .sd {
   line-height: 1.8;
-}
-
-[dir="rtl"] .sd-procedure__price,
-[dir="rtl"] .sd-pack__price {
-  direction: ltr;
 }
 
 /* --- Reduced motion ----------------------------------------------------- */

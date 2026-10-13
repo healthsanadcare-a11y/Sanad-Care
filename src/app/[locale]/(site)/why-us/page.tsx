@@ -11,7 +11,6 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/why-us">
     path: "/why-us",
     title: t("title"),
     description: t("description"),
-    ogTitle: t("og_title"),
   });
 }
 const page = async ({ params }: PageProps<"/[locale]/why-us">) => {

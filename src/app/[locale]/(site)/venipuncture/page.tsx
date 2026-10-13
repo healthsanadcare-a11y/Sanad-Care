@@ -23,8 +23,6 @@ export async function generateMetadata({
       path: "/venipuncture",
       title: t("meta.title"),
       description: t("meta.description"),
-      ogTitle: t("meta.ogTitle"),
-      ogDescription: t("meta.ogDescription"),
     }),
     keywords: [
       "prise de sang à domicile Marrakech",

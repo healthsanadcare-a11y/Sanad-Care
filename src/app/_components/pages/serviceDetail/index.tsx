@@ -2,20 +2,20 @@ import {
   Breadcrumb,
   BreadcrumbItem,
   Button,
+  Chips,
   Flex,
   Grid,
   Heading,
   Paper,
   Text,
 } from "@pillar-ui/core";
-import { CircleCheck, PhoneCall, Shield, Star, Whatsapp } from "@pillar-ui/icons";
+import { CircleCheck, PhoneCall, Shield, Whatsapp, MapPin } from "@pillar-ui/icons";
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import { PERSONAL_INFO } from "@/constants/personalInfo";
 import { SERVICE_TREE, type ServiceTreeItem } from "@/constants/services/serviceTreeData";
-import { getPacks } from "@/constants/services/packs";
 import { prestationsInfirmieres } from "../services/service.data";
 import type { LocaleKey } from "@/types/localeProps.interface";
-import type { PackId } from "@/types/service";
 import ServiceFaq from "./components/ServiceFaq";
 import ServiceNav, { type ServiceNavSection } from "./components/ServiceNav";
 import "./serviceDetail.scss";
@@ -58,7 +58,6 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
   const procedures = item.procedures
     .map((id) => procedureById.get(id))
     .filter((procedure) => procedure !== undefined);
-  const packs = getPacks(item.packs as PackId[]);
   const related = getRelated(item);
 
   const excludes = procedures
@@ -66,6 +65,7 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
     .filter((line) => EXCLUDE_PATTERNS[locale].test(line));
 
   const included = pick(item.highlights, locale);
+  const areas = pick(item.areas, locale);
 
   const faqs = [
     ...pick(item.faqs, locale).map((faq, index) => ({
@@ -92,10 +92,10 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
 
   const sections: ServiceNavSection[] = [
     { id: "sd-included", label: t("nav.included") },
-    ...(packs.length ? [{ id: "sd-plans", label: t("nav.plans") }] : []),
     { id: "sd-process", label: t("nav.process") },
     { id: "sd-nurse", label: t("nav.nurse") },
     { id: "sd-safety", label: t("nav.safety") },
+    ...(areas.length ? [{ id: "sd-areas", label: t("nav.areas") }] : []),
     { id: "sd-faq", label: t("nav.faq") },
     { id: "sd-contact", label: t("nav.contact"), spy: false },
   ];
@@ -103,6 +103,7 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
   const whatsappHref = `${PERSONAL_INFO.contact.whatsapp}?text=${encodeURIComponent(
     `${t("contact.whatsappPrefill")} ${title}`,
   )}`;
+  const requestHref = locale === "en" ? "/request" : "/demande";
 
   return (
     <article className="sd">
@@ -113,9 +114,9 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
           <BreadcrumbItem current>{pick(item.shortTitle, locale)}</BreadcrumbItem>
         </Breadcrumb>
 
-        <Text as="p" className="sd__eyebrow" size="3">
+        <Chips color="p" size="4">
           {t(`category.${item.category}`)}
-        </Text>
+        </Chips>
         <Heading as="h1" size="8" weight="6" className="sd__title">
           {title}
         </Heading>
@@ -146,7 +147,9 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
             className="sd__cta-whatsapp"
           >
             {t("contact.whatsapp")}
-            <span className="sd-visually-hidden"> (opens WhatsApp)</span>
+          </Button>
+          <Button as={Link} href={requestHref} variant="soft" color="b" className="sd__cta-request">
+            {t("contact.request")}
           </Button>
           <Button
             as="a"
@@ -186,7 +189,9 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
                 icon={<Whatsapp />}
               >
                 {t("contact.whatsapp")}
-                <span className="sd-visually-hidden"> (opens WhatsApp)</span>
+              </Button>
+              <Button as={Link} href={requestHref} fluid variant="soft" color="b">
+                {t("contact.request")}
               </Button>
               <Button
                 as="a"
@@ -260,11 +265,6 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
                         <Heading as="h4" size="4" weight="5">
                           {pick(procedure.title, locale)}
                         </Heading>
-                        <p className="sd-procedure__price">
-                          <bdi dir="ltr">
-                            {procedure.price} {t("included.currency")}
-                          </bdi>
-                        </p>
                       </div>
                       <ul className="sd-checks">
                         {pick(procedure.inclus, locale)
@@ -291,54 +291,6 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
               </div>
             )}
           </section>
-
-          {packs.length > 0 ? (
-            <section className="sd-block" id="sd-plans" aria-labelledby="sd-plans-h">
-              <Heading as="h2" size="6" id="sd-plans-h" className="sd-block__h">
-                {t("packs.title")}
-              </Heading>
-              <Text as="p" size="3" color="b" low>
-                {t("packs.note")}
-              </Text>
-              <Grid cols={{ default: "1fr", sm: "1fr 1fr" }} gap="4" className="sd-packs">
-                {packs.map((pack) => (
-                  <Paper
-                    key={pack.id}
-                    flow="3"
-                    p="4"
-                    corner="3"
-                    border
-                    className={pack.featured ? "sd-pack sd-pack--featured" : "sd-pack"}
-                  >
-                    {pack.featured ? (
-                      <span className="sd-pack__badge">
-                        <Star width={13} strokeWidth={1.8} aria-hidden="true" />
-                        {t("packs.featured")}
-                      </span>
-                    ) : null}
-                    <Heading as="h3" size="4" weight="6">
-                      {pick(pack.name, locale)}
-                    </Heading>
-                    <p className="sd-pack__price">
-                      <bdi dir="ltr">{pack.priceMad.toLocaleString("en-US")}</bdi>{" "}
-                      {t("included.currency")} <span>· {t("packs.perMonth")}</span>
-                    </p>
-                    <Text as="p" size="3" color="b" low>
-                      {t("packs.visitsPerMonth", { count: pack.visitsPerMonth })}
-                    </Text>
-                    <ul className="sd-checks">
-                      {pick(pack.features, locale).map((line) => (
-                        <li className="sd-check" key={line}>
-                          <CircleCheck width={15} strokeWidth={1.8} aria-hidden="true" />
-                          <span>{line}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </Paper>
-                ))}
-              </Grid>
-            </section>
-          ) : null}
 
           <section className="sd-block" id="sd-process" aria-labelledby="sd-process-h">
             <Heading as="h2" size="6" id="sd-process-h" className="sd-block__h">
@@ -427,6 +379,28 @@ const ServiceDetail = async ({ slug, locale }: ServiceDetailProps) => {
               <bdi dir="ltr">{t("safety.numbers")}</bdi>
             </p>
           </section>
+
+          {areas.length > 0 ? (
+            <section className="sd-block" id="sd-areas" aria-labelledby="sd-areas-h">
+              <Heading as="h2" size="6" id="sd-areas-h" className="sd-block__h">
+                {t("areas.title")}
+              </Heading>
+              <Text as="p" size="4" color="b" low className="sd-prose">
+                {t("areas.intro", { service: pick(item.shortTitle, locale) })}
+              </Text>
+              <ul className="sd-checks sd-checks--areas">
+                {areas.map((area) => (
+                  <li className="sd-check" key={area}>
+                    <MapPin width={15} strokeWidth={1.8} aria-hidden="true" />
+                    <span>{area}</span>
+                  </li>
+                ))}
+              </ul>
+              <Text as="p" size="2" color="b" low>
+                {t("areas.note")}
+              </Text>
+            </section>
+          ) : null}
 
           <section className="sd-block" id="sd-payment" aria-labelledby="sd-payment-h">
             <Heading as="h2" size="6" id="sd-payment-h" className="sd-block__h">

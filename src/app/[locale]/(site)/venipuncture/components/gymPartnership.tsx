@@ -116,7 +116,7 @@ const GymPartnershipSection = () => {
       style={{ background: "var(--B1)" }}
     >
       <Flex items="center" gap="2" direction="col" className="gym-content-wrapper">
-        <Chips corner="2" color="su" size="3" variant="outline" className="gym-badge">
+        <Chips color="p" size="4">
           {t("gym.badge")}
         </Chips>
         <Heading as="h2" size="6" weight="5" className="gym-content">

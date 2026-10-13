@@ -100,7 +100,7 @@ const WhyUsVenipuncture = () => {
   return (
     <Paper ref={sectionRef} as="section" flow="9" className="section">
       <Flex items="center" gap="2" direction="col">
-        <Chips corner="2" color="su" size="3" variant="outline" className="why-us-badge">
+        <Chips color="p" size="4">
           {t("whyUs.badge")}
         </Chips>
         <Heading as="h2" size="6" weight="5" className="why-us-heading">

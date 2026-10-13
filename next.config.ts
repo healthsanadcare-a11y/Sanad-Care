@@ -41,6 +41,31 @@ const nextConfig: NextConfig = {
         destination: "/contact-us",
         permanent: true,
       },
+      {
+        source: "/:locale(en|fr|ar)/services/hospitalization-at-home-marrakech",
+        destination: "/:locale/services/post-hospital-follow-up-marrakech",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|fr|ar)/services/iv-therapy-marrakech",
+        destination: "/:locale/services/vitamin-therapy-marrakech",
+        permanent: true,
+      },
+      {
+        source: "/en/demande",
+        destination: "/en/request",
+        permanent: true,
+      },
+      {
+        source: "/fr/request",
+        destination: "/fr/demande",
+        permanent: true,
+      },
+      {
+        source: "/ar/request",
+        destination: "/ar/demande",
+        permanent: true,
+      },
     ];
   },
   images: {

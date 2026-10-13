@@ -1,4 +1,4 @@
-import { Flex, Grid, Heading, Paper, Text } from "@pillar-ui/core";
+import { Chips, Flex, Grid, Heading, Paper, Text } from "@pillar-ui/core";
 import { Clock, Route, Shield } from "@pillar-ui/icons";
 import { useLocale, useTranslations } from "next-intl";
 import type { ReactNode } from "react";
@@ -46,7 +46,9 @@ const Services = () => {
       </Heading>
       <Paper as="section" flow="6" className="services-pricing__programs">
         <div className="services-pricing__header">
-          <span className="services-pricing__kicker">{t("programs.badge")}</span>
+          <Chips color="p" size="4">
+            {t("programs.badge")}
+          </Chips>
           <Heading id="services-programs" as="h2" size="7" weight="7" leading="1">
             {t("programs.title")}
           </Heading>
@@ -74,7 +76,9 @@ const Services = () => {
 
       <Paper as="section" flow="6" className="services-pricing__conditions">
         <div className="services-pricing__header">
-          <span className="services-pricing__kicker">{t("conditions.badge")}</span>
+          <Chips color="p" size="4">
+            {t("conditions.badge")}
+          </Chips>
           <Heading as="h2" size="7" weight="7" leading="1">
             {t("conditions.title")}
           </Heading>

@@ -1,3 +1,4 @@
+import IvPromo from "./components/IvPromo";
 import TourismCTA from "./components/TourismCTA";
 import TourismHero from "./components/TourismHero";
 import TourismJourney from "./components/TourismJourney";
@@ -13,6 +14,7 @@ const Tourism = () => {
       <TourismHero />
       <WhyTourism />
       <TourismServices />
+      <IvPromo />
       <TourismLocations />
       <TourismJourney />
       <TourismPricing />

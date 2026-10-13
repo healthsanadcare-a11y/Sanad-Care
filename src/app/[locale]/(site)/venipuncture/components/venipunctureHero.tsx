@@ -14,9 +14,9 @@ const VenipunctureHero = () => {
         <Flex items="center">
           <Paper flow="5">
             <div>
-              <Text color="p" low size="4" leading="5" className="hero-animation">
+              <Chips color="p" size="4" className="hero-animation">
                 {t("hero.badge")}
-              </Text>
+              </Chips>
               <Heading size="8" as="h1" leading="1" weight="5" className="hero-animation">
                 {t("hero.title")}
               </Heading>

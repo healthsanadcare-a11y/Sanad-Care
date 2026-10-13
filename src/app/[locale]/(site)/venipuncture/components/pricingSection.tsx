@@ -46,31 +46,11 @@ const PricingSection = () => {
     { scope: sectionRef },
   );
 
-  const PRICES = [
-    {
-      service: t("pricing.services.simple"),
-      standard: "250 MAD",
-      gym: "200 MAD",
-      tourist: "250 MAD",
-    },
-    {
-      service: t("pricing.services.complete"),
-      standard: "400 MAD",
-      gym: "320 MAD",
-      tourist: "400 MAD",
-    },
-    {
-      service: t("pricing.services.sport"),
-      standard: "600 MAD",
-      gym: "480 MAD",
-      tourist: "600 MAD",
-    },
-    {
-      service: t("pricing.services.prenatal"),
-      standard: "350 MAD",
-      gym: "280 MAD",
-      tourist: "350 MAD",
-    },
+  const SERVICES = [
+    "pricing.services.simple",
+    "pricing.services.complete",
+    "pricing.services.sport",
+    "pricing.services.prenatal",
   ];
 
   return (
@@ -90,9 +70,9 @@ const PricingSection = () => {
             {t("pricing.tableHeading")}
           </Heading>
           <Flex direction="col" gap="3">
-            {PRICES.map((item, i) => (
+            {SERVICES.map((key) => (
               <Flex
-                key={i}
+                key={key}
                 justify="between"
                 items="center"
                 as={Paper}
@@ -100,15 +80,7 @@ const PricingSection = () => {
                 corner="2"
                 style={{ background: "var(--B2)" }}
               >
-                <Text weight="5">{item.service}</Text>
-                <Flex gap="2" items="end">
-                  <Text size="4" color="p" low>
-                    {item.gym}
-                  </Text>
-                  <Text size="2" color="b" low decoration="through">
-                    {item.standard}
-                  </Text>
-                </Flex>
+                <Text weight="5">{t(key)}</Text>
               </Flex>
             ))}
           </Flex>

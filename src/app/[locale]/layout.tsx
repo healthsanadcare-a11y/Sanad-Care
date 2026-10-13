@@ -26,6 +26,7 @@ const CLIENT_MESSAGE_NAMESPACES = [
   "family",
   "venipuncture",
   "whyUs",
+  "request",
   "errorPage",
 ] as const;
 
