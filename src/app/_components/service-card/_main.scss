@@ -56,7 +56,9 @@
   flex-direction: column;
   padding: 0 0.75rem 0.75rem;
 }
-
+.service-card__cta {
+  width: 100%;
+}
 .service-card__actions {
   margin-block-start: auto;
   padding-top: var(--S5);

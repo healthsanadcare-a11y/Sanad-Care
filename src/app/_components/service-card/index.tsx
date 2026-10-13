@@ -1,8 +1,7 @@
 import { Button, Flex, Heading, Paper, Text } from "@pillar-ui/core";
-import { ArrowRight, CircleCheck, PhoneCall } from "@pillar-ui/icons";
+import { ArrowRight, CircleCheck } from "@pillar-ui/icons";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { PERSONAL_INFO } from "@/constants/personalInfo";
 
 interface ServiceCardProps {
   image?: string;
@@ -78,7 +77,7 @@ export const ServiceCard = ({
             {facts.map((fact) => (
               <Flex as="li" gap="2" className="service-card__fact" key={fact}>
                 <CircleCheck width={15} stroke="var(--P9)" strokeWidth={1.8} aria-hidden="true" />
-                <Text size="3" color="b" low>
+                <Text size="2" color="b" low>
                   {fact}
                 </Text>
               </Flex>
@@ -97,17 +96,6 @@ export const ServiceCard = ({
             className="service-card__cta"
           >
             {t("explore", { service: shortTitle ?? title })}
-          </Button>
-          <Button
-            as="a"
-            href={PERSONAL_INFO.contact.phone}
-            variant="soft"
-            color="b"
-            size="4"
-            icon={<PhoneCall />}
-            className="service-card__call"
-          >
-            {t("callNow")}
           </Button>
         </Flex>
       </Paper>
