@@ -24,6 +24,8 @@ const renderCards = (items: ServiceTreeItem[], locale: LocaleKey) =>
       title={item.title[locale] || item.title.en}
       description={item.description[locale] || item.description.en}
       shortTitle={item.shortTitle[locale] || item.shortTitle.en}
+      image={item.image}
+      imageAlt={item.imageAlt ? item.imageAlt[locale] || item.imageAlt.en : undefined}
       highlights={item.highlights[locale] || item.highlights.en}
       hasMonthlyPlan={item.packs.length > 0}
       slug={item.slug}

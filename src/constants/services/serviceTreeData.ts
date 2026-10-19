@@ -18,6 +18,8 @@ export interface ServiceTreeItem {
   slug: string;
   category: "pillar" | "service" | "condition";
   shortTitle: LocalizedText;
+  image?: string;
+  imageAlt?: LocalizedText;
   /**
    * Catalogue procedures that make up this service. An empty array is
    * meaningful: the cost depends on hours, not on a procedure, so the page
@@ -3151,6 +3153,13 @@ export const SERVICE_TREE: Record<string, ServiceTreeItem> = {
     },
     packs: [],
     shortTitle: { en: "Bedridden care", fr: "Patient alité", ar: "رعاية طريح الفراش" },
+    image:
+      "/images/bedridden-patient-care/nurse-assisting-bedridden-patient-marrakech-sanadcare.avif",
+    imageAlt: {
+      en: "Sanad Care nurse assisting a bedridden elderly patient during home care in Marrakech",
+      fr: "Infirmière Sanad Care accompagnant un patient âgé alité lors de soins à domicile à Marrakech",
+      ar: "ممرضة من سند كير تساعد مريضاً مسناً طريح الفراش أثناء الرعاية المنزلية في مراكش",
+    },
     procedures: ["standard-nursing-visit", "simple-dressing"],
     category: "condition",
     title: {

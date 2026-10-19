@@ -3,9 +3,11 @@ import { ArrowRight, CircleCheck } from "@pillar-ui/icons";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { CSSProperties } from "react";
 
 interface ServiceCardProps {
   image?: string;
+  imageAlt?: string;
   title: string;
   description: string;
   slug?: string;
@@ -36,6 +38,7 @@ const pickFacts = (highlights: string[] | undefined): string[] =>
 export const ServiceCard = ({
   slug,
   image,
+  imageAlt,
   title,
   description,
   shortTitle,
@@ -53,13 +56,20 @@ export const ServiceCard = ({
   return (
     <Paper corner="3" border className="delivery-feature service-card">
       <div className="service-card__media">
-        <Image
-          src={imageSrc}
-          alt={title}
-          fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          style={{ objectFit: "cover" }}
-        />
+        <div
+          style={{ "--image": `url(${imageSrc})` } as CSSProperties}
+          className="service-card__image"
+        >
+          <div className="service-card__image-overlay">
+            <Image
+              src={imageSrc}
+              alt={imageAlt ?? title}
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              style={{ objectFit: "cover" }}
+            />
+          </div>
+        </div>
         {hasMonthlyPlan ? (
           <span className="service-card__chip">{t("subscriptionChip")}</span>
         ) : null}
